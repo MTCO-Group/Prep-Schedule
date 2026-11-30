@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-11-30T07:54:17+00:00",
+ "generated_at": "2026-11-30T08:02:26+00:00",
  "matched": 29,
  "other_day": 4,
  "kensite_hiab_jobs": 38,
@@ -2342,6 +2342,8 @@
     ],
     "bc_customer": "John wade Groundworkers  biffa waste",
     "why": [
+     "PO on the account",
+     "same postcode",
      "same customer"
     ],
     "driver": "RS",
@@ -2365,6 +2367,7 @@
     ],
     "bc_customer": "winstanley",
     "why": [
+     "PO on this contract",
      "same postcode",
      "same customer"
     ]
@@ -2518,6 +2521,7 @@
     ],
     "bc_customer": "Persimmon Homes",
     "why": [
+     "PO on this contract",
      "same postcode",
      "same customer"
     ],
@@ -2645,6 +2649,7 @@
     ],
     "bc_customer": "Taylor Riding Construction",
     "why": [
+     "PO on this contract",
      "same postcode",
      "same customer"
     ],
@@ -2690,6 +2695,7 @@
     ],
     "bc_customer": "Bethell Construction Ltd",
     "why": [
+     "PO on this contract",
      "same postcode",
      "same customer"
     ],
@@ -2718,6 +2724,7 @@
     ],
     "bc_customer": "Perfect Associates LTD",
     "why": [
+     "PO on this contract",
      "same postcode",
      "same customer"
     ],
@@ -2791,6 +2798,7 @@
     ],
     "bc_customer": "Persimmon Homes (North West)",
     "why": [
+     "same postcode",
      "same customer"
     ],
     "driver": "DF",
@@ -2822,6 +2830,7 @@
     ],
     "bc_customer": "Cahft builing",
     "why": [
+     "PO on this contract",
      "same postcode"
     ],
     "driver": "CR",
@@ -2846,6 +2855,8 @@
     ],
     "bc_customer": "KC AUTOS",
     "why": [
+     "PO on this contract",
+     "same postcode",
      "same customer"
     ],
     "driver": "RS",
@@ -2869,6 +2880,7 @@
     ],
     "bc_customer": "MBC Building Contractors NW ltd",
     "why": [
+     "PO on this contract",
      "same postcode",
      "same customer"
     ],
@@ -2923,6 +2935,7 @@
     ],
     "bc_customer": "Bellway Homes",
     "why": [
+     "PO on this contract",
      "same postcode",
      "same customer"
     ]
@@ -2945,6 +2958,7 @@
     ],
     "bc_customer": "EE Thompson And sons Mayfield school",
     "why": [
+     "PO on this contract",
      "same postcode",
      "customer alike"
     ]
@@ -2992,6 +3006,7 @@
     ],
     "bc_customer": "PEAK PLATFORMS",
     "why": [
+     "PO on this contract",
      "same postcode",
      "same customer"
     ]
@@ -3023,6 +3038,7 @@
     ],
     "bc_customer": "C0NNOLLY LTD",
     "why": [
+     "same postcode",
      "customer alike"
     ]
    }
