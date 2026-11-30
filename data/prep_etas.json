@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-11-30T15:54:21+00:00",
+ "generated_at": "2026-11-30T16:19:08+00:00",
  "matched": 34,
  "other_day": 2,
  "kensite_hiab_jobs": 44,
@@ -2519,7 +2519,7 @@
     "type": "Off Hire",
     "contract": "0000031911",
     "state": "planned",
-    "time": "11:55",
+    "time": "13:20",
     "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      206015480
@@ -2535,7 +2535,7 @@
     ],
     "driver": "RS",
     "run": 1,
-    "seq": 3
+    "seq": 4
    },
    {
     "idx": 5,
@@ -2589,9 +2589,9 @@
     "postcode": "",
     "type": "On Hire",
     "contract": "0000032299",
-    "state": "",
-    "time": "",
-    "note": "In Big Change, not on a run on the AES planner yet",
+    "state": "planned",
+    "time": "10:20",
+    "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      206086511
     ],
@@ -2599,7 +2599,10 @@
     "bc_customer": "Link Contracting",
     "why": [
      "same customer"
-    ]
+    ],
+    "driver": "RS",
+    "run": 1,
+    "seq": 3
    },
    {
     "idx": 11,
