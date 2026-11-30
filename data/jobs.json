@@ -19638,23 +19638,6 @@
         "timestamp": "15/10/2026 16:15"
       },
       {
-        "type": "Off Hire",
-        "customer": "A Connolly Limited",
-        "postcode": "M31 4LW",
-        "contract_number": "0000029899",
-        "units": {
-          "20ft Store": 6
-        },
-        "haulage": "Internal Haulage",
-        "haulage_who": "",
-        "livery": "",
-        "livery_note": "",
-        "install_dismantle": false,
-        "notes": "Auto-added from MCS. Check details before prepping. | Site: Gilmoor House Annex, Partington, Manchester, , M31 4LW",
-        "added_by": "MCS Auto",
-        "timestamp": "19/10/2026 16:21"
-      },
-      {
         "type": "On Hire",
         "customer": "Artium Construction Limited",
         "postcode": "",
@@ -23532,6 +23515,24 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 53x Initial Fuel Fill; 1x Initial Water Fill",
         "added_by": "MCS Auto",
         "timestamp": "27/11/2026 15:50"
+      },
+      {
+        "type": "On Hire",
+        "customer": "KC Autos Accident Repair Centre",
+        "postcode": "",
+        "contract_number": "0000032286",
+        "units": {
+          "Chemiloo": 2
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Date moved by MCS Auto from 04/12/2026 to 03/12/2026 on 30/11/2026 09:30",
+        "added_by": "MCS Auto",
+        "timestamp": "30/11/2026 09:30",
+        "date_moved_by": "MCS Auto"
       }
     ],
     "2026-12-09": [
@@ -23620,23 +23621,6 @@
         }
       },
       {
-        "type": "On Hire",
-        "customer": "KC Autos Accident Repair Centre",
-        "postcode": "",
-        "contract_number": "0000032286",
-        "units": {
-          "Chemiloo": 2
-        },
-        "haulage": "Internal Haulage",
-        "haulage_who": "",
-        "livery": "",
-        "livery_note": "",
-        "install_dismantle": false,
-        "notes": "Auto-added from MCS. Check details before prepping.",
-        "added_by": "MCS Auto",
-        "timestamp": "26/11/2026 11:00"
-      },
-      {
         "type": "Off Hire",
         "customer": "Jones Homes (North West) Ltd",
         "postcode": "WA4 3EN",
@@ -23669,6 +23653,24 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Site: 32-34 Weaste Road, Salford, , M5 5FW | Also on contract: 56x Initial Fuel Fill; 1x Initial Water Fill",
         "added_by": "MCS Auto",
         "timestamp": "27/11/2026 14:30"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "A Connolly Limited",
+        "postcode": "M31 4LW",
+        "contract_number": "0000029899",
+        "units": {
+          "20ft Store": 6
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: Gilmoor House Annex, Partington, Manchester, , M31 4LW | Return date moved by MCS Auto from 23/10/2026 to 04/12/2026 on 30/11/2026 09:30",
+        "added_by": "MCS Auto",
+        "timestamp": "30/11/2026 09:30",
+        "date_moved_by": "MCS Auto"
       }
     ],
     "2026-12-14": [
