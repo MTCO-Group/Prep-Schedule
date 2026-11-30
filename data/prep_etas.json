@@ -1,10 +1,10 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-11-30T15:11:03+00:00",
- "matched": 32,
+ "generated_at": "2026-11-30T15:21:20+00:00",
+ "matched": 33,
  "other_day": 2,
- "kensite_hiab_jobs": 43,
+ "kensite_hiab_jobs": 44,
  "jobs": {
   "2026-11-02": [
    {
@@ -2582,6 +2582,28 @@
     "driver": "RS",
     "run": 1,
     "seq": 2
+   },
+   {
+    "idx": 11,
+    "customer": "Hughes Brothers Joinery Ltd",
+    "postcode": "",
+    "type": "On Hire",
+    "contract": "0000032293",
+    "state": "planned",
+    "time": "07:20",
+    "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
+    "bigchange_ids": [
+     206009606
+    ],
+    "refs": [],
+    "bc_customer": "Lewis McMahon BSc",
+    "why": [
+     "PO on the account",
+     "same postcode"
+    ],
+    "driver": "RS",
+    "run": 1,
+    "seq": 1
    }
   ],
   "2026-12-02": [
