@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-11-30T00:00:10+00:00",
+ "generated_at": "2026-11-30T06:30:15+00:00",
  "matched": 29,
  "other_day": 4,
  "kensite_hiab_jobs": 38,
@@ -2308,9 +2308,9 @@
     "postcode": "M31 4LW",
     "type": "Off Hire",
     "contract": "0000029874",
-    "state": "",
-    "time": "",
-    "note": "In Big Change, not on a run on the AES planner yet",
+    "state": "planned",
+    "time": "07:35",
+    "note": "From the AES planner (SUB run 1), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      205278165,
      205278265
@@ -2323,7 +2323,10 @@
     "why": [
      "PO on this contract",
      "same postcode"
-    ]
+    ],
+    "driver": "SUB",
+    "run": 1,
+    "seq": 1
    },
    {
     "idx": 2,
@@ -2332,7 +2335,7 @@
     "type": "On Hire",
     "contract": "0000032280",
     "state": "planned",
-    "time": "10:35",
+    "time": "08:55",
     "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      205527689
@@ -2354,9 +2357,9 @@
     "postcode": "WN8 8NP",
     "type": "Off Hire",
     "contract": "0000031920",
-    "state": "",
-    "time": "",
-    "note": "In Big Change, not on a run on the AES planner yet",
+    "state": "planned",
+    "time": "13:50",
+    "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      205544259
     ],
@@ -2367,7 +2370,10 @@
     "why": [
      "same postcode",
      "same customer"
-    ]
+    ],
+    "driver": "RS",
+    "run": 1,
+    "seq": 3
    }
   ],
   "2026-12-01": [
@@ -2831,9 +2837,9 @@
     "postcode": "",
     "type": "On Hire",
     "contract": "0000032286",
-    "state": "",
-    "time": "",
-    "note": "In Big Change, not on a run on the AES planner yet",
+    "state": "planned",
+    "time": "11:40",
+    "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      205749591,
      205749705
@@ -2844,7 +2850,10 @@
     "bc_customer": "KC AUTOS",
     "why": [
      "same customer"
-    ]
+    ],
+    "driver": "RS",
+    "run": 1,
+    "seq": 2
    },
    {
     "idx": 3,
@@ -2852,9 +2861,9 @@
     "postcode": "M5 5FW",
     "type": "Off Hire",
     "contract": "0000032013",
-    "state": "",
-    "time": "",
-    "note": "In Big Change, not on a run on the AES planner yet",
+    "state": "planned",
+    "time": "14:40",
+    "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      205912642
     ],
@@ -2865,7 +2874,10 @@
     "why": [
      "same postcode",
      "same customer"
-    ]
+    ],
+    "driver": "RS",
+    "run": 1,
+    "seq": 4
    }
   ],
   "2026-12-07": [
