@@ -22124,6 +22124,23 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Site: Mayfield School, Gloucester Rd, Chorley, , PR7 3HN",
         "added_by": "MCS Auto",
         "timestamp": "24/11/2026 12:51"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "Aspire Construction Projects Ltd",
+        "postcode": "OL1 4EL",
+        "contract_number": "0000032230",
+        "units": {
+          "Mobile Welfare": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: 77 RIPPONDEN ROAD, OLDHAM, , OL1 4EL | Also on contract: 56x Initial Fuel Fill; 1x Initial Water Fill",
+        "added_by": "MCS Auto",
+        "timestamp": "30/11/2026 16:40"
       }
     ],
     "2026-11-23": [
