@@ -1,9 +1,9 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-11-30T09:32:22+00:00",
- "matched": 29,
- "other_day": 3,
+ "generated_at": "2026-11-30T09:40:37+00:00",
+ "matched": 28,
+ "other_day": 2,
  "kensite_hiab_jobs": 39,
  "jobs": {
   "2026-11-02": [
@@ -2533,29 +2533,6 @@
     "driver": "CR",
     "run": 1,
     "seq": 2
-   },
-   {
-    "idx": 6,
-    "customer": "A Connolly Limited",
-    "postcode": "M31 4LW",
-    "type": "Off Hire",
-    "contract": "0000029910",
-    "state": "otherday",
-    "time": "",
-    "note": "AES have this booked for Mon 30 Nov, not this day (matched on same postcode)",
-    "day": "2026-11-30",
-    "bigchange_ids": [
-     205278165,
-     205278265
-    ],
-    "refs": [
-     "AES/65913",
-     "AES/65914"
-    ],
-    "bc_customer": "Calson Solutions",
-    "why": [
-     "same postcode"
-    ]
    }
   ],
   "2026-12-02": [
@@ -3430,7 +3407,7 @@
     "note": "PO 01-003615 with Ainscough Environmental Services, raised Wed 18 Nov, which is AES, so this is really Kensite haulage"
    },
    {
-    "idx": 7,
+    "idx": 6,
     "customer": "Elite Access Solutions (EAS) Ltd",
     "type": "Off Hire",
     "postcode": "BL5 1EE",
@@ -3442,7 +3419,7 @@
     "note": "PO 01-003687 with Ainscough Environmental Services, raised Wed 25 Nov, which is AES, so this is really Kensite haulage"
    },
    {
-    "idx": 8,
+    "idx": 7,
     "customer": "Chandos Civil Engineering Ltd",
     "type": "Off Hire",
     "postcode": "WA13 9PR",
