@@ -23824,6 +23824,25 @@
           }
         }
       }
+    ],
+    "2026-12-21": [
+      {
+        "type": "Off Hire",
+        "customer": "Dovebrace Ltd",
+        "postcode": "CH43 3ET",
+        "contract_number": "0000032045",
+        "units": {
+          "20ft Store": 2
+        },
+        "haulage": "External Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: SP Energy Networks, North Cheshire Trading Estate, Prenton Way, Wirral, CH43 3ET",
+        "added_by": "MCS Auto",
+        "timestamp": "30/11/2026 09:30"
+      }
     ]
   },
   "mcs": {
