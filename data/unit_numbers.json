@@ -1,5 +1,5 @@
 {
- "written_at": "2026-11-30T12:40:21Z",
+ "written_at": "2026-11-30T13:40:25Z",
  "source": "Prep Schedule MCS Discrepancy Check 4.9",
  "contracts": {
   "0000032123": {
@@ -729,7 +729,7 @@
    ]
   },
   "0000032257": {
-   "read_at": "2026-11-30T12:10:27Z",
+   "read_at": "2026-11-30T13:20:35Z",
    "lines": [
     {
      "type": "32ft AV",
@@ -752,10 +752,23 @@
    "delivered": []
   },
   "0000032280": {
-   "read_at": "2026-11-30T12:10:31Z",
+   "read_at": "2026-11-30T13:30:29Z",
    "lines": [
     {
      "type": "Mobile Welfare",
+     "config": "",
+     "fleet": null,
+     "qty": 1,
+     "delivery": "2026-11-30"
+    }
+   ],
+   "delivered": []
+  },
+  "0000032297": {
+   "read_at": "2026-11-30T13:30:22Z",
+   "lines": [
+    {
+     "type": "Chemiloo",
      "config": "",
      "fleet": null,
      "qty": 1,
@@ -1144,7 +1157,7 @@
    "delivered": []
   },
   "0000032265": {
-   "read_at": "2026-11-30T12:10:28Z",
+   "read_at": "2026-11-30T13:20:36Z",
    "lines": [
     {
      "type": "24ft AV",
@@ -1164,12 +1177,12 @@
    "delivered": []
   },
   "0000032296": {
-   "read_at": "2026-11-30T12:40:29Z",
+   "read_at": "2026-11-30T13:20:39Z",
    "lines": [],
    "delivered": []
   },
   "0000032271": {
-   "read_at": "2026-11-30T12:10:29Z",
+   "read_at": "2026-11-30T13:20:38Z",
    "lines": [
     {
      "type": "20ft Store",
@@ -1182,7 +1195,7 @@
    "delivered": []
   },
   "0000032094": {
-   "read_at": "2026-11-30T12:40:25Z",
+   "read_at": "2026-11-30T13:20:31Z",
    "lines": [
     {
      "type": "24ft AV",
@@ -1242,7 +1255,7 @@
    ]
   },
   "0000032292": {
-   "read_at": "2026-11-30T12:10:34Z",
+   "read_at": "2026-11-30T13:30:32Z",
    "lines": [
     {
      "type": "Solar Loo Single",
@@ -1255,7 +1268,7 @@
    "delivered": []
   },
   "0000032286": {
-   "read_at": "2026-11-30T12:10:32Z",
+   "read_at": "2026-11-30T13:30:30Z",
    "lines": [
     {
      "type": "Chemiloo",
@@ -1330,7 +1343,7 @@
    "delivered": []
   },
   "0000032255": {
-   "read_at": "2026-11-30T12:40:28Z",
+   "read_at": "2026-11-30T13:20:33Z",
    "lines": [
     {
      "type": "32ft AV",
