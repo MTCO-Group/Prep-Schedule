@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-11-30T13:50:50+00:00",
+ "generated_at": "2026-11-30T14:36:17+00:00",
  "matched": 32,
  "other_day": 2,
  "kensite_hiab_jobs": 42,
@@ -2519,7 +2519,7 @@
     "type": "Off Hire",
     "contract": "0000031911",
     "state": "planned",
-    "time": "10:15",
+    "time": "11:55",
     "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      206015480
@@ -2535,7 +2535,7 @@
     ],
     "driver": "RS",
     "run": 1,
-    "seq": 2
+    "seq": 3
    },
    {
     "idx": 5,
@@ -2568,9 +2568,9 @@
     "postcode": "",
     "type": "On Hire",
     "contract": "0000032297",
-    "state": "",
-    "time": "",
-    "note": "In Big Change, not on a run on the AES planner yet",
+    "state": "planned",
+    "time": "08:55",
+    "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      206064834
     ],
@@ -2578,7 +2578,10 @@
     "bc_customer": "Civil & Construction  Solutions",
     "why": [
      "same customer"
-    ]
+    ],
+    "driver": "RS",
+    "run": 1,
+    "seq": 2
    }
   ],
   "2026-12-02": [
