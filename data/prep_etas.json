@@ -1,10 +1,10 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-11-28T00:00:31+00:00",
- "matched": 28,
+ "generated_at": "2026-11-30T00:00:10+00:00",
+ "matched": 29,
  "other_day": 4,
- "kensite_hiab_jobs": 36,
+ "kensite_hiab_jobs": 38,
  "jobs": {
   "2026-11-02": [
    {
@@ -2985,6 +2985,36 @@
     "why": [
      "same postcode",
      "same customer"
+    ]
+   }
+  ],
+  "2026-12-14": [
+   {
+    "idx": 0,
+    "customer": "A Connolly Limited",
+    "postcode": "",
+    "type": "On Hire",
+    "contract": "0000032281",
+    "state": "",
+    "time": "",
+    "note": "In Big Change, not on a run on the AES planner yet",
+    "bigchange_ids": [
+     205714669,
+     205714744,
+     205714821,
+     205714905,
+     205715045
+    ],
+    "refs": [
+     "AES/66225",
+     "AES/66226",
+     "AES/66227",
+     "AES/66228",
+     "AES/66229"
+    ],
+    "bc_customer": "C0NNOLLY LTD",
+    "why": [
+     "customer alike"
     ]
    }
   ]
