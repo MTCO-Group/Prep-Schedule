@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-11-30T06:30:15+00:00",
+ "generated_at": "2026-11-30T07:21:25+00:00",
  "matched": 29,
  "other_day": 4,
  "kensite_hiab_jobs": 38,
@@ -2384,8 +2384,8 @@
     "type": "Off Hire",
     "contract": "0000031644",
     "state": "planned",
-    "time": "09:20",
-    "note": "From the AES planner (RB run 1), worked from the run start, job lengths and drive times",
+    "time": "08:25",
+    "note": "From the AES planner (DF run 1), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      204839737,
      204839849,
@@ -2402,9 +2402,9 @@
      "same postcode",
      "same customer"
     ],
-    "driver": "RB",
+    "driver": "DF",
     "run": 1,
-    "seq": 2
+    "seq": 1
    },
    {
     "idx": 1,
@@ -2463,7 +2463,7 @@
     "type": "Off Hire",
     "contract": "0000030946",
     "state": "planned",
-    "time": "07:35",
+    "time": "09:40",
     "note": "From the AES planner (RS run 2), worked from the run start, job lengths and drive times",
     "taken_as_aes": true,
     "bigchange_ids": [
@@ -2529,7 +2529,7 @@
     ],
     "driver": "CR",
     "run": 1,
-    "seq": 3
+    "seq": 2
    },
    {
     "idx": 6,
