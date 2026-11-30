@@ -1,5 +1,5 @@
 {
- "written_at": "2026-11-30T16:00:26Z",
+ "written_at": "2026-11-30T16:20:25Z",
  "source": "Prep Schedule MCS Discrepancy Check 4.9",
  "contracts": {
   "0000032123": {
@@ -752,7 +752,7 @@
    "delivered": []
   },
   "0000032280": {
-   "read_at": "2026-11-30T15:30:28Z",
+   "read_at": "2026-11-30T16:10:30Z",
    "lines": [],
    "delivered": [
     {
@@ -1163,7 +1163,7 @@
    "delivered": []
   },
   "0000032297": {
-   "read_at": "2026-11-30T15:30:34Z",
+   "read_at": "2026-11-30T16:10:36Z",
    "lines": [
     {
      "type": "Chemiloo",
@@ -1189,7 +1189,7 @@
    "delivered": []
   },
   "0000032293": {
-   "read_at": "2026-11-30T15:30:33Z",
+   "read_at": "2026-11-30T16:10:35Z",
    "lines": [],
    "delivered": []
   },
@@ -1267,7 +1267,7 @@
    ]
   },
   "0000032292": {
-   "read_at": "2026-11-30T15:30:31Z",
+   "read_at": "2026-11-30T16:10:34Z",
    "lines": [
     {
      "type": "Solar Loo Single",
@@ -1280,10 +1280,30 @@
    "delivered": []
   },
   "0000032286": {
-   "read_at": "2026-11-30T15:30:30Z",
+   "read_at": "2026-11-30T16:10:32Z",
    "lines": [
     {
      "type": "Chemiloo",
+     "config": "",
+     "fleet": null,
+     "qty": 2,
+     "delivery": "2026-12-03"
+    }
+   ],
+   "delivered": []
+  },
+  "0000032295": {
+   "read_at": "2026-11-30T16:10:24Z",
+   "lines": [
+    {
+     "type": "IBC",
+     "config": "",
+     "fleet": null,
+     "qty": 1,
+     "delivery": "2026-12-03"
+    },
+    {
+     "type": "IBC",
      "config": "",
      "fleet": null,
      "qty": 2,
