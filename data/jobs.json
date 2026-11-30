@@ -23567,6 +23567,23 @@
         "added_by": "MCS Auto",
         "timestamp": "30/11/2026 09:30",
         "date_moved_by": "MCS Auto"
+      },
+      {
+        "type": "On Hire",
+        "customer": "Bethell Plant Services Ltd",
+        "postcode": "",
+        "contract_number": "0000032295",
+        "units": {
+          "IBC": 3
+        },
+        "haulage": "None",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 1x Winterisation/Seasonal Package; 1x Trace Heating (per 2m Run inc. Lagging); 4x Fitter Labour per Hour (4H min); 1x Supply; 1x Initial Water Fill; 1x Weekly Water Fill; 1x Pump",
+        "added_by": "MCS Auto",
+        "timestamp": "30/11/2026 16:10"
       }
     ],
     "2026-12-09": [
