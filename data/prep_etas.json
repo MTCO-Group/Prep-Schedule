@@ -1,10 +1,10 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-11-30T16:37:35+00:00",
- "matched": 34,
+ "generated_at": "2026-11-30T16:41:39+00:00",
+ "matched": 35,
  "other_day": 2,
- "kensite_hiab_jobs": 44,
+ "kensite_hiab_jobs": 45,
  "jobs": {
   "2026-11-02": [
    {
@@ -3093,6 +3093,26 @@
      "PO on this contract",
      "same postcode",
      "customer alike"
+    ]
+   },
+   {
+    "idx": 4,
+    "customer": "Aspire Construction Projects Ltd",
+    "postcode": "OL1 4EL",
+    "type": "Off Hire",
+    "contract": "0000032230",
+    "state": "",
+    "time": "",
+    "note": "In Big Change, not on a run on the AES planner yet",
+    "bigchange_ids": [
+     206091995
+    ],
+    "refs": [
+     "AES/66901"
+    ],
+    "bc_customer": "77 Ripponden Rd",
+    "why": [
+     "same postcode"
     ]
    }
   ],
