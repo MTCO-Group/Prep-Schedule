@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-11-30T16:19:08+00:00",
+ "generated_at": "2026-11-30T16:37:35+00:00",
  "matched": 34,
  "other_day": 2,
  "kensite_hiab_jobs": 44,
@@ -2960,7 +2960,7 @@
     ],
     "driver": "RS",
     "run": 1,
-    "seq": 5
+    "seq": 2
    },
    {
     "idx": 3,
@@ -2968,9 +2968,9 @@
     "postcode": "M31 4LW",
     "type": "Off Hire",
     "contract": "0000029899",
-    "state": "",
-    "time": "",
-    "note": "In Big Change, not on a run on the AES planner yet",
+    "state": "planned",
+    "time": "11:10",
+    "note": "From the AES planner (CR run 1), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      206028988,
      206029108,
@@ -2986,7 +2986,10 @@
     "bc_customer": "Calson Solutions",
     "why": [
      "same postcode"
-    ]
+    ],
+    "driver": "CR",
+    "run": 1,
+    "seq": 2
    },
    {
     "idx": 4,
@@ -2994,9 +2997,9 @@
     "postcode": "M31 4LW",
     "type": "Off Hire",
     "contract": "0000029910",
-    "state": "",
-    "time": "",
-    "note": "In Big Change, not on a run on the AES planner yet",
+    "state": "planned",
+    "time": "11:10",
+    "note": "From the AES planner (CR run 1), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      206028988,
      206029108,
@@ -3012,7 +3015,10 @@
     "bc_customer": "Calson Solutions",
     "why": [
      "same postcode"
-    ]
+    ],
+    "driver": "CR",
+    "run": 1,
+    "seq": 2
    }
   ],
   "2026-12-07": [
