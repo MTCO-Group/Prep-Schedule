@@ -22372,23 +22372,6 @@
         "added_by": "Peter",
         "timestamp": "30/11/2026 11:10",
         "date_moved_by": "MCS Auto"
-      },
-      {
-        "type": "On Hire",
-        "customer": "Civil",
-        "postcode": "",
-        "contract_number": "0000032297",
-        "units": {
-          "Chemiloo": 1
-        },
-        "haulage": "Internal Haulage",
-        "haulage_who": "",
-        "livery": "",
-        "livery_note": "",
-        "install_dismantle": false,
-        "notes": "Auto-added from MCS. Check details before prepping.",
-        "added_by": "MCS Auto",
-        "timestamp": "30/11/2026 13:30"
       }
     ],
     "2026-11-24": [
@@ -23260,6 +23243,24 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 2x Meeting Room Table",
         "added_by": "MCS Auto",
         "timestamp": "30/11/2026 11:20"
+      },
+      {
+        "type": "On Hire",
+        "customer": "Civil",
+        "postcode": "",
+        "contract_number": "0000032297",
+        "units": {
+          "Chemiloo": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Date moved by MCS Auto from 30/11/2026 to 01/12/2026 on 30/11/2026 13:40",
+        "added_by": "MCS Auto",
+        "timestamp": "30/11/2026 13:40",
+        "date_moved_by": "MCS Auto"
       }
     ],
     "2026-12-02": [
