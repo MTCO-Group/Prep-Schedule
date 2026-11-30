@@ -8930,25 +8930,6 @@
         "notes": "",
         "added_by": "Peter",
         "timestamp": "06/07/2026 09:08"
-      },
-      {
-        "customer": "M GROUP",
-        "postcode": "FY4 5LB",
-        "contract_number": "0000031593",
-        "type": "Off Hire",
-        "site_move_type": "",
-        "units": {
-          "Steps": 2
-        },
-        "av_configs": {},
-        "install_dismantle": false,
-        "haulage": "Internal Haulage",
-        "haulage_who": "",
-        "livery": "Standard Livery",
-        "livery_note": "",
-        "notes": "",
-        "added_by": "Peter",
-        "timestamp": "06/07/2026 13:38"
       }
     ],
     "2026-07-15": [
@@ -22370,6 +22351,26 @@
             "Canteen": 1
           }
         },
+        "date_moved_by": "MCS Auto"
+      },
+      {
+        "customer": "M GROUP",
+        "postcode": "FY4 5LB",
+        "contract_number": "0000031593",
+        "type": "Off Hire",
+        "site_move_type": "",
+        "units": {
+          "Steps": 2
+        },
+        "av_configs": {},
+        "install_dismantle": false,
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "Standard Livery",
+        "livery_note": "",
+        "notes": "Return date moved by MCS Auto from 07/07/2026 to 30/11/2026 on 30/11/2026 11:10",
+        "added_by": "Peter",
+        "timestamp": "30/11/2026 11:10",
         "date_moved_by": "MCS Auto"
       }
     ],
