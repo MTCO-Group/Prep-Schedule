@@ -1,5 +1,5 @@
 {
- "written_at": "2026-12-01T09:40:33Z",
+ "written_at": "2026-12-01T10:20:33Z",
  "source": "Prep Schedule MCS Discrepancy Check 4.9",
  "contracts": {
   "0000032179": {
@@ -597,13 +597,75 @@
    ]
   },
   "0000032257": {
-   "read_at": "2026-12-01T09:30:45Z",
+   "read_at": "2026-12-01T10:10:46Z",
    "lines": [
     {
      "type": "32ft AV",
      "config": "Meeting Room",
      "fleet": null,
      "qty": 1,
+     "delivery": "2026-12-07"
+    }
+   ],
+   "delivered": []
+  },
+  "0000032300": {
+   "read_at": "2026-12-01T10:10:35Z",
+   "lines": [
+    {
+     "type": "32ft AV",
+     "config": "Canteen",
+     "fleet": null,
+     "qty": 2,
+     "delivery": "2026-12-07"
+    },
+    {
+     "type": "32ft AV",
+     "config": "Drying Room",
+     "fleet": null,
+     "qty": 2,
+     "delivery": "2026-12-07"
+    },
+    {
+     "type": "2+1",
+     "config": "",
+     "fleet": null,
+     "qty": 2,
+     "delivery": "2026-12-07"
+    },
+    {
+     "type": "Tank",
+     "config": "",
+     "fleet": null,
+     "qty": 2,
+     "delivery": "2026-12-07"
+    },
+    {
+     "type": "Steps",
+     "config": "",
+     "fleet": null,
+     "qty": 4,
+     "delivery": "2026-12-07"
+    },
+    {
+     "type": "IBC",
+     "config": "",
+     "fleet": null,
+     "qty": 2,
+     "delivery": "2026-12-07"
+    },
+    {
+     "type": "32ft AV",
+     "config": "Office",
+     "fleet": null,
+     "qty": 2,
+     "delivery": "2026-12-07"
+    },
+    {
+     "type": "10ft Store",
+     "config": "",
+     "fleet": null,
+     "qty": 2,
      "delivery": "2026-12-07"
     }
    ],
@@ -867,7 +929,7 @@
    "delivered": []
   },
   "0000032265": {
-   "read_at": "2026-12-01T09:30:46Z",
+   "read_at": "2026-12-01T10:10:48Z",
    "lines": [],
    "delivered": [
     {
@@ -885,12 +947,12 @@
    ]
   },
   "0000032296": {
-   "read_at": "2026-12-01T09:30:51Z",
+   "read_at": "2026-12-01T10:10:57Z",
    "lines": [],
    "delivered": []
   },
   "0000032297": {
-   "read_at": "2026-12-01T09:30:52Z",
+   "read_at": "2026-12-01T10:10:59Z",
    "lines": [
     {
      "type": "Chemiloo",
@@ -903,7 +965,7 @@
    "delivered": []
   },
   "0000032299": {
-   "read_at": "2026-12-01T09:30:52Z",
+   "read_at": "2026-12-01T10:11:00Z",
    "lines": [
     {
      "type": "Chemiloo",
@@ -916,12 +978,12 @@
    "delivered": []
   },
   "0000032293": {
-   "read_at": "2026-12-01T09:30:50Z",
+   "read_at": "2026-12-01T10:10:54Z",
    "lines": [],
    "delivered": []
   },
   "0000032271": {
-   "read_at": "2026-12-01T09:30:47Z",
+   "read_at": "2026-12-01T10:10:50Z",
    "lines": [
     {
      "type": "20ft Store",
@@ -934,7 +996,7 @@
    "delivered": []
   },
   "0000032094": {
-   "read_at": "2026-12-01T09:30:42Z",
+   "read_at": "2026-12-01T10:10:42Z",
    "lines": [
     {
      "type": "24ft AV",
@@ -994,7 +1056,7 @@
    ]
   },
   "0000032292": {
-   "read_at": "2026-12-01T09:30:50Z",
+   "read_at": "2026-12-01T10:10:53Z",
    "lines": [
     {
      "type": "Solar Loo Single",
@@ -1007,7 +1069,7 @@
    "delivered": []
   },
   "0000032286": {
-   "read_at": "2026-12-01T09:30:49Z",
+   "read_at": "2026-12-01T10:10:51Z",
    "lines": [
     {
      "type": "Chemiloo",
@@ -1020,7 +1082,7 @@
    "delivered": []
   },
   "0000032295": {
-   "read_at": "2026-12-01T09:30:51Z",
+   "read_at": "2026-12-01T10:10:56Z",
    "lines": [
     {
      "type": "IBC",
@@ -1102,7 +1164,7 @@
    "delivered": []
   },
   "0000032255": {
-   "read_at": "2026-12-01T09:30:46Z",
+   "read_at": "2026-12-01T10:10:45Z",
    "lines": [
     {
      "type": "32ft AV",
