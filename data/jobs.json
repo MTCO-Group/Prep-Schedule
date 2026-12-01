@@ -23309,28 +23309,6 @@
         "added_by": "MCS Auto",
         "timestamp": "01/12/2026 09:31",
         "date_moved_by": "MCS Auto"
-      },
-      {
-        "type": "On Hire",
-        "customer": "F B Site Services Ltd",
-        "postcode": "",
-        "contract_number": "0000032304",
-        "units": {
-          "24ft AV": 1
-        },
-        "haulage": "Internal Haulage",
-        "haulage_who": "",
-        "livery": "",
-        "livery_note": "",
-        "install_dismantle": false,
-        "notes": "Auto-added from MCS. Check details before prepping.",
-        "added_by": "MCS Auto",
-        "timestamp": "01/12/2026 13:00",
-        "av_configs": {
-          "24ft AV": {
-            "Drying Room": 1
-          }
-        }
       }
     ],
     "2026-12-02": [
@@ -24041,6 +24019,31 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Site: HILLHOUSE SIDINGS, ALDER STREET, HUDDERSFIELD, , HD1 6LD | Return date moved by MCS Auto from 07/10/2026 to 22/12/2026 on 01/12/2026 09:31",
         "added_by": "MCS Auto",
         "timestamp": "01/12/2026 09:31",
+        "date_moved_by": "MCS Auto"
+      }
+    ],
+    "2026-12-15": [
+      {
+        "type": "On Hire",
+        "customer": "F B Site Services Ltd",
+        "postcode": "",
+        "contract_number": "0000032304",
+        "units": {
+          "24ft AV": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Date moved by MCS Auto from 01/12/2026 to 15/12/2026 on 01/12/2026 16:00",
+        "added_by": "MCS Auto",
+        "timestamp": "01/12/2026 16:00",
+        "av_configs": {
+          "24ft AV": {
+            "Drying Room": 1
+          }
+        },
         "date_moved_by": "MCS Auto"
       }
     ]
