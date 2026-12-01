@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-01T16:04:01+00:00",
+ "generated_at": "2026-12-01T17:14:35+00:00",
  "matched": 34,
  "other_day": 2,
  "kensite_hiab_jobs": 44,
@@ -3626,7 +3626,7 @@
     "contract": "0000030946",
     "haulier": "AES",
     "po": "01-003615",
-    "po_status": "Authorised",
+    "po_status": "Received",
     "supplier_code": "AIN002",
     "note": "PO 01-003615 with Ainscough Environmental Services, raised Wed 18 Nov, which is AES, so this is really Kensite haulage"
    },
