@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-01T10:10:51+00:00",
+ "generated_at": "2026-12-01T10:14:56+00:00",
  "matched": 32,
  "other_day": 2,
  "kensite_hiab_jobs": 42,
@@ -2571,6 +2571,8 @@
     "refs": [],
     "bc_customer": "Civil & Construction  Solutions",
     "why": [
+     "PO on the account",
+     "same postcode",
      "same customer"
     ]
    },
@@ -2589,6 +2591,8 @@
     "refs": [],
     "bc_customer": "Link Contracting",
     "why": [
+     "PO on the account",
+     "same postcode",
      "same customer"
     ]
    },
@@ -3119,6 +3123,7 @@
     ],
     "bc_customer": "77 Ripponden Rd",
     "why": [
+     "PO on this contract",
      "same postcode"
     ]
    }
