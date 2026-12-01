@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-01T09:39:50+00:00",
+ "generated_at": "2026-12-01T09:41:56+00:00",
  "matched": 32,
  "other_day": 2,
  "kensite_hiab_jobs": 41,
@@ -2412,8 +2412,8 @@
     "type": "Off Hire",
     "contract": "0000031644",
     "state": "live",
-    "time": "09:40",
-    "note": "On the way, 1 min from their last drop (FY5 5EE) in traffic",
+    "time": "10:30",
+    "note": "On the way, 71 min from their last drop (WN7 2XG) in traffic (set when it went live at 09:17)",
     "bigchange_ids": [
      204839737,
      204839849,
@@ -2559,9 +2559,9 @@
     "postcode": "",
     "type": "On Hire",
     "contract": "0000032297",
-    "state": "planned",
-    "time": "08:55",
-    "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
+    "state": "live",
+    "time": "10:10",
+    "note": "On the way, 29 min from their last drop (WN8 7DA) in traffic",
     "bigchange_ids": [
      206064834
     ],
@@ -2569,10 +2569,7 @@
     "bc_customer": "Civil & Construction  Solutions",
     "why": [
      "same customer"
-    ],
-    "driver": "RS",
-    "run": 1,
-    "seq": 2
+    ]
    },
    {
     "idx": 10,
@@ -3704,6 +3701,12 @@
    "time": "08:15",
    "note": "On the way, 35 min from the depot in traffic",
    "at": "07:39",
+   "day": "2026-12-01"
+  },
+  "206064834": {
+   "time": "10:10",
+   "note": "On the way, 29 min from their last drop (WN8 7DA) in traffic",
+   "at": "09:41",
    "day": "2026-12-01"
   },
   "206086511": {
