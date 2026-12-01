@@ -1,10 +1,10 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-11-30T16:43:42+00:00",
- "matched": 35,
+ "generated_at": "2026-12-01T00:00:19+00:00",
+ "matched": 31,
  "other_day": 2,
- "kensite_hiab_jobs": 45,
+ "kensite_hiab_jobs": 40,
  "jobs": {
   "2026-11-02": [
    {
@@ -3656,40 +3656,9 @@
    }
   ]
  },
- "live_fixed": {
-  "205046255": {
-   "time": "13:50",
-   "note": "On the way, 57 min from the depot in traffic",
-   "at": "12:53",
-   "day": "2026-11-30"
-  },
-  "205278165": {
-   "time": "14:05",
-   "note": "On the way, 68 min from their last drop (FY4 5LB) in traffic",
-   "at": "12:53",
-   "day": "2026-11-30"
-  },
-  "205278265": {
-   "time": "08:30",
-   "note": "On the way, 62 min from the depot in traffic",
-   "at": "07:25",
-   "day": "2026-11-30"
-  },
-  "205527689": {
-   "time": "12:35",
-   "note": "On the way, 56 min from their last drop (LS29 6AR) in traffic",
-   "at": "11:39",
-   "day": "2026-11-30"
-  },
-  "205544259": {
-   "time": "08:50",
-   "note": "On the way, 57 min from the depot in traffic",
-   "at": "07:50",
-   "day": "2026-11-30"
-  }
- },
+ "live_fixed": {},
  "kept": {
-  "past_days": 20,
+  "past_days": 21,
   "done_rows": 0
  }
 }
