@@ -23309,6 +23309,28 @@
         "added_by": "MCS Auto",
         "timestamp": "01/12/2026 09:31",
         "date_moved_by": "MCS Auto"
+      },
+      {
+        "type": "On Hire",
+        "customer": "F B Site Services Ltd",
+        "postcode": "",
+        "contract_number": "0000032304",
+        "units": {
+          "24ft AV": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping.",
+        "added_by": "MCS Auto",
+        "timestamp": "01/12/2026 13:00",
+        "av_configs": {
+          "24ft AV": {
+            "Drying Room": 1
+          }
+        }
       }
     ],
     "2026-12-02": [
@@ -23875,6 +23897,46 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Split delivery #1 - later drop on this contract | Site: Marine Road East, Morecambe, Lancs, , LA4 6AY | Also on contract: 1x Hot wash 110v",
         "added_by": "MCS Auto",
         "timestamp": "26/11/2026 09:31"
+      },
+      {
+        "type": "On Hire",
+        "customer": "F B Site Services Ltd",
+        "postcode": "",
+        "contract_number": "0000032302",
+        "units": {
+          "20ft AV": 1,
+          "24ft AV": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping.",
+        "added_by": "MCS Auto",
+        "timestamp": "01/12/2026 13:00",
+        "av_configs": {
+          "20ft AV": {
+            "Canteen": 1
+          }
+        }
+      },
+      {
+        "type": "On Hire",
+        "customer": "F B Site Services Ltd",
+        "postcode": "",
+        "contract_number": "0000032303",
+        "units": {
+          "3+1": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping.",
+        "added_by": "MCS Auto",
+        "timestamp": "01/12/2026 13:00"
       }
     ],
     "2026-12-08": [
