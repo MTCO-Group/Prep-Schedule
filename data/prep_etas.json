@@ -1,8 +1,8 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-01T14:45:47+00:00",
- "matched": 33,
+ "generated_at": "2026-12-01T16:01:49+00:00",
+ "matched": 34,
  "other_day": 2,
  "kensite_hiab_jobs": 44,
  "jobs": {
@@ -3221,6 +3221,36 @@
     "why": [
      "same postcode",
      "customer alike"
+    ]
+   }
+  ],
+  "2026-12-15": [
+   {
+    "idx": 0,
+    "customer": "F B Site Services Ltd",
+    "postcode": "",
+    "type": "On Hire",
+    "contract": "0000032304",
+    "state": "",
+    "time": "",
+    "note": "In Big Change, not on a run on the AES planner yet",
+    "bigchange_ids": [
+     206207604,
+     206208469,
+     206210170,
+     206210367,
+     206210616
+    ],
+    "refs": [
+     "AES/66978",
+     "AES/66979",
+     "AES/66982",
+     "AES/66983",
+     "AES/66984"
+    ],
+    "bc_customer": "F B Site Services Ltd",
+    "why": [
+     "same customer"
     ]
    }
   ]
