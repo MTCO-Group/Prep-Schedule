@@ -1,10 +1,10 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-01T17:14:35+00:00",
- "matched": 34,
- "other_day": 2,
- "kensite_hiab_jobs": 44,
+ "generated_at": "2026-12-02T09:21:24+00:00",
+ "matched": 24,
+ "other_day": 1,
+ "kensite_hiab_jobs": 32,
  "jobs": {
   "2026-11-02": [
    {
@@ -2636,9 +2636,9 @@
     "postcode": "WV10 7DF",
     "type": "Off Hire",
     "contract": "0000031237",
-    "state": "planned",
+    "state": "live",
     "time": "09:25",
-    "note": "From the AES planner (CR run 1), worked from the run start, job lengths and drive times",
+    "note": "On the way, 110 min from the depot in traffic",
     "taken_as_aes": true,
     "bigchange_ids": [
      204954136,
@@ -2654,10 +2654,7 @@
     "why": [
      "PO on this contract",
      "same postcode"
-    ],
-    "driver": "CR",
-    "run": 1,
-    "seq": 1
+    ]
    },
    {
     "idx": 1,
@@ -2665,9 +2662,9 @@
     "postcode": "",
     "type": "On Hire",
     "contract": "0000032271",
-    "state": "planned",
-    "time": "07:40",
-    "note": "From the AES planner (RB run 1), worked from the run start, job lengths and drive times",
+    "state": "done",
+    "time": "07:55",
+    "note": "Completed in Big Change",
     "bigchange_ids": [
      205175766
     ],
@@ -2678,10 +2675,7 @@
     "why": [
      "same postcode",
      "same customer"
-    ],
-    "driver": "RB",
-    "run": 1,
-    "seq": 1
+    ]
    },
    {
     "idx": 4,
@@ -3711,75 +3705,15 @@
   ]
  },
  "live_fixed": {
-  "204839737": {
-   "time": "08:50",
-   "note": "On the way, 8 min from their last drop (FY6 7BY) in traffic",
-   "at": "08:41",
-   "day": "2026-12-01"
-  },
-  "204839849": {
-   "time": "09:40",
-   "note": "On the way, 1 min from their last drop (FY5 5EE) in traffic",
-   "at": "09:39",
-   "day": "2026-12-01"
-  },
-  "204840020": {
-   "time": "10:30",
-   "note": "On the way, 71 min from their last drop (WN7 2XG) in traffic",
-   "at": "09:17",
-   "day": "2026-12-01"
-  },
-  "204991716": {
-   "time": "09:10",
-   "note": "On the way, 81 min from the depot in traffic",
-   "at": "07:48",
-   "day": "2026-12-01"
-  },
-  "204991803": {
-   "time": "10:40",
-   "note": "On the way, 1 min from their last drop (M23 1EQ) in traffic",
-   "at": "10:39",
-   "day": "2026-12-01"
-  },
-  "205043063": {
-   "time": "07:30",
-   "note": "On the way, 18 min from the depot in traffic",
-   "at": "07:13",
-   "day": "2026-12-01"
-  },
-  "205043346": {
-   "time": "06:35",
-   "note": "On the way, 16 min from the depot in traffic",
-   "at": "06:15",
-   "day": "2026-12-01"
-  },
-  "206009606": {
-   "time": "08:15",
-   "note": "On the way, 35 min from the depot in traffic",
-   "at": "07:39",
-   "day": "2026-12-01"
-  },
-  "206015480": {
-   "time": "15:00",
-   "note": "On the way, 105 min from their last drop (PR7 4RP) in traffic",
-   "at": "13:13",
-   "day": "2026-12-01"
-  },
-  "206064834": {
-   "time": "10:10",
-   "note": "On the way, 29 min from their last drop (WN8 7DA) in traffic",
-   "at": "09:41",
-   "day": "2026-12-01"
-  },
-  "206086511": {
-   "time": "09:35",
-   "note": "On the way, 30 min from their last drop (WA3 2QD) in traffic",
-   "at": "09:06",
-   "day": "2026-12-01"
+  "204954136": {
+   "time": "09:25",
+   "note": "On the way, 110 min from the depot in traffic",
+   "at": "09:22",
+   "day": "2026-12-02"
   }
  },
  "kept": {
-  "past_days": 21,
+  "past_days": 22,
   "done_rows": 0
  }
 }
