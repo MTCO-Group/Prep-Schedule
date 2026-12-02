@@ -1,5 +1,5 @@
 {
- "written_at": "2026-12-02T11:50:48Z",
+ "written_at": "2026-12-02T12:10:42Z",
  "source": "Prep Schedule MCS Discrepancy Check 4.9",
  "contracts": {
   "0000032179": {
@@ -555,7 +555,7 @@
    ]
   },
   "0000032257": {
-   "read_at": "2026-12-02T11:30:44Z",
+   "read_at": "2026-12-02T12:10:47Z",
    "lines": [
     {
      "type": "32ft AV",
@@ -568,7 +568,7 @@
    "delivered": []
   },
   "0000032300": {
-   "read_at": "2026-12-02T11:30:53Z",
+   "read_at": "2026-12-02T12:10:55Z",
    "lines": [
     {
      "type": "32ft AV",
@@ -939,40 +939,39 @@
    "delivered": []
   },
   "0000032271": {
-   "read_at": "2026-12-02T11:30:45Z",
-   "lines": [
+   "read_at": "2026-12-02T12:10:48Z",
+   "lines": [],
+   "delivered": [
     {
      "type": "20ft Store",
      "config": "",
-     "fleet": null,
-     "qty": 1,
+     "fleet": "8889",
      "delivery": "2026-12-02"
     }
-   ],
-   "delivered": []
+   ]
   },
   "0000032306": {
-   "read_at": "2026-12-02T11:30:55Z",
+   "read_at": "2026-12-02T12:10:57Z",
    "lines": [
     {
      "type": "3+1",
      "config": "",
      "fleet": null,
      "qty": 2,
-     "delivery": "2026-12-02"
+     "delivery": "2026-12-04"
     },
     {
      "type": "Steps",
      "config": "",
      "fleet": null,
      "qty": 4,
-     "delivery": "2026-12-02"
+     "delivery": "2026-12-04"
     }
    ],
    "delivered": []
   },
   "0000032292": {
-   "read_at": "2026-12-02T11:30:48Z",
+   "read_at": "2026-12-02T12:10:51Z",
    "lines": [
     {
      "type": "Solar Loo Single",
@@ -985,7 +984,7 @@
    "delivered": []
   },
   "0000032286": {
-   "read_at": "2026-12-02T11:30:47Z",
+   "read_at": "2026-12-02T12:10:50Z",
    "lines": [
     {
      "type": "Chemiloo",
@@ -998,7 +997,7 @@
    "delivered": []
   },
   "0000032295": {
-   "read_at": "2026-12-02T11:30:50Z",
+   "read_at": "2026-12-02T12:10:52Z",
    "lines": [
     {
      "type": "IBC",
@@ -1011,7 +1010,7 @@
    "delivered": []
   },
   "0000032305": {
-   "read_at": "2026-12-02T11:30:54Z",
+   "read_at": "2026-12-02T12:10:56Z",
    "lines": [
     {
      "type": "20ft Store",
@@ -1146,7 +1145,7 @@
    ]
   },
   "0000032255": {
-   "read_at": "2026-12-02T11:30:42Z",
+   "read_at": "2026-12-02T12:10:45Z",
    "lines": [
     {
      "type": "32ft AV",
