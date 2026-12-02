@@ -1,5 +1,5 @@
 {
- "written_at": "2026-12-02T10:50:42Z",
+ "written_at": "2026-12-02T11:50:48Z",
  "source": "Prep Schedule MCS Discrepancy Check 4.9",
  "contracts": {
   "0000032179": {
@@ -555,7 +555,7 @@
    ]
   },
   "0000032257": {
-   "read_at": "2026-12-02T10:50:49Z",
+   "read_at": "2026-12-02T11:30:44Z",
    "lines": [
     {
      "type": "32ft AV",
@@ -568,7 +568,7 @@
    "delivered": []
   },
   "0000032300": {
-   "read_at": "2026-12-02T10:50:57Z",
+   "read_at": "2026-12-02T11:30:53Z",
    "lines": [
     {
      "type": "32ft AV",
@@ -939,7 +939,7 @@
    "delivered": []
   },
   "0000032271": {
-   "read_at": "2026-12-02T10:50:50Z",
+   "read_at": "2026-12-02T11:30:45Z",
    "lines": [
     {
      "type": "20ft Store",
@@ -951,68 +951,8 @@
    ],
    "delivered": []
   },
-  "0000032094": {
-   "read_at": "2026-12-02T10:50:44Z",
-   "lines": [
-    {
-     "type": "24ft AV",
-     "config": "Office",
-     "fleet": "8224",
-     "qty": 1,
-     "delivery": "2026-12-16"
-    },
-    {
-     "type": "24ft AV",
-     "config": "",
-     "fleet": "8174",
-     "qty": 1,
-     "delivery": "2026-12-16"
-    },
-    {
-     "type": "2+1",
-     "config": "",
-     "fleet": "8721",
-     "qty": 1,
-     "delivery": "2026-12-16"
-    },
-    {
-     "type": "Steps",
-     "config": "",
-     "fleet": null,
-     "qty": 1,
-     "delivery": "2026-12-16"
-    },
-    {
-     "type": "Steps",
-     "config": "",
-     "fleet": null,
-     "qty": 1,
-     "delivery": "2026-12-16"
-    }
-   ],
-   "delivered": [
-    {
-     "type": "24ft AV",
-     "config": "Office",
-     "fleet": "8224",
-     "delivery": "2026-12-16"
-    },
-    {
-     "type": "24ft AV",
-     "config": "",
-     "fleet": "8174",
-     "delivery": "2026-12-16"
-    },
-    {
-     "type": "2+1",
-     "config": "",
-     "fleet": "8721",
-     "delivery": "2026-12-16"
-    }
-   ]
-  },
   "0000032306": {
-   "read_at": "2026-12-02T10:51:00Z",
+   "read_at": "2026-12-02T11:30:55Z",
    "lines": [
     {
      "type": "3+1",
@@ -1032,7 +972,7 @@
    "delivered": []
   },
   "0000032292": {
-   "read_at": "2026-12-02T10:50:53Z",
+   "read_at": "2026-12-02T11:30:48Z",
    "lines": [
     {
      "type": "Solar Loo Single",
@@ -1045,7 +985,7 @@
    "delivered": []
   },
   "0000032286": {
-   "read_at": "2026-12-02T10:50:52Z",
+   "read_at": "2026-12-02T11:30:47Z",
    "lines": [
     {
      "type": "Chemiloo",
@@ -1058,7 +998,7 @@
    "delivered": []
   },
   "0000032295": {
-   "read_at": "2026-12-02T10:50:55Z",
+   "read_at": "2026-12-02T11:30:50Z",
    "lines": [
     {
      "type": "IBC",
@@ -1071,7 +1011,7 @@
    "delivered": []
   },
   "0000032305": {
-   "read_at": "2026-12-02T10:50:59Z",
+   "read_at": "2026-12-02T11:30:54Z",
    "lines": [
     {
      "type": "20ft Store",
@@ -1145,8 +1085,68 @@
    ],
    "delivered": []
   },
+  "0000032094": {
+   "read_at": "2026-12-02T10:50:44Z",
+   "lines": [
+    {
+     "type": "24ft AV",
+     "config": "Office",
+     "fleet": "8224",
+     "qty": 1,
+     "delivery": "2026-12-16"
+    },
+    {
+     "type": "24ft AV",
+     "config": "",
+     "fleet": "8174",
+     "qty": 1,
+     "delivery": "2026-12-16"
+    },
+    {
+     "type": "2+1",
+     "config": "",
+     "fleet": "8721",
+     "qty": 1,
+     "delivery": "2026-12-16"
+    },
+    {
+     "type": "Steps",
+     "config": "",
+     "fleet": null,
+     "qty": 1,
+     "delivery": "2026-12-16"
+    },
+    {
+     "type": "Steps",
+     "config": "",
+     "fleet": null,
+     "qty": 1,
+     "delivery": "2026-12-16"
+    }
+   ],
+   "delivered": [
+    {
+     "type": "24ft AV",
+     "config": "Office",
+     "fleet": "8224",
+     "delivery": "2026-12-16"
+    },
+    {
+     "type": "24ft AV",
+     "config": "",
+     "fleet": "8174",
+     "delivery": "2026-12-16"
+    },
+    {
+     "type": "2+1",
+     "config": "",
+     "fleet": "8721",
+     "delivery": "2026-12-16"
+    }
+   ]
+  },
   "0000032255": {
-   "read_at": "2026-12-02T10:50:47Z",
+   "read_at": "2026-12-02T11:30:42Z",
    "lines": [
     {
      "type": "32ft AV",
