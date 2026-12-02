@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-02T12:18:11+00:00",
+ "generated_at": "2026-12-02T13:15:35+00:00",
  "matched": 25,
  "other_day": 1,
  "kensite_hiab_jobs": 34,
@@ -2708,9 +2708,9 @@
     "postcode": "WA3 7PQ",
     "type": "Off Hire",
     "contract": "0000031940",
-    "state": "live",
-    "time": "13:15",
-    "note": "On the way, 79 min from their last drop (WV10 7DF) in traffic (set when it went live at 11:55)",
+    "state": "done",
+    "time": "13:13",
+    "note": "Completed in Big Change",
     "bigchange_ids": [
      205853001
     ],
