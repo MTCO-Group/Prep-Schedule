@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-02T10:50:47+00:00",
+ "generated_at": "2026-12-02T11:55:31+00:00",
  "matched": 25,
  "other_day": 1,
  "kensite_hiab_jobs": 34,
@@ -2708,9 +2708,9 @@
     "postcode": "WA3 7PQ",
     "type": "Off Hire",
     "contract": "0000031940",
-    "state": "planned",
-    "time": "10:55",
-    "note": "From the AES planner (RB run 1), worked from the run start, job lengths and drive times",
+    "state": "live",
+    "time": "13:15",
+    "note": "On the way, 79 min from their last drop (WV10 7DF) in traffic",
     "bigchange_ids": [
      205853001
     ],
@@ -2722,10 +2722,7 @@
      "PO on this contract",
      "same postcode",
      "same customer"
-    ],
-    "driver": "RB",
-    "run": 1,
-    "seq": 3
+    ]
    },
    {
     "idx": 6,
@@ -2985,9 +2982,9 @@
     "postcode": "M31 4LW",
     "type": "Off Hire",
     "contract": "0000029899",
-    "state": "planned",
-    "time": "11:10",
-    "note": "From the AES planner (CR run 1), worked from the run start, job lengths and drive times",
+    "state": "live",
+    "time": "12:40",
+    "note": "On the way, 43 min from the depot in traffic",
     "bigchange_ids": [
      206028988,
      206029108,
@@ -3003,10 +3000,7 @@
     "bc_customer": "Calson Solutions",
     "why": [
      "same postcode"
-    ],
-    "driver": "CR",
-    "run": 1,
-    "seq": 2
+    ]
    },
    {
     "idx": 4,
@@ -3014,9 +3008,9 @@
     "postcode": "M31 4LW",
     "type": "Off Hire",
     "contract": "0000029910",
-    "state": "planned",
-    "time": "11:10",
-    "note": "From the AES planner (CR run 1), worked from the run start, job lengths and drive times",
+    "state": "live",
+    "time": "12:40",
+    "note": "On the way, 43 min from the depot in traffic (set when it went live at 11:55)",
     "bigchange_ids": [
      206028988,
      206029108,
@@ -3032,10 +3026,7 @@
     "bc_customer": "Calson Solutions",
     "why": [
      "same postcode"
-    ],
-    "driver": "CR",
-    "run": 1,
-    "seq": 2
+    ]
    }
   ],
   "2026-12-07": [
@@ -3760,6 +3751,18 @@
    "note": "On the way, 110 min from the depot in traffic",
    "at": "09:22",
    "day": "2026-12-02"
+  },
+  "205853001": {
+   "time": "13:15",
+   "note": "On the way, 79 min from their last drop (WV10 7DF) in traffic",
+   "at": "11:55",
+   "day": "2026-12-02"
+  },
+  "206029475": {
+   "time": "12:40",
+   "note": "On the way, 43 min from the depot in traffic",
+   "at": "11:55",
+   "day": "2026-12-04"
   }
  },
  "kept": {
