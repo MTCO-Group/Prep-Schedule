@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-02T16:35:35+00:00",
+ "generated_at": "2026-12-02T16:41:43+00:00",
  "matched": 26,
  "other_day": 1,
  "kensite_hiab_jobs": 36,
@@ -3767,6 +3767,18 @@
     "po_status": "Authorised",
     "supplier_code": "NORT001",
     "note": "PO 01-003745 with Nortons Hiab Services, raised Fri 4 Dec"
+   },
+   {
+    "idx": 6,
+    "customer": "Proservice Building Services Marketplace Plc",
+    "type": "On Hire",
+    "postcode": "",
+    "contract": "0000032307",
+    "haulier": "",
+    "po": "",
+    "po_status": "",
+    "supplier_code": "",
+    "note": "No PO for this job's haulage in MCS"
    }
   ],
   "2026-12-07": [
