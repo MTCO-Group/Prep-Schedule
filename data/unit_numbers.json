@@ -1,5 +1,5 @@
 {
- "written_at": "2026-12-02T16:50:43Z",
+ "written_at": "2026-12-02T17:00:53Z",
  "source": "Prep Schedule MCS Discrepancy Check 4.9",
  "contracts": {
   "0000032179": {
@@ -887,7 +887,7 @@
    "delivered": []
   },
   "0000032265": {
-   "read_at": "2026-12-01T16:51:01Z",
+   "read_at": "2026-12-02T17:00:56Z",
    "lines": [],
    "delivered": [
     {
@@ -905,12 +905,12 @@
    ]
   },
   "0000032296": {
-   "read_at": "2026-12-01T16:51:09Z",
+   "read_at": "2026-12-02T17:00:59Z",
    "lines": [],
    "delivered": []
   },
   "0000032297": {
-   "read_at": "2026-12-01T16:51:11Z",
+   "read_at": "2026-12-02T17:01:01Z",
    "lines": [],
    "delivered": [
     {
@@ -922,7 +922,7 @@
    ]
   },
   "0000032299": {
-   "read_at": "2026-12-01T16:51:13Z",
+   "read_at": "2026-12-02T17:01:03Z",
    "lines": [],
    "delivered": [
     {
@@ -934,7 +934,7 @@
    ]
   },
   "0000032293": {
-   "read_at": "2026-12-01T16:51:07Z",
+   "read_at": "2026-12-02T17:00:58Z",
    "lines": [],
    "delivered": []
   },
@@ -1065,7 +1065,7 @@
    "delivered": []
   },
   "0000032094": {
-   "read_at": "2026-12-02T10:50:44Z",
+   "read_at": "2026-12-02T17:00:50Z",
    "lines": [
     {
      "type": "24ft AV",
@@ -1098,6 +1098,13 @@
     {
      "type": "Steps",
      "config": "",
+     "fleet": null,
+     "qty": 1,
+     "delivery": "2026-12-16"
+    },
+    {
+     "type": "24ft AV",
+     "config": "Meeting Room",
      "fleet": null,
      "qty": 1,
      "delivery": "2026-12-16"
