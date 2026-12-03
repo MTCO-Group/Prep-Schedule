@@ -1,10 +1,10 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-03T10:13:43+00:00",
- "matched": 23,
+ "generated_at": "2026-12-03T10:21:57+00:00",
+ "matched": 24,
  "other_day": 0,
- "kensite_hiab_jobs": 34,
+ "kensite_hiab_jobs": 35,
  "jobs": {
   "2026-11-02": [
    {
@@ -3161,6 +3161,28 @@
     ],
     "bc_customer": "TOTAL UK",
     "why": [
+     "same customer"
+    ]
+   },
+   {
+    "idx": 9,
+    "customer": "Rosslee Construction",
+    "postcode": "BB4 5QJ",
+    "type": "Off Hire",
+    "contract": "0000032246",
+    "state": "",
+    "time": "",
+    "note": "In Big Change, not on a run on the AES planner yet",
+    "bigchange_ids": [
+     206090928
+    ],
+    "refs": [
+     "AES/66900"
+    ],
+    "bc_customer": "Rosslee construction",
+    "why": [
+     "PO on this contract",
+     "same postcode",
      "same customer"
     ]
    }
