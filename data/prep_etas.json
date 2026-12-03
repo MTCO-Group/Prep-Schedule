@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-03T15:05:28+00:00",
+ "generated_at": "2026-12-03T15:34:10+00:00",
  "matched": 24,
  "other_day": 1,
  "kensite_hiab_jobs": 36,
@@ -3892,18 +3892,6 @@
     "type": "On Hire",
     "postcode": "",
     "contract": "0000032307",
-    "haulier": "",
-    "po": "",
-    "po_status": "",
-    "supplier_code": "",
-    "note": "No PO for this job's haulage in MCS"
-   },
-   {
-    "idx": 7,
-    "customer": "PAS (NW) Ltd",
-    "type": "On Hire",
-    "postcode": "",
-    "contract": "0000032314",
     "haulier": "",
     "po": "",
     "po_status": "",
