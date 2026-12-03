@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-03T14:09:18+00:00",
+ "generated_at": "2026-12-03T14:46:54+00:00",
  "matched": 24,
  "other_day": 1,
  "kensite_hiab_jobs": 36,
@@ -2840,9 +2840,9 @@
     "postcode": "BB2 3UY",
     "type": "Off Hire",
     "contract": "0000032077",
-    "state": "planned",
-    "time": "17:50",
-    "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
+    "state": "done",
+    "time": "14:46",
+    "note": "Completed in Big Change",
     "taken_as_aes": true,
     "bigchange_ids": [
      205763662
@@ -2854,10 +2854,7 @@
     "why": [
      "same postcode",
      "same customer"
-    ],
-    "driver": "RS",
-    "run": 1,
-    "seq": 5
+    ]
    },
    {
     "idx": 3,
