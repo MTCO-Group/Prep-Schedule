@@ -1,10 +1,10 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-02T16:41:43+00:00",
- "matched": 26,
- "other_day": 1,
- "kensite_hiab_jobs": 36,
+ "generated_at": "2026-12-03T00:00:11+00:00",
+ "matched": 21,
+ "other_day": 0,
+ "kensite_hiab_jobs": 30,
  "jobs": {
   "2026-11-02": [
    {
@@ -3308,6 +3308,55 @@
      "same customer"
     ]
    }
+  ],
+  "2026-12-17": [
+   {
+    "idx": 0,
+    "customer": "Manchester and Cheshire",
+    "postcode": "SK12 1NW",
+    "type": "Off Hire",
+    "contract": "0000031163",
+    "state": "",
+    "time": "",
+    "note": "In Big Change, not on a run on the AES planner yet",
+    "bigchange_ids": [
+     203631511,
+     203631793
+    ],
+    "refs": [
+     "AES/64642",
+     "AES/64643"
+    ],
+    "bc_customer": "Manchester and Cheshire Construction",
+    "why": [
+     "same postcode",
+     "same customer"
+    ]
+   },
+   {
+    "idx": 1,
+    "customer": "Manchester and Cheshire",
+    "postcode": "SK12 1NW",
+    "type": "Off Hire",
+    "contract": "0000031271",
+    "state": "",
+    "time": "",
+    "note": "In Big Change, not on a run on the AES planner yet",
+    "bigchange_ids": [
+     203631511,
+     203631793
+    ],
+    "refs": [
+     "AES/64642",
+     "AES/64643"
+    ],
+    "bc_customer": "Manchester and Cheshire Construction",
+    "why": [
+     "PO on this contract",
+     "same postcode",
+     "same customer"
+    ]
+   }
   ]
  },
  "hauliers": {
@@ -3820,48 +3869,32 @@
     "supplier_code": "AIN002",
     "note": "PO 01-003753 with Ainscough Environmental Services, raised Thu 10 Dec, which is AES, so this is really Kensite haulage"
    }
+  ],
+  "2026-12-17": [
+   {
+    "idx": 2,
+    "customer": "Pinington Ltd",
+    "type": "Off Hire",
+    "postcode": "LA4 6AY",
+    "contract": "0000031878#1",
+    "haulier": "",
+    "po": "",
+    "po_status": "",
+    "supplier_code": "",
+    "note": "No PO for this job's haulage in MCS"
+   }
   ]
  },
  "live_fixed": {
-  "204953608": {
-   "time": "13:00",
-   "note": "On the way, 53 min from their last drop (M3 6WP) in traffic",
-   "at": "12:05",
-   "day": "2026-12-02"
-  },
-  "204954136": {
-   "time": "09:25",
-   "note": "On the way, 110 min from the depot in traffic",
-   "at": "09:22",
-   "day": "2026-12-02"
-  },
-  "205641850": {
-   "time": "15:30",
-   "note": "On the way, 105 min from their last drop (WV10 7DF) in traffic",
-   "at": "13:44",
-   "day": "2026-12-02"
-  },
-  "205853001": {
-   "time": "13:15",
-   "note": "On the way, 79 min from their last drop (WV10 7DF) in traffic",
-   "at": "11:55",
-   "day": "2026-12-02"
-  },
   "206029475": {
    "time": "12:40",
    "note": "On the way, 43 min from the depot in traffic",
    "at": "11:55",
    "day": "2026-12-04"
-  },
-  "206233671": {
-   "time": "13:55",
-   "note": "On the way, 99 min from their last drop (WV10 7DF) in traffic",
-   "at": "12:16",
-   "day": "2026-12-02"
   }
  },
  "kept": {
-  "past_days": 22,
-  "done_rows": 1
+  "past_days": 23,
+  "done_rows": 0
  }
 }
