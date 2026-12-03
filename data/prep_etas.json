@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-03T08:56:18+00:00",
+ "generated_at": "2026-12-03T09:30:14+00:00",
  "matched": 22,
  "other_day": 0,
  "kensite_hiab_jobs": 30,
@@ -2816,9 +2816,9 @@
     "postcode": "LL13 0TS",
     "type": "Off Hire",
     "contract": "0000032105",
-    "state": "live",
-    "time": "10:05",
-    "note": "On the way, 114 min from the depot in traffic (set when it went live at 08:09)",
+    "state": "planned",
+    "time": "08:50",
+    "note": "From the AES planner (DF run 1), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      205429339,
      205429635
@@ -2832,7 +2832,10 @@
      "PO on this contract",
      "same postcode",
      "same customer"
-    ]
+    ],
+    "driver": "DF",
+    "run": 1,
+    "seq": 1
    },
    {
     "idx": 2,
