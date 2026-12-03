@@ -22136,6 +22136,40 @@
             "Office": 2
           }
         }
+      },
+      {
+        "type": "On Hire",
+        "customer": "Chandos Civil Engineering Ltd",
+        "postcode": "",
+        "contract_number": "0000032308",
+        "units": {
+          "20ft Store": 2
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping.",
+        "added_by": "MCS Auto",
+        "timestamp": "03/12/2026 09:31"
+      },
+      {
+        "type": "On Hire",
+        "customer": "Sustain Commercial Solar Limited",
+        "postcode": "",
+        "contract_number": "0000032310",
+        "units": {
+          "Mobile Welfare": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 56x Initial Fuel Fill; 1x Initial Water Fill; 1x One Off Fuel Delivery (Per Litre)",
+        "added_by": "MCS Auto",
+        "timestamp": "03/12/2026 09:31"
       }
     ],
     "2026-11-23": [
@@ -24147,6 +24181,33 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Site: CITY ROAD, WORSLEY, MANCHESTER, , M28 1BD | Also on contract: 56x Initial Fuel Fill; 1x Initial Water Fill",
         "added_by": "MCS Auto",
         "timestamp": "02/12/2026 16:30"
+      },
+      {
+        "type": "On Hire",
+        "customer": "Leasium LTD",
+        "postcode": "",
+        "contract_number": "0000032309",
+        "units": {
+          "32ft AV": 2,
+          "Stairs": 1,
+          "2+1": 1,
+          "Tank": 1,
+          "Steps": 2
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 1x Double Stack/ Erect Staircase; 1x Destack; 1x Disposable Sanitary Bins. Pk10",
+        "added_by": "MCS Auto",
+        "timestamp": "03/12/2026 09:31",
+        "av_configs": {
+          "32ft AV": {
+            "Office": 1,
+            "Drying Room": 1
+          }
+        }
       }
     ]
   },
