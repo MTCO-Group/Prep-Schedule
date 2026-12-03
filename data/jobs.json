@@ -23905,6 +23905,21 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 1x 7ft COSHH Store",
         "added_by": "MCS Auto",
         "timestamp": "02/12/2026 16:40"
+      },
+      {
+        "type": "On Hire",
+        "customer": "PAS (NW) Ltd",
+        "postcode": "",
+        "contract_number": "0000032314",
+        "units": {},
+        "haulage": "External Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 1x ReHire Chemi Loo",
+        "added_by": "MCS Auto",
+        "timestamp": "03/12/2026 13:30"
       }
     ],
     "2026-12-14": [
