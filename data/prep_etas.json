@@ -1,10 +1,10 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-03T15:34:10+00:00",
- "matched": 24,
+ "generated_at": "2026-12-03T16:08:30+00:00",
+ "matched": 22,
  "other_day": 1,
- "kensite_hiab_jobs": 36,
+ "kensite_hiab_jobs": 32,
  "jobs": {
   "2026-11-02": [
    {
@@ -2835,28 +2835,6 @@
     ]
    },
    {
-    "idx": 2,
-    "customer": "Almond Civils Ltd",
-    "postcode": "BB2 3UY",
-    "type": "Off Hire",
-    "contract": "0000032077",
-    "state": "done",
-    "time": "14:46",
-    "note": "Completed in Big Change",
-    "taken_as_aes": true,
-    "bigchange_ids": [
-     205763662
-    ],
-    "refs": [
-     "AES/66260"
-    ],
-    "bc_customer": "Almond Civils",
-    "why": [
-     "same postcode",
-     "same customer"
-    ]
-   },
-   {
     "idx": 3,
     "customer": "Chandos Civil Engineering Ltd",
     "postcode": "OL2 7EQ",
@@ -2917,6 +2895,28 @@
     "bc_customer": "KC AUTOS",
     "why": [
      "PO on this contract",
+     "same postcode",
+     "same customer"
+    ]
+   },
+   {
+    "idx": 2,
+    "customer": "Almond Civils Ltd",
+    "postcode": "BB2 3UY",
+    "type": "Off Hire",
+    "contract": "0000032077",
+    "state": "done",
+    "time": "14:46",
+    "note": "Completed in Big Change",
+    "taken_as_aes": true,
+    "bigchange_ids": [
+     205763662
+    ],
+    "refs": [
+     "AES/66260"
+    ],
+    "bc_customer": "Almond Civils",
+    "why": [
      "same postcode",
      "same customer"
     ]
@@ -3082,29 +3082,6 @@
     "driver": "RB",
     "run": 3,
     "seq": 1
-   },
-   {
-    "idx": 3,
-    "customer": "E E Thompson & Son Ltd",
-    "postcode": "PR7 3HN",
-    "type": "Off Hire",
-    "contract": "0000031880",
-    "state": "",
-    "time": "",
-    "note": "In Big Change, not on a run on the AES planner yet",
-    "taken_as_aes": true,
-    "bigchange_ids": [
-     205533349
-    ],
-    "refs": [
-     "AES/66081"
-    ],
-    "bc_customer": "EE Thompson And sons Mayfield school",
-    "why": [
-     "PO on this contract",
-     "same postcode",
-     "customer alike"
-    ]
    },
    {
     "idx": 4,
@@ -3858,86 +3835,6 @@
     "supplier_code": "AIN002",
     "note": "PO 01-003595 with Ainscough Environmental Services, raised Tue 17 Nov, which is AES, so this is really Kensite haulage"
    }
-  ],
-  "2026-12-03": [
-   {
-    "idx": 2,
-    "customer": "Almond Civils Ltd",
-    "type": "Off Hire",
-    "postcode": "BB2 3UY",
-    "contract": "0000032077",
-    "haulier": "AES",
-    "po": "01-003708",
-    "po_status": "Authorised",
-    "supplier_code": "AIN002",
-    "note": "PO 01-003708 with Ainscough Environmental Services, raised Thu 3 Dec, which is AES, so this is really Kensite haulage"
-   }
-  ],
-  "2026-12-04": [
-   {
-    "idx": 5,
-    "customer": "Proservice Building Services Marketplace Plc",
-    "type": "On Hire",
-    "postcode": "",
-    "contract": "0000032306",
-    "haulier": "Nortons Hiab Services",
-    "po": "01-003745",
-    "po_status": "Authorised",
-    "supplier_code": "NORT001",
-    "note": "PO 01-003745 with Nortons Hiab Services, raised Fri 4 Dec"
-   },
-   {
-    "idx": 6,
-    "customer": "Proservice Building Services Marketplace Plc",
-    "type": "On Hire",
-    "postcode": "",
-    "contract": "0000032307",
-    "haulier": "",
-    "po": "",
-    "po_status": "",
-    "supplier_code": "",
-    "note": "No PO for this job's haulage in MCS"
-   }
-  ],
-  "2026-12-07": [
-   {
-    "idx": 1,
-    "customer": "AIS Vanguard Ltd",
-    "type": "On Hire",
-    "postcode": "",
-    "contract": "0000032257",
-    "haulier": "AES",
-    "po": "01-003596",
-    "po_status": "Authorised",
-    "supplier_code": "AIN002",
-    "note": "PO 01-003596 with Ainscough Environmental Services, raised Mon 23 Nov, which is AES, so this is really Kensite haulage"
-   },
-   {
-    "idx": 3,
-    "customer": "E E Thompson & Son Ltd",
-    "type": "Off Hire",
-    "postcode": "PR7 3HN",
-    "contract": "0000031880",
-    "haulier": "AES",
-    "po": "01-003672",
-    "po_status": "Authorised",
-    "supplier_code": "AIN002",
-    "note": "PO 01-003672 with Ainscough Environmental Services, raised Tue 24 Nov, which is AES, so this is really Kensite haulage"
-   }
-  ],
-  "2026-12-10": [
-   {
-    "idx": 0,
-    "customer": "Rowland Homes Ltd",
-    "type": "Off Hire",
-    "postcode": "M28 1BD",
-    "contract": "0000032277",
-    "haulier": "AES",
-    "po": "01-003753",
-    "po_status": "Authorised",
-    "supplier_code": "AIN002",
-    "note": "PO 01-003753 with Ainscough Environmental Services, raised Thu 10 Dec, which is AES, so this is really Kensite haulage"
-   }
   ]
  },
  "live_fixed": {
@@ -3986,6 +3883,6 @@
  },
  "kept": {
   "past_days": 23,
-  "done_rows": 0
+  "done_rows": 1
  }
 }
