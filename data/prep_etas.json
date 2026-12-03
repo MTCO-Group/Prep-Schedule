@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-03T11:19:53+00:00",
+ "generated_at": "2026-12-03T12:17:45+00:00",
  "matched": 24,
  "other_day": 1,
  "kensite_hiab_jobs": 35,
@@ -3050,22 +3050,14 @@
     "time": "",
     "note": "In Big Change, not on a run on the AES planner yet",
     "bigchange_ids": [
-     204013252,
-     204013911,
-     204014208,
-     204014961
+     205533349
     ],
     "refs": [
-     "AES/64892",
-     "AES/64893",
-     "AES/64894",
-     "AES/64895"
+     "AES/66081"
     ],
-    "bc_customer": "H H Smith&Sons",
+    "bc_customer": "EE Thompson And sons Mayfield school",
     "why": [
-     "PO on this contract",
-     "same postcode",
-     "same customer"
+     "customer alike"
     ]
    },
    {
