@@ -1,5 +1,5 @@
 {
- "written_at": "2026-12-03T09:31:18Z",
+ "written_at": "2026-12-03T09:40:51Z",
  "source": "Prep Schedule MCS Discrepancy Check 4.9",
  "contracts": {
   "0000032205": {
@@ -97,7 +97,7 @@
    ]
   },
   "0000032246": {
-   "read_at": "2026-12-02T09:40:43Z",
+   "read_at": "2026-12-03T09:40:53Z",
    "lines": [],
    "delivered": [
     {
@@ -583,6 +583,32 @@
      "config": "",
      "fleet": null,
      "qty": 2,
+     "delivery": "2026-12-07"
+    }
+   ],
+   "delivered": []
+  },
+  "0000032308": {
+   "read_at": "2026-12-03T09:31:09Z",
+   "lines": [
+    {
+     "type": "20ft Store",
+     "config": "",
+     "fleet": null,
+     "qty": 2,
+     "delivery": "2026-12-07"
+    }
+   ],
+   "delivered": []
+  },
+  "0000032310": {
+   "read_at": "2026-12-03T09:31:11Z",
+   "lines": [
+    {
+     "type": "Mobile Welfare",
+     "config": "",
+     "fleet": null,
+     "qty": 1,
      "delivery": "2026-12-07"
     }
    ],
@@ -1266,6 +1292,54 @@
      "fleet": null,
      "qty": 1,
      "delivery": "2026-12-15"
+    }
+   ],
+   "delivered": []
+  },
+  "0000032309": {
+   "read_at": "2026-12-03T09:31:11Z",
+   "lines": [
+    {
+     "type": "32ft AV",
+     "config": "Office",
+     "fleet": null,
+     "qty": 1,
+     "delivery": "2026-12-10"
+    },
+    {
+     "type": "Stairs",
+     "config": "",
+     "fleet": null,
+     "qty": 1,
+     "delivery": "2026-12-10"
+    },
+    {
+     "type": "32ft AV",
+     "config": "Drying Room",
+     "fleet": null,
+     "qty": 1,
+     "delivery": "2026-12-10"
+    },
+    {
+     "type": "2+1",
+     "config": "",
+     "fleet": null,
+     "qty": 1,
+     "delivery": "2026-12-10"
+    },
+    {
+     "type": "Tank",
+     "config": "",
+     "fleet": null,
+     "qty": 1,
+     "delivery": "2026-12-10"
+    },
+    {
+     "type": "Steps",
+     "config": "",
+     "fleet": null,
+     "qty": 2,
+     "delivery": "2026-12-10"
     }
    ],
    "delivered": []
