@@ -23937,6 +23937,21 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 1x ReHire Chemi Loo",
         "added_by": "MCS Auto",
         "timestamp": "03/12/2026 13:30"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "Artium Construction Limited",
+        "postcode": "BD18 3JZ",
+        "contract_number": "0000032123",
+        "units": {},
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: Shipley College, Saltaire, , BD18 3JZ | Also on contract: 80x Initial Fuel Fill; 1x Initial Water Fill; 1x ReHire Welfare Unit",
+        "added_by": "MCS Auto",
+        "timestamp": "04/12/2026 11:40"
       }
     ],
     "2026-12-14": [
