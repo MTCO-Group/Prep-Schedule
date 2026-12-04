@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-04T12:08:28+00:00",
+ "generated_at": "2026-12-04T12:20:43+00:00",
  "matched": 23,
  "other_day": 2,
  "kensite_hiab_jobs": 33,
@@ -2984,9 +2984,9 @@
     "postcode": "M31 4LW",
     "type": "Off Hire",
     "contract": "0000029899",
-    "state": "planned",
-    "time": "11:10",
-    "note": "From the AES planner (CR run 1), worked from the run start, job lengths and drive times",
+    "state": "live",
+    "time": "12:25",
+    "note": "On the way, 1 min from their last drop (M31 4LW) in traffic",
     "bigchange_ids": [
      206028988,
      206029108,
@@ -3002,10 +3002,7 @@
     "bc_customer": "Calson Solutions",
     "why": [
      "same postcode"
-    ],
-    "driver": "CR",
-    "run": 1,
-    "seq": 2
+    ]
    },
    {
     "idx": 4,
@@ -3013,9 +3010,9 @@
     "postcode": "M31 4LW",
     "type": "Off Hire",
     "contract": "0000029910",
-    "state": "planned",
-    "time": "11:10",
-    "note": "From the AES planner (CR run 1), worked from the run start, job lengths and drive times",
+    "state": "live",
+    "time": "12:25",
+    "note": "On the way, 1 min from their last drop (M31 4LW) in traffic (set when it went live at 12:20)",
     "bigchange_ids": [
      206028988,
      206029108,
@@ -3031,10 +3028,7 @@
     "bc_customer": "Calson Solutions",
     "why": [
      "same postcode"
-    ],
-    "driver": "CR",
-    "run": 1,
-    "seq": 2
+    ]
    },
    {
     "idx": 8,
@@ -4074,6 +4068,12 @@
    "time": "10:10",
    "note": "On the way, 87 min from the depot in traffic",
    "at": "08:53",
+   "day": "2026-12-04"
+  },
+  "206029282": {
+   "time": "12:25",
+   "note": "On the way, 1 min from their last drop (M31 4LW) in traffic",
+   "at": "12:20",
    "day": "2026-12-04"
   },
   "206029475": {
