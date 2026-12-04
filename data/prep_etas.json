@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-04T15:30:45+00:00",
+ "generated_at": "2026-12-04T16:12:01+00:00",
  "matched": 23,
  "other_day": 2,
  "kensite_hiab_jobs": 35,
@@ -4035,6 +4035,18 @@
     "po_status": "Authorised",
     "supplier_code": "AIN002",
     "note": "PO 01-003672 with Ainscough Environmental Services, raised Tue 24 Nov, which is AES, so this is really Kensite haulage"
+   },
+   {
+    "idx": 11,
+    "customer": "Parklands Services (NW)Ltd",
+    "type": "Off Hire",
+    "postcode": "CH42 7LE",
+    "contract": "0000032110",
+    "haulier": "",
+    "po": "",
+    "po_status": "",
+    "supplier_code": "",
+    "note": "No PO for this job's haulage in MCS"
    }
   ],
   "2026-12-10": [
