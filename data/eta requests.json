@@ -1,52 +1,22 @@
 {
-  "requests": [
-    {
-      "id": "93bf1bd0e3a2",
-      "day": "2026-11-30",
-      "idx": 1,
-      "customer": "A Connolly Limited",
-      "type": "Off Hire",
-      "postcode": "M31 4LW",
-      "bigchange_ids": [
-        205278165,
-        205278265
-      ],
-      "status": "failed",
-      "asked_at": "2026-11-30T13:29:44",
-      "done_at": "2026-11-30T13:30:00",
-      "sentence": "Big Change wouldn't give me the wagons' positions just now (RuntimeError: Big Change Live answered code 1)."
-    },
-    {
-      "id": "751f274d85fd",
-      "day": "2026-11-30",
-      "idx": 1,
-      "customer": "A Connolly Limited",
-      "type": "Off Hire",
-      "postcode": "M31 4LW",
-      "bigchange_ids": [
-        205278165,
-        205278265
-      ],
-      "status": "failed",
-      "asked_at": "2026-11-30T13:30:38",
-      "done_at": "2026-11-30T13:30:40",
-      "sentence": "Big Change wouldn't give me the wagons' positions just now (RuntimeError: Big Change Live answered code 1)."
-    },
-    {
-      "id": "a9421ba65063",
-      "day": "2026-12-04",
-      "idx": 0,
-      "customer": "Artium Construction Limited",
-      "type": "On Hire",
-      "postcode": "",
-      "bigchange_ids": [
-        205639921,
-        205640239,
-        205640408,
-        205640583
-      ],
-      "status": "queued",
-      "asked_at": "2026-12-04T09:30:31"
-    }
-  ]
+ "requests": [
+  {
+   "id": "a9421ba65063",
+   "day": "2026-12-04",
+   "idx": 0,
+   "customer": "Artium Construction Limited",
+   "type": "On Hire",
+   "postcode": "",
+   "bigchange_ids": [
+    205639921,
+    205640239,
+    205640408,
+    205640583
+   ],
+   "status": "failed",
+   "asked_at": "2026-12-04T09:30:31",
+   "done_at": "2026-12-04T09:32:43",
+   "sentence": "Big Change wouldn't give me the wagons' positions just now (RuntimeError: Big Change Live answered code 1)."
+  }
+ ]
 }
