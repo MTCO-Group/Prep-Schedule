@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-04T14:11:46+00:00",
+ "generated_at": "2026-12-04T14:47:20+00:00",
  "matched": 23,
  "other_day": 2,
  "kensite_hiab_jobs": 33,
@@ -2929,9 +2929,9 @@
     "postcode": "",
     "type": "On Hire",
     "contract": "0000032255",
-    "state": "planned",
-    "time": "08:40",
-    "note": "From the AES planner (RB run 1), worked from the run start, job lengths and drive times",
+    "state": "live",
+    "time": "14:50",
+    "note": "On the way, 1 min from their last drop (BD18 3JZ) in traffic",
     "bigchange_ids": [
      205639921,
      205640239,
@@ -2948,10 +2948,7 @@
     "why": [
      "PO on this contract",
      "same postcode"
-    ],
-    "driver": "RB",
-    "run": 1,
-    "seq": 1
+    ]
    },
    {
     "idx": 2,
@@ -3033,9 +3030,9 @@
     "postcode": "BD18 3JZ",
     "type": "Off Hire",
     "contract": "0000032123",
-    "state": "",
-    "time": "",
-    "note": "In Big Change, not on a run on the AES planner yet",
+    "state": "done",
+    "time": "14:46",
+    "note": "Completed in Big Change",
     "bigchange_ids": [
      206549340
     ],
@@ -4074,6 +4071,12 @@
    "time": "07:15",
    "note": "On the way, 78 min from the depot in traffic",
    "at": "05:54",
+   "day": "2026-12-04"
+  },
+  "205640408": {
+   "time": "14:50",
+   "note": "On the way, 1 min from their last drop (BD18 3JZ) in traffic",
+   "at": "14:47",
    "day": "2026-12-04"
   },
   "205640583": {
