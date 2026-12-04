@@ -22195,6 +22195,21 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Site: Cardinal Langley School, 380 Rochdale Road, MANCHESTER, , M24 2GL | Also on contract: 1x Initial Water Fill; 56x Fuel Shortage On Return (Per Litre)",
         "added_by": "MCS Auto",
         "timestamp": "03/12/2026 13:40"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "Parklands Services (NW)Ltd",
+        "postcode": "CH42 7LE",
+        "contract_number": "0000032110",
+        "units": {},
+        "haulage": "External Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: Tranmere Booster,, Stuart Road, Birkenhead, CH42 7LE | Also on contract: 1x Hot wash chemi loo 240V",
+        "added_by": "MCS Auto",
+        "timestamp": "04/12/2026 16:10"
       }
     ],
     "2026-11-23": [
