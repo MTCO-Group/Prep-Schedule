@@ -1,10 +1,10 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-04T10:51:22+00:00",
- "matched": 21,
+ "generated_at": "2026-12-04T11:41:40+00:00",
+ "matched": 22,
  "other_day": 1,
- "kensite_hiab_jobs": 32,
+ "kensite_hiab_jobs": 33,
  "jobs": {
   "2026-11-02": [
    {
@@ -3032,6 +3032,26 @@
     "driver": "CR",
     "run": 1,
     "seq": 2
+   },
+   {
+    "idx": 8,
+    "customer": "Artium Construction Limited",
+    "postcode": "BD18 3JZ",
+    "type": "Off Hire",
+    "contract": "0000032123",
+    "state": "",
+    "time": "",
+    "note": "In Big Change, not on a run on the AES planner yet",
+    "bigchange_ids": [
+     206549340
+    ],
+    "refs": [
+     "AES/67312"
+    ],
+    "bc_customer": "Cahft builing",
+    "why": [
+     "same postcode"
+    ]
    }
   ],
   "2026-12-07": [
