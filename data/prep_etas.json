@@ -1,10 +1,10 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-04T16:50:45+00:00",
- "matched": 23,
+ "generated_at": "2026-12-05T00:00:48+00:00",
+ "matched": 18,
  "other_day": 2,
- "kensite_hiab_jobs": 35,
+ "kensite_hiab_jobs": 29,
  "jobs": {
   "2026-11-02": [
    {
@@ -4087,58 +4087,9 @@
    }
   ]
  },
- "live_fixed": {
-  "205639921": {
-   "time": "07:15",
-   "note": "On the way, 78 min from the depot in traffic",
-   "at": "05:54",
-   "day": "2026-12-04"
-  },
-  "205640408": {
-   "time": "14:50",
-   "note": "On the way, 1 min from their last drop (BD18 3JZ) in traffic",
-   "at": "14:47",
-   "day": "2026-12-04"
-  },
-  "205640583": {
-   "time": "10:10",
-   "note": "On the way, 87 min from the depot in traffic",
-   "at": "08:53",
-   "day": "2026-12-04"
-  },
-  "205912642": {
-   "time": "13:25",
-   "note": "On the way, 14 min from their last drop (M3 6WP) in traffic",
-   "at": "13:11",
-   "day": "2026-12-04"
-  },
-  "206028988": {
-   "time": "14:00",
-   "note": "On the way, 98 min from their last drop (BD18 3JZ) in traffic",
-   "at": "12:22",
-   "day": "2026-12-04"
-  },
-  "206029282": {
-   "time": "12:25",
-   "note": "On the way, 1 min from their last drop (M31 4LW) in traffic",
-   "at": "12:20",
-   "day": "2026-12-04"
-  },
-  "206029475": {
-   "time": "12:40",
-   "note": "On the way, 43 min from the depot in traffic",
-   "at": "11:55",
-   "day": "2026-12-04"
-  },
-  "206448944": {
-   "time": "09:25",
-   "note": "On the way, 30 min from their last drop (WA16 8QR) in traffic",
-   "at": "08:54",
-   "day": "2026-12-04"
-  }
- },
+ "live_fixed": {},
  "kept": {
-  "past_days": 24,
+  "past_days": 25,
   "done_rows": 0
  }
 }
