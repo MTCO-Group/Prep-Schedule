@@ -23728,6 +23728,24 @@
           }
         },
         "date_moved_by": "MCS Auto"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "Essity Uk Ltd",
+        "postcode": "CH6 5PU",
+        "contract_number": "0000032275",
+        "units": {
+          "32ft AV": 1,
+          "24ft AV": 1
+        },
+        "haulage": "External Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: Chester Road, OAKENHOLT, FLINT, , CH6 5PU",
+        "added_by": "MCS Auto",
+        "timestamp": "07/12/2026 15:00"
       }
     ],
     "2026-12-04": [
