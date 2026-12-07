@@ -1,9 +1,9 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-07T16:25:04+00:00",
- "matched": 24,
- "other_day": 3,
+ "generated_at": "2026-12-07T16:35:27+00:00",
+ "matched": 25,
+ "other_day": 4,
  "kensite_hiab_jobs": 33,
  "jobs": {
   "2026-11-02": [
@@ -3563,6 +3563,29 @@
      "AES/67540"
     ],
     "bc_customer": "Bellway Homes",
+    "why": [
+     "same postcode",
+     "same customer"
+    ]
+   },
+   {
+    "idx": 2,
+    "customer": "Essity Uk Ltd",
+    "postcode": "CH6 5PU",
+    "type": "Off Hire",
+    "contract": "0000032275",
+    "state": "otherday",
+    "time": "",
+    "note": "AES have this booked for Wed 16 Dec, not this day (matched on same postcode, same customer)",
+    "taken_as_aes": true,
+    "day": "2026-12-16",
+    "bigchange_ids": [
+     206758317
+    ],
+    "refs": [
+     "AES/67566"
+    ],
+    "bc_customer": "Essity UK",
     "why": [
      "same postcode",
      "same customer"
