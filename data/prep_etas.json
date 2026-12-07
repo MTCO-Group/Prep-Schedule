@@ -1,10 +1,10 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-07T09:30:33+00:00",
- "matched": 20,
+ "generated_at": "2026-12-07T09:32:31+00:00",
+ "matched": 22,
  "other_day": 3,
- "kensite_hiab_jobs": 29,
+ "kensite_hiab_jobs": 31,
  "jobs": {
   "2026-11-02": [
    {
@@ -3291,6 +3291,31 @@
      "same postcode",
      "same customer"
     ]
+   },
+   {
+    "idx": 2,
+    "customer": "Greenmount Projects Ltd",
+    "postcode": "CH64 7TE",
+    "type": "Off Hire",
+    "contract": "0000031991",
+    "state": "planned",
+    "time": "10:05",
+    "note": "From the AES planner (CR run 1), worked from the run start, job lengths and drive times",
+    "bigchange_ids": [
+     205649105
+    ],
+    "refs": [
+     "AES/66166"
+    ],
+    "bc_customer": "GREENMOUNT PROJECTS",
+    "why": [
+     "PO on this contract",
+     "same postcode",
+     "same customer"
+    ],
+    "driver": "CR",
+    "run": 1,
+    "seq": 2
    }
   ],
   "2026-12-09": [
@@ -3355,6 +3380,28 @@
     "driver": "DF",
     "run": 1,
     "seq": 1
+   },
+   {
+    "idx": 2,
+    "customer": "Parklands Services (NW)Ltd",
+    "postcode": "HAIGH WOODLAND PARK (FORMERLY HAIGH HALL & HAIGH COUNTRY PAR, SCHOOL LANE, WIGAN, GREATER",
+    "type": "Off Hire",
+    "contract": "0000031907",
+    "state": "planned",
+    "time": "07:00",
+    "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
+    "bigchange_ids": [
+     205647324
+    ],
+    "refs": [],
+    "bc_customer": "Parklands Services",
+    "why": [
+     "PO on the account",
+     "same customer"
+    ],
+    "driver": "RS",
+    "run": 1,
+    "seq": 2
    }
   ],
   "2026-12-14": [
@@ -4011,7 +4058,7 @@
     "note": "PO 01-003600 with Ainscough Environmental Services, raised Tue 17 Nov, which is AES, so this is really Kensite haulage"
    },
    {
-    "idx": 8,
+    "idx": 6,
     "customer": "MCI Developments Ltd",
     "type": "Off Hire",
     "postcode": "CW9 8RF",
@@ -4052,18 +4099,6 @@
    },
    {
     "idx": 6,
-    "customer": "Proservice Building Services Marketplace Plc",
-    "type": "On Hire",
-    "postcode": "",
-    "contract": "0000032307",
-    "haulier": "",
-    "po": "",
-    "po_status": "",
-    "supplier_code": "",
-    "note": "No PO for this job's haulage in MCS"
-   },
-   {
-    "idx": 7,
     "customer": "PAS (NW) Ltd",
     "type": "On Hire",
     "postcode": "",
@@ -4106,6 +4141,18 @@
     "type": "Off Hire",
     "postcode": "CH42 7LE",
     "contract": "0000032110",
+    "haulier": "",
+    "po": "",
+    "po_status": "",
+    "supplier_code": "",
+    "note": "No PO for this job's haulage in MCS"
+   },
+   {
+    "idx": 12,
+    "customer": "Proservice Building Services Marketplace Plc",
+    "type": "On Hire",
+    "postcode": "",
+    "contract": "0000032307",
     "haulier": "",
     "po": "",
     "po_status": "",
