@@ -24262,6 +24262,21 @@
           }
         },
         "date_moved_by": "MCS Auto"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "Bellway Homes North West Division",
+        "postcode": "L18 8DU",
+        "contract_number": "0000031626",
+        "units": {},
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: Carnatic Hall, Mossley Hill, Liverpoo, L18 8DU | Also on contract: 1x 1000G Eflluent Tank; 1x Chargeable Weekly Tank Empty WG SEARCH MONDAYS; 1x Chargeable Weekly Tank Empty AES FRIDAY; 1x Chargeable Weekly Tank Empty - Wednesdays - WG search; 1x One Off Water Fill",
+        "added_by": "MCS Auto",
+        "timestamp": "07/12/2026 11:30"
       }
     ],
     "2026-12-10": [
