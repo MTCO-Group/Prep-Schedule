@@ -22006,29 +22006,6 @@
         "edited_at": "06/11/2026 13:01"
       },
       {
-        "type": "On Hire",
-        "customer": "AIS Vanguard Ltd",
-        "postcode": "",
-        "contract_number": "0000032257",
-        "units": {
-          "32ft AV": 1
-        },
-        "haulage": "External Haulage",
-        "haulage_who": "",
-        "livery": "",
-        "livery_note": "",
-        "install_dismantle": false,
-        "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 8x Upholstered Chair; 1x Link; 1x Linking Charge; 1x De-Linking Charge; 1x 32AMP Lead | Date moved by MCS Auto from 23/11/2026 to 07/12/2026 on 19/11/2026 16:11",
-        "added_by": "MCS Auto",
-        "timestamp": "19/11/2026 16:11",
-        "av_configs": {
-          "32ft AV": {
-            "Meeting Room": 1
-          }
-        },
-        "date_moved_by": "MCS Auto"
-      },
-      {
         "type": "Off Hire",
         "customer": "Bellway Homes Ltd Manchester",
         "postcode": "SK10 3LH",
@@ -24217,6 +24194,29 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Site: SP Energy Networks, North Cheshire Trading Estate, Prenton Way, Wirral, CH43 3ET",
         "added_by": "MCS Auto",
         "timestamp": "30/11/2026 09:30"
+      },
+      {
+        "type": "On Hire",
+        "customer": "AIS Vanguard Ltd",
+        "postcode": "",
+        "contract_number": "0000032257",
+        "units": {
+          "32ft AV": 1
+        },
+        "haulage": "External Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 8x Upholstered Chair; 1x Link; 1x Linking Charge; 1x De-Linking Charge; 1x 32AMP Lead | Date moved by MCS Auto from 23/11/2026 to 07/12/2026 on 19/11/2026 16:11 | Date moved by MCS Auto from 07/12/2026 to 21/12/2026 on 07/12/2026 10:10",
+        "added_by": "MCS Auto",
+        "timestamp": "07/12/2026 10:10",
+        "av_configs": {
+          "32ft AV": {
+            "Meeting Room": 1
+          }
+        },
+        "date_moved_by": "MCS Auto"
       }
     ],
     "2026-12-22": [
