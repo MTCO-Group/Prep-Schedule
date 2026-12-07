@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-07T12:46:38+00:00",
+ "generated_at": "2026-12-07T13:21:41+00:00",
  "matched": 22,
  "other_day": 3,
  "kensite_hiab_jobs": 32,
@@ -3120,9 +3120,9 @@
     "postcode": "OL1 4EL",
     "type": "Off Hire",
     "contract": "0000032230",
-    "state": "planned",
-    "time": "14:25",
-    "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
+    "state": "live",
+    "time": "13:40",
+    "note": "On the way, 17 min from their last drop (M24 2GL) in traffic",
     "bigchange_ids": [
      206091995
     ],
@@ -3133,10 +3133,7 @@
     "why": [
      "PO on this contract",
      "same postcode"
-    ],
-    "driver": "RS",
-    "run": 1,
-    "seq": 4
+    ]
    },
    {
     "idx": 4,
@@ -4218,6 +4215,12 @@
    "time": "13:35",
    "note": "On the way, 49 min from their last drop (M90 5BF) in traffic",
    "at": "12:44",
+   "day": "2026-12-07"
+  },
+  "206091995": {
+   "time": "13:40",
+   "note": "On the way, 17 min from their last drop (M24 2GL) in traffic",
+   "at": "13:21",
    "day": "2026-12-07"
   },
   "206394577": {
