@@ -1,5 +1,5 @@
 {
- "written_at": "2026-12-07T15:41:13Z",
+ "written_at": "2026-12-07T16:10:57Z",
  "source": "Prep Schedule MCS Discrepancy Check 4.9",
  "contracts": {
   "0000032241": {
@@ -444,7 +444,7 @@
    ]
   },
   "0000032300": {
-   "read_at": "2026-12-07T15:21:05Z",
+   "read_at": "2026-12-07T16:01:00Z",
    "lines": [
     {
      "type": "32ft AV",
@@ -506,20 +506,25 @@
    "delivered": []
   },
   "0000032308": {
-   "read_at": "2026-12-07T15:30:56Z",
-   "lines": [
+   "read_at": "2026-12-07T16:11:03Z",
+   "lines": [],
+   "delivered": [
     {
      "type": "20ft Store",
      "config": "",
-     "fleet": null,
-     "qty": 2,
+     "fleet": "8890",
+     "delivery": "2026-12-07"
+    },
+    {
+     "type": "20ft Store",
+     "config": "",
+     "fleet": "7702",
      "delivery": "2026-12-07"
     }
-   ],
-   "delivered": []
+   ]
   },
   "0000032310": {
-   "read_at": "2026-12-07T15:31:00Z",
+   "read_at": "2026-12-07T16:11:06Z",
    "lines": [
     {
      "type": "Mobile Welfare",
@@ -532,7 +537,7 @@
    "delivered": []
   },
   "0000032307": {
-   "read_at": "2026-12-07T15:30:55Z",
+   "read_at": "2026-12-07T16:11:01Z",
    "lines": [],
    "delivered": []
   },
@@ -888,7 +893,7 @@
    "delivered": []
   },
   "0000032305": {
-   "read_at": "2026-12-07T15:21:06Z",
+   "read_at": "2026-12-07T16:01:02Z",
    "lines": [
     {
      "type": "20ft Store",
@@ -901,7 +906,7 @@
    "delivered": []
   },
   "0000032317": {
-   "read_at": "2026-12-07T15:31:03Z",
+   "read_at": "2026-12-07T16:11:09Z",
    "lines": [
     {
      "type": "10ft Store",
@@ -1084,7 +1089,7 @@
    "delivered": []
   },
   "0000032281": {
-   "read_at": "2026-12-07T15:21:02Z",
+   "read_at": "2026-12-07T16:00:58Z",
    "lines": [
     {
      "type": "20ft Store",
@@ -1097,7 +1102,7 @@
    "delivered": []
   },
   "0000032075": {
-   "read_at": "2026-12-07T15:21:00Z",
+   "read_at": "2026-12-07T16:00:56Z",
    "lines": [
     {
      "type": "24ft AV",
@@ -1185,7 +1190,7 @@
    "delivered": []
   },
   "0000032311": {
-   "read_at": "2026-12-07T15:31:01Z",
+   "read_at": "2026-12-07T16:11:07Z",
    "lines": [
     {
      "type": "Chemiloo",
@@ -1205,7 +1210,7 @@
    ]
   },
   "0000032257": {
-   "read_at": "2026-12-07T10:10:57Z",
+   "read_at": "2026-12-07T16:11:00Z",
    "lines": [
     {
      "type": "32ft AV",
@@ -1231,7 +1236,7 @@
    "delivered": []
   },
   "0000032309": {
-   "read_at": "2026-12-07T15:30:58Z",
+   "read_at": "2026-12-07T16:11:05Z",
    "lines": [
     {
      "type": "32ft AV",
