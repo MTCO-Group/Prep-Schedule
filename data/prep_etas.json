@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-07T13:23:46+00:00",
+ "generated_at": "2026-12-07T13:30:05+00:00",
  "matched": 22,
  "other_day": 3,
  "kensite_hiab_jobs": 32,
@@ -3052,9 +3052,9 @@
     "postcode": "BB2 3HH",
     "type": "Off Hire",
     "contract": "0000031193",
-    "state": "live",
-    "time": "13:35",
-    "note": "On the way, 49 min from their last drop (M90 5BF) in traffic (set when it went live at 12:44)",
+    "state": "done",
+    "time": "13:29",
+    "note": "Completed in Big Change",
     "bigchange_ids": [
      205533349
     ],
@@ -3097,9 +3097,9 @@
     "postcode": "PR7 3HN",
     "type": "Off Hire",
     "contract": "0000031880",
-    "state": "live",
-    "time": "13:35",
-    "note": "On the way, 49 min from their last drop (M90 5BF) in traffic (set when it went live at 12:44)",
+    "state": "done",
+    "time": "13:29",
+    "note": "Completed in Big Change",
     "taken_as_aes": true,
     "bigchange_ids": [
      205533349
