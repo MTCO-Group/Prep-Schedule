@@ -22210,6 +22210,22 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Site: Tranmere Booster,, Stuart Road, Birkenhead, CH42 7LE | Also on contract: 1x Hot wash chemi loo 240V",
         "added_by": "MCS Auto",
         "timestamp": "04/12/2026 16:10"
+      },
+      {
+        "type": "On Hire",
+        "customer": "Proservice Building Services Marketplace Plc",
+        "postcode": "",
+        "contract_number": "0000032307",
+        "units": {},
+        "haulage": "External Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 1x 7ft COSHH Store | Date moved by MCS Auto from 04/12/2026 to 07/12/2026 on 07/12/2026 09:31",
+        "added_by": "MCS Auto",
+        "timestamp": "07/12/2026 09:31",
+        "date_moved_by": "MCS Auto"
       }
     ],
     "2026-11-23": [
@@ -23428,23 +23444,6 @@
       },
       {
         "type": "Off Hire",
-        "customer": "Greenmount Projects Ltd",
-        "postcode": "CH64 7TE",
-        "contract_number": "0000031991",
-        "units": {
-          "20ft AV": 1
-        },
-        "haulage": "Internal Haulage",
-        "haulage_who": "",
-        "livery": "",
-        "livery_note": "",
-        "install_dismantle": false,
-        "notes": "Auto-added from MCS. Check details before prepping. | Site: Leahurst Campus, Chester High Road,, Neston, Liverpool, CH64 7TE",
-        "added_by": "MCS Auto",
-        "timestamp": "25/11/2026 12:30"
-      },
-      {
-        "type": "Off Hire",
         "customer": "Helix Roofing Contractors LTD",
         "postcode": "M40 2TB",
         "contract_number": "0000031607",
@@ -23459,23 +23458,6 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Site: Briscoe Lane Academy, Briscoe Lane, Manchester, , M40 2TB",
         "added_by": "MCS Auto",
         "timestamp": "25/11/2026 13:40"
-      },
-      {
-        "type": "Off Hire",
-        "customer": "Parklands Services (NW)Ltd",
-        "postcode": "HAIGH WOODLAND PARK (FORMERLY HAIGH HALL & HAIGH COUNTRY PAR, SCHOOL LANE, WIGAN, GREATER",
-        "contract_number": "0000031907",
-        "units": {
-          "Chemiloo": 1
-        },
-        "haulage": "Internal Haulage",
-        "haulage_who": "",
-        "livery": "",
-        "livery_note": "",
-        "install_dismantle": false,
-        "notes": "Auto-added from MCS. Check details before prepping. | Site: Haigh Woodland Park (formerly Haigh Hall & Haigh Country Par, School Lane, Wigan, Greater | Also on contract: 0x Chargeable One Off Service Chemi Toilet - 06.10; 0x Chargeable One Off Service Chemi Toilet -13.10; 0x Chargeable One Off Service Chemi Toilet - 20.10; 0x Chargeable One Off Service Chemi Toilet - 27.10; 1x Chargeable One Off Service Chemi Toilet - 03.11",
-        "added_by": "MCS Auto",
-        "timestamp": "25/11/2026 14:00"
       },
       {
         "type": "Off Hire",
@@ -23915,21 +23897,6 @@
       },
       {
         "type": "On Hire",
-        "customer": "Proservice Building Services Marketplace Plc",
-        "postcode": "",
-        "contract_number": "0000032307",
-        "units": {},
-        "haulage": "External Haulage",
-        "haulage_who": "",
-        "livery": "",
-        "livery_note": "",
-        "install_dismantle": false,
-        "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 1x 7ft COSHH Store",
-        "added_by": "MCS Auto",
-        "timestamp": "02/12/2026 16:40"
-      },
-      {
-        "type": "On Hire",
         "customer": "PAS (NW) Ltd",
         "postcode": "",
         "contract_number": "0000032314",
@@ -24185,6 +24152,24 @@
         "notes": "Auto-added from MCS. Check details before prepping.",
         "added_by": "MCS Auto",
         "timestamp": "03/12/2026 10:11"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "Greenmount Projects Ltd",
+        "postcode": "CH64 7TE",
+        "contract_number": "0000031991",
+        "units": {
+          "20ft AV": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: Leahurst Campus, Chester High Road,, Neston, Liverpool, CH64 7TE | Return date moved by MCS Auto from 02/12/2026 to 08/12/2026 on 07/12/2026 09:31",
+        "added_by": "MCS Auto",
+        "timestamp": "07/12/2026 09:31",
+        "date_moved_by": "MCS Auto"
       }
     ],
     "2026-12-18": [
@@ -24323,6 +24308,24 @@
             "Drying Room": 1
           }
         }
+      },
+      {
+        "type": "Off Hire",
+        "customer": "Parklands Services (NW)Ltd",
+        "postcode": "HAIGH WOODLAND PARK (FORMERLY HAIGH HALL & HAIGH COUNTRY PAR, SCHOOL LANE, WIGAN, GREATER",
+        "contract_number": "0000031907",
+        "units": {
+          "Chemiloo": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: Haigh Woodland Park (formerly Haigh Hall & Haigh Country Par, School Lane, Wigan, Greater | Also on contract: 0x Chargeable One Off Service Chemi Toilet - 06.10; 0x Chargeable One Off Service Chemi Toilet -13.10; 0x Chargeable One Off Service Chemi Toilet - 20.10; 0x Chargeable One Off Service Chemi Toilet - 27.10; 1x Chargeable One Off Service Chemi Toilet - 03.11 | Return date moved by MCS Auto from 02/12/2026 to 10/12/2026 on 07/12/2026 09:31",
+        "added_by": "MCS Auto",
+        "timestamp": "07/12/2026 09:31",
+        "date_moved_by": "MCS Auto"
       }
     ]
   },
