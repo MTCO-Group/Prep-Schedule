@@ -1,9 +1,9 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-07T16:45:44+00:00",
+ "generated_at": "2026-12-07T16:47:51+00:00",
  "matched": 26,
- "other_day": 4,
+ "other_day": 3,
  "kensite_hiab_jobs": 33,
  "jobs": {
   "2026-11-02": [
@@ -3574,11 +3574,10 @@
     "postcode": "CH6 5PU",
     "type": "Off Hire",
     "contract": "0000032275",
-    "state": "otherday",
+    "state": "",
     "time": "",
-    "note": "AES have this booked for Wed 16 Dec, not this day (matched on same postcode, same customer)",
+    "note": "In Big Change, not on a run on the AES planner yet",
     "taken_as_aes": true,
-    "day": "2026-12-16",
     "bigchange_ids": [
      206758317
     ],
@@ -3634,11 +3633,13 @@
     "note": "In Big Change, not on a run on the AES planner yet",
     "bigchange_ids": [
      206759332,
-     206759438
+     206759438,
+     206759537
     ],
     "refs": [
      "AES/67567",
-     "AES/67568"
+     "AES/67568",
+     "AES/67569"
     ],
     "bc_customer": "P Casey & Co Ltd",
     "why": [
