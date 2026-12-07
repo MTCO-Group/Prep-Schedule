@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-05T00:00:48+00:00",
+ "generated_at": "2026-12-07T00:00:11+00:00",
  "matched": 18,
  "other_day": 2,
  "kensite_hiab_jobs": 29,
@@ -4084,6 +4084,20 @@
     "po_status": "",
     "supplier_code": "",
     "note": "No PO for this job's haulage in MCS"
+   }
+  ],
+  "2026-12-21": [
+   {
+    "idx": 0,
+    "customer": "Dovebrace Ltd",
+    "type": "Off Hire",
+    "postcode": "CH43 3ET",
+    "contract": "0000032045",
+    "haulier": "Astley Hiabs Ltd",
+    "po": "01-003715",
+    "po_status": "Authorised",
+    "supplier_code": "A005",
+    "note": "PO 01-003715 with Astley Hiabs Ltd, raised Mon 21 Dec"
    }
   ]
  },
