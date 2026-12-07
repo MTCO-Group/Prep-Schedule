@@ -1,10 +1,10 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-07T14:52:03+00:00",
+ "generated_at": "2026-12-07T15:02:19+00:00",
  "matched": 24,
  "other_day": 3,
- "kensite_hiab_jobs": 33,
+ "kensite_hiab_jobs": 34,
  "jobs": {
   "2026-11-02": [
    {
@@ -4210,6 +4210,20 @@
     "po_status": "Authorised",
     "supplier_code": "AIN002",
     "note": "PO 01-003753 with Ainscough Environmental Services, raised Thu 10 Dec, which is AES, so this is really Kensite haulage"
+   }
+  ],
+  "2026-12-16": [
+   {
+    "idx": 2,
+    "customer": "Essity Uk Ltd",
+    "type": "Off Hire",
+    "postcode": "CH6 5PU",
+    "contract": "0000032275",
+    "haulier": "AES",
+    "po": "01-003789",
+    "po_status": "Authorised",
+    "supplier_code": "AIN002",
+    "note": "PO 01-003789 with Ainscough Environmental Services, raised Mon 7 Dec, which is AES, so this is really Kensite haulage"
    }
   ],
   "2026-12-17": [
