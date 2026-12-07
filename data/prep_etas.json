@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-07T11:18:15+00:00",
+ "generated_at": "2026-12-07T11:22:30+00:00",
  "matched": 22,
  "other_day": 3,
  "kensite_hiab_jobs": 31,
@@ -3225,9 +3225,9 @@
     "postcode": "M24 2GL",
     "type": "Off Hire",
     "contract": "0000031810",
-    "state": "planned",
-    "time": "15:40",
-    "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
+    "state": "live",
+    "time": "12:55",
+    "note": "On the way, 92 min from their last drop (ST2 7AB) in traffic",
     "bigchange_ids": [
      206538216
     ],
@@ -3239,10 +3239,7 @@
      "PO on this contract",
      "same postcode",
      "same customer"
-    ],
-    "driver": "RS",
-    "run": 1,
-    "seq": 5
+    ]
    },
    {
     "idx": 7,
@@ -4224,9 +4221,9 @@
  },
  "live_fixed": {
   "206394577": {
-   "time": "11:20",
-   "note": "On the way, 1 min from their last drop (M90 5BF) in traffic",
-   "at": "11:18",
+   "time": "11:23",
+   "note": "Updated from the wagon's position at 11:20",
+   "at": "11:20",
    "day": "2026-12-07"
   },
   "206409696": {
@@ -4263,6 +4260,12 @@
    "time": "10:55",
    "note": "On the way, 87 min from the depot in traffic",
    "at": "09:26",
+   "day": "2026-12-07"
+  },
+  "206538216": {
+   "time": "12:55",
+   "note": "On the way, 92 min from their last drop (ST2 7AB) in traffic",
+   "at": "11:22",
    "day": "2026-12-07"
   }
  },
