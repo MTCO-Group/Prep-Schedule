@@ -22088,21 +22088,25 @@
         }
       },
       {
-        "type": "On Hire",
         "customer": "Chandos Civil Engineering Ltd",
         "postcode": "",
         "contract_number": "0000032308",
+        "type": "On Hire",
+        "site_move_type": "",
         "units": {
           "20ft Store": 2
         },
-        "haulage": "Internal Haulage",
-        "haulage_who": "",
-        "livery": "",
-        "livery_note": "",
+        "av_configs": {},
         "install_dismantle": false,
+        "haulage": "External Haulage",
+        "haulage_who": "Astleys",
+        "livery": "Standard Livery",
+        "livery_note": "",
         "notes": "Auto-added from MCS. Check details before prepping.",
         "added_by": "MCS Auto",
-        "timestamp": "03/12/2026 09:31"
+        "timestamp": "03/12/2026 09:31",
+        "edited_by": "Peter",
+        "edited_at": "07/12/2026 15:53"
       },
       {
         "type": "On Hire",
