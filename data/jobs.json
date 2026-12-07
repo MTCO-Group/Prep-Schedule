@@ -24171,6 +24171,21 @@
         "added_by": "MCS Auto",
         "timestamp": "07/12/2026 09:31",
         "date_moved_by": "MCS Auto"
+      },
+      {
+        "type": "On Hire",
+        "customer": "Termrim Construction Ltd",
+        "postcode": "",
+        "contract_number": "0000032316",
+        "units": {},
+        "haulage": "None",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 1x Fitter Labour for Repair; 3x partition boards; 6x Trims- Materials (Please Overtype); 3x Meeting Room Table",
+        "added_by": "MCS Auto",
+        "timestamp": "07/12/2026 16:40"
       }
     ],
     "2026-12-18": [
