@@ -23525,32 +23525,6 @@
       },
       {
         "type": "Off Hire",
-        "customer": "Persimmon Homes (North West)",
-        "postcode": "WN6 0PY",
-        "contract_number": "0000032043",
-        "units": {
-          "24ft AV": 1,
-          "32ft AV": 1,
-          "Steps": 2,
-          "IBC": 1
-        },
-        "haulage": "None",
-        "haulage_who": "",
-        "livery": "",
-        "livery_note": "",
-        "install_dismantle": false,
-        "notes": "Auto-added from MCS. Check details before prepping. | Site: STANDISH - THE ACORNS, THE ACORNS, OFF PEPPER LANE, STANDISH, WIGAN, WN6 0PY | Also on contract: 1x 1000G Eflluent Tank; 1x Weekly Water Fill; 1x Chargeable Weekly Tank Empty; 1x Chargeable One Off Tank Empty | Return date moved by MCS Auto from 09/10/2026 to 24/11/2026 on 12/11/2026 12:24 | Return date moved by MCS Auto from 24/11/2026 to 25/11/2026 on 23/11/2026 14:10 | Return date moved by MCS Auto from 25/11/2026 to 03/12/2026 on 26/11/2026 12:20",
-        "added_by": "MCS Auto",
-        "timestamp": "26/11/2026 12:20",
-        "av_configs": {
-          "24ft AV": {
-            "Canteen": 1
-          }
-        },
-        "date_moved_by": "MCS Auto"
-      },
-      {
-        "type": "Off Hire",
         "customer": "Almond Civils Ltd",
         "postcode": "BB2 3UY",
         "contract_number": "0000032077",
@@ -24357,6 +24331,34 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Site: Haigh Woodland Park (formerly Haigh Hall & Haigh Country Par, School Lane, Wigan, Greater | Also on contract: 0x Chargeable One Off Service Chemi Toilet - 06.10; 0x Chargeable One Off Service Chemi Toilet -13.10; 0x Chargeable One Off Service Chemi Toilet - 20.10; 0x Chargeable One Off Service Chemi Toilet - 27.10; 1x Chargeable One Off Service Chemi Toilet - 03.11 | Return date moved by MCS Auto from 02/12/2026 to 10/12/2026 on 07/12/2026 09:31",
         "added_by": "MCS Auto",
         "timestamp": "07/12/2026 09:31",
+        "date_moved_by": "MCS Auto"
+      }
+    ],
+    "2026-12-11": [
+      {
+        "type": "Off Hire",
+        "customer": "Persimmon Homes (North West)",
+        "postcode": "WN6 0PY",
+        "contract_number": "0000032043",
+        "units": {
+          "24ft AV": 1,
+          "32ft AV": 1,
+          "Steps": 2,
+          "IBC": 1
+        },
+        "haulage": "None",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: STANDISH - THE ACORNS, THE ACORNS, OFF PEPPER LANE, STANDISH, WIGAN, WN6 0PY | Also on contract: 1x 1000G Eflluent Tank; 1x Weekly Water Fill; 1x Chargeable Weekly Tank Empty; 1x Chargeable One Off Tank Empty | Return date moved by MCS Auto from 09/10/2026 to 24/11/2026 on 12/11/2026 12:24 | Return date moved by MCS Auto from 24/11/2026 to 25/11/2026 on 23/11/2026 14:10 | Return date moved by MCS Auto from 25/11/2026 to 03/12/2026 on 26/11/2026 12:20 | Return date moved by MCS Auto from 03/12/2026 to 11/12/2026 on 07/12/2026 14:50",
+        "added_by": "MCS Auto",
+        "timestamp": "07/12/2026 14:50",
+        "av_configs": {
+          "24ft AV": {
+            "Canteen": 1
+          }
+        },
         "date_moved_by": "MCS Auto"
       }
     ]
