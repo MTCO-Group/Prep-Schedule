@@ -1,5 +1,5 @@
 {
- "written_at": "2026-12-08T13:50:08Z",
+ "written_at": "2026-12-08T14:10:08Z",
  "source": "Prep Schedule MCS Discrepancy Check 4.9",
  "contracts": {
   "0000032241": {
@@ -886,30 +886,83 @@
    "delivered": []
   },
   "0000032305": {
-   "read_at": "2026-12-08T13:30:10Z",
+   "read_at": "2026-12-08T14:10:10Z",
    "lines": [
     {
      "type": "20ft Store",
      "config": "",
-     "fleet": null,
-     "qty": 4,
+     "fleet": "7861",
+     "qty": 1,
      "delivery": "2026-12-09"
-    }
-   ],
-   "delivered": []
-  },
-  "0000032317": {
-   "read_at": "2026-12-08T13:30:16Z",
-   "lines": [
+    },
     {
-     "type": "10ft Store",
+     "type": "20ft Store",
      "config": "",
-     "fleet": null,
+     "fleet": "7831",
+     "qty": 1,
+     "delivery": "2026-12-09"
+    },
+    {
+     "type": "20ft Store",
+     "config": "",
+     "fleet": "8248",
+     "qty": 1,
+     "delivery": "2026-12-09"
+    },
+    {
+     "type": "20ft Store",
+     "config": "",
+     "fleet": "8013",
      "qty": 1,
      "delivery": "2026-12-09"
     }
    ],
-   "delivered": []
+   "delivered": [
+    {
+     "type": "20ft Store",
+     "config": "",
+     "fleet": "7861",
+     "delivery": "2026-12-09"
+    },
+    {
+     "type": "20ft Store",
+     "config": "",
+     "fleet": "7831",
+     "delivery": "2026-12-09"
+    },
+    {
+     "type": "20ft Store",
+     "config": "",
+     "fleet": "8248",
+     "delivery": "2026-12-09"
+    },
+    {
+     "type": "20ft Store",
+     "config": "",
+     "fleet": "8013",
+     "delivery": "2026-12-09"
+    }
+   ]
+  },
+  "0000032317": {
+   "read_at": "2026-12-08T14:10:16Z",
+   "lines": [
+    {
+     "type": "10ft Store",
+     "config": "",
+     "fleet": "7285",
+     "qty": 1,
+     "delivery": "2026-12-09"
+    }
+   ],
+   "delivered": [
+    {
+     "type": "10ft Store",
+     "config": "",
+     "fleet": "7285",
+     "delivery": "2026-12-09"
+    }
+   ]
   },
   "0000032052": {
    "read_at": "2026-12-08T09:30:14Z",
@@ -1118,7 +1171,7 @@
    "delivered": []
   },
   "0000032281": {
-   "read_at": "2026-12-08T13:20:10Z",
+   "read_at": "2026-12-08T14:00:10Z",
    "lines": [
     {
      "type": "20ft Store",
@@ -1219,7 +1272,7 @@
    "delivered": []
   },
   "0000032311": {
-   "read_at": "2026-12-08T13:30:14Z",
+   "read_at": "2026-12-08T14:10:14Z",
    "lines": [
     {
      "type": "Chemiloo",
@@ -1239,7 +1292,7 @@
    ]
   },
   "0000032316": {
-   "read_at": "2026-12-08T13:30:15Z",
+   "read_at": "2026-12-08T14:10:15Z",
    "lines": [],
    "delivered": []
   },
@@ -1257,7 +1310,7 @@
    "delivered": []
   },
   "0000032304": {
-   "read_at": "2026-12-08T13:20:11Z",
+   "read_at": "2026-12-08T14:00:11Z",
    "lines": [
     {
      "type": "24ft AV",
@@ -1270,38 +1323,31 @@
    "delivered": []
   },
   "0000032309": {
-   "read_at": "2026-12-08T13:30:12Z",
+   "read_at": "2026-12-08T14:10:12Z",
    "lines": [
     {
      "type": "32ft AV",
      "config": "Office",
-     "fleet": null,
-     "qty": 1,
-     "delivery": "2026-12-10"
-    },
-    {
-     "type": "Stairs",
-     "config": "",
-     "fleet": null,
+     "fleet": "8655",
      "qty": 1,
      "delivery": "2026-12-10"
     },
     {
      "type": "32ft AV",
-     "config": "Drying Room",
-     "fleet": null,
+     "config": "",
+     "fleet": "8719",
      "qty": 1,
      "delivery": "2026-12-10"
     },
     {
      "type": "2+1",
      "config": "",
-     "fleet": null,
+     "fleet": "8321",
      "qty": 1,
      "delivery": "2026-12-10"
     },
     {
-     "type": "Tank",
+     "type": "Steps",
      "config": "",
      "fleet": null,
      "qty": 1,
@@ -1311,11 +1357,30 @@
      "type": "Steps",
      "config": "",
      "fleet": null,
-     "qty": 2,
+     "qty": 1,
      "delivery": "2026-12-10"
     }
    ],
-   "delivered": []
+   "delivered": [
+    {
+     "type": "32ft AV",
+     "config": "Office",
+     "fleet": "8655",
+     "delivery": "2026-12-10"
+    },
+    {
+     "type": "32ft AV",
+     "config": "",
+     "fleet": "8719",
+     "delivery": "2026-12-10"
+    },
+    {
+     "type": "2+1",
+     "config": "",
+     "fleet": "8321",
+     "delivery": "2026-12-10"
+    }
+   ]
   }
  }
 }
