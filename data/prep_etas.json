@@ -1,10 +1,10 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-08T09:23:38+00:00",
- "matched": 18,
- "other_day": 2,
- "kensite_hiab_jobs": 26,
+ "generated_at": "2026-12-08T09:31:54+00:00",
+ "matched": 20,
+ "other_day": 3,
+ "kensite_hiab_jobs": 28,
  "jobs": {
   "2026-11-02": [
    {
@@ -3321,6 +3321,29 @@
     "driver": "CR",
     "run": 1,
     "seq": 3
+   },
+   {
+    "idx": 4,
+    "customer": "A Connolly Limited",
+    "postcode": "BD19 3PX",
+    "type": "Off Hire",
+    "contract": "0000032224",
+    "state": "done",
+    "time": "09:15",
+    "note": "Completed in Big Change",
+    "bigchange_ids": [
+     206221315,
+     206221451
+    ],
+    "refs": [
+     "AES/66986",
+     "AES/66987"
+    ],
+    "bc_customer": "A Connolly Ltd",
+    "why": [
+     "same postcode",
+     "same customer"
+    ]
    }
   ],
   "2026-12-09": [
@@ -3582,6 +3605,28 @@
      "AES/67566"
     ],
     "bc_customer": "Essity UK",
+    "why": [
+     "same postcode",
+     "same customer"
+    ]
+   },
+   {
+    "idx": 3,
+    "customer": "A Connolly Limited",
+    "postcode": "BD19 3PX",
+    "type": "Off Hire",
+    "contract": "0000032174",
+    "state": "otherday",
+    "time": "",
+    "note": "AES have this booked for Mon 14 Dec, not this day (matched on same postcode, same customer)",
+    "day": "2026-12-14",
+    "bigchange_ids": [
+     206805278
+    ],
+    "refs": [
+     "AES/67618"
+    ],
+    "bc_customer": "A Connolly Ltd",
     "why": [
      "same postcode",
      "same customer"
