@@ -24186,6 +24186,23 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 1x Fitter Labour for Repair; 3x partition boards; 6x Trims- Materials (Please Overtype); 3x Meeting Room Table",
         "added_by": "MCS Auto",
         "timestamp": "07/12/2026 16:40"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "A Connolly Limited",
+        "postcode": "BD19 3PX",
+        "contract_number": "0000032224",
+        "units": {
+          "20ft Store": 2
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: HIGH STREET, Bradford, , BD19 3PX | Also on contract: 1x Fitter Labour for Repair",
+        "added_by": "MCS Auto",
+        "timestamp": "08/12/2026 09:30"
       }
     ],
     "2026-12-18": [
@@ -24335,6 +24352,23 @@
         "added_by": "MCS Auto",
         "timestamp": "07/12/2026 15:10",
         "date_moved_by": "MCS Auto"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "A Connolly Limited",
+        "postcode": "BD19 3PX",
+        "contract_number": "0000032174",
+        "units": {
+          "Mobile Welfare": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: -, -, , BD19 3PX | Also on contract: 56x Initial Fuel Fill; 1x Initial Water Fill",
+        "added_by": "MCS Auto",
+        "timestamp": "08/12/2026 09:30"
       }
     ],
     "2026-12-10": [
