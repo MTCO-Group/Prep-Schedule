@@ -24231,6 +24231,23 @@
             "Office": 1
           }
         }
+      },
+      {
+        "type": "Off Hire",
+        "customer": "A P Group (UK) Ltd",
+        "postcode": "WN1 2AA",
+        "contract_number": "0000032002",
+        "units": {
+          "Chemiloo": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: THE COACH HOUSE, 1A DICCONSON TERRACE, WIGAN, , WN1 2AA",
+        "added_by": "MCS Auto",
+        "timestamp": "08/12/2026 15:00"
       }
     ],
     "2026-12-21": [
