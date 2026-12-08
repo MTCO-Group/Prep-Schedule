@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-08T11:37:41+00:00",
+ "generated_at": "2026-12-08T11:39:52+00:00",
  "matched": 21,
  "other_day": 4,
  "kensite_hiab_jobs": 28,
@@ -3263,9 +3263,9 @@
     "postcode": "L11 9DX",
     "type": "Off Hire",
     "contract": "0000031597",
-    "state": "live",
-    "time": "10:10",
-    "note": "On the way, 47 min from their last drop (M90 5BF) in traffic (set when it went live at 09:21)",
+    "state": "done",
+    "time": "11:38",
+    "note": "Completed in Big Change",
     "bigchange_ids": [
      205716621
     ],
@@ -3651,14 +3651,18 @@
      206827427,
      206827775,
      206828353,
-     206828523
+     206828523,
+     206828674,
+     206828765
     ],
     "refs": [
      "AES/67624",
      "AES/67625",
      "AES/67626",
      "AES/67627",
-     "AES/67628"
+     "AES/67628",
+     "AES/67629",
+     "AES/67630"
     ],
     "bc_customer": "Hss Hire Alder Root Golf Course",
     "why": [
