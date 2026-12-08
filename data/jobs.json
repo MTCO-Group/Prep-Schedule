@@ -25279,6 +25279,22 @@
       "question": "When has this off-hire been move to?",
       "status": "open",
       "answer": ""
+    },
+    "0624dc3977": {
+      "id": "0624dc3977",
+      "date": "2026-12-16",
+      "job_idx": 0,
+      "job": {
+        "customer": "Proservice Building Services Marketplace Plc",
+        "contract": "0000032052",
+        "job_type": "On Hire",
+        "postcode": ""
+      },
+      "raised_by": "Chris",
+      "raised_at": "08/12/2026 16:04",
+      "question": "Can we load all the steps in the 20ft store and load 2x2+1s on the same haib to save a load? Are the IBCs crossed hired and meeting us on site?",
+      "status": "open",
+      "answer": ""
     }
   }
 }
