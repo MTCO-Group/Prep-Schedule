@@ -1,8 +1,8 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-08T11:26:26+00:00",
- "matched": 20,
+ "generated_at": "2026-12-08T11:31:33+00:00",
+ "matched": 21,
  "other_day": 4,
  "kensite_hiab_jobs": 28,
  "jobs": {
@@ -3637,6 +3637,30 @@
    }
   ],
   "2026-12-16": [
+   {
+    "idx": 0,
+    "customer": "Proservice Building Services Marketplace Plc",
+    "postcode": "",
+    "type": "On Hire",
+    "contract": "0000032052",
+    "state": "",
+    "time": "",
+    "note": "In Big Change, not on a run on the AES planner yet",
+    "bigchange_ids": [
+     206827236,
+     206827347,
+     206827427
+    ],
+    "refs": [
+     "AES/67623",
+     "AES/67624",
+     "AES/67625"
+    ],
+    "bc_customer": "Hss Hire Alder Root Golf Course",
+    "why": [
+     "same postcode"
+    ]
+   },
    {
     "idx": 1,
     "customer": "Manchester and Cheshire construction Company Ltd",
