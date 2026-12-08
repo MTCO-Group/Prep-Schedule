@@ -1,9 +1,9 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-08T11:23:38+00:00",
+ "generated_at": "2026-12-08T11:26:26+00:00",
  "matched": 20,
- "other_day": 3,
+ "other_day": 4,
  "kensite_hiab_jobs": 28,
  "jobs": {
   "2026-11-02": [
@@ -3673,9 +3673,10 @@
     "postcode": "M3 7FR",
     "type": "Off Hire",
     "contract": "0000030124",
-    "state": "",
+    "state": "otherday",
     "time": "",
-    "note": "In Big Change, not on a run on the AES planner yet",
+    "note": "AES have this booked for Thu 17 Dec, not this day (matched on same postcode, same customer)",
+    "day": "2026-12-17",
     "bigchange_ids": [
      206759332,
      206759438,
