@@ -1,10 +1,10 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-07T16:47:51+00:00",
- "matched": 26,
- "other_day": 3,
- "kensite_hiab_jobs": 33,
+ "generated_at": "2026-12-08T00:00:09+00:00",
+ "matched": 18,
+ "other_day": 2,
+ "kensite_hiab_jobs": 26,
  "jobs": {
   "2026-11-02": [
    {
@@ -4314,88 +4314,9 @@
    }
   ]
  },
- "live_fixed": {
-  "205446510": {
-   "time": "14:50",
-   "note": "On the way, 28 min from their last drop (M90 5BF) in traffic",
-   "at": "14:19",
-   "day": "2026-12-07"
-  },
-  "205533349": {
-   "time": "13:35",
-   "note": "On the way, 49 min from their last drop (M90 5BF) in traffic",
-   "at": "12:44",
-   "day": "2026-12-07"
-  },
-  "206091995": {
-   "time": "13:40",
-   "note": "On the way, 17 min from their last drop (M24 2GL) in traffic",
-   "at": "13:21",
-   "day": "2026-12-07"
-  },
-  "206394577": {
-   "time": "11:23",
-   "note": "Updated from the wagon's position at 11:20",
-   "at": "11:20",
-   "day": "2026-12-07"
-  },
-  "206409696": {
-   "time": "09:20",
-   "note": "On the way, 68 min from the depot in traffic",
-   "at": "08:08",
-   "day": "2026-12-07"
-  },
-  "206409852": {
-   "time": "11:00",
-   "note": "On the way, 1 min from their last drop (M90 5BF) in traffic",
-   "at": "10:59",
-   "day": "2026-12-07"
-  },
-  "206410044": {
-   "time": "09:20",
-   "note": "On the way, 68 min from the depot in traffic",
-   "at": "08:08",
-   "day": "2026-12-07"
-  },
-  "206410231": {
-   "time": "10:10",
-   "note": "On the way, 1 min from their last drop (M90 5BF) in traffic",
-   "at": "10:07",
-   "day": "2026-12-07"
-  },
-  "206410400": {
-   "time": "07:00",
-   "note": "On the way, 43 min from the depot in traffic",
-   "at": "06:16",
-   "day": "2026-12-07"
-  },
-  "206411140": {
-   "time": "14:30",
-   "note": "On the way, 1 min from their last drop (M90 5BF) in traffic",
-   "at": "14:29",
-   "day": "2026-12-07"
-  },
-  "206411226": {
-   "time": "12:15",
-   "note": "On the way, 1 min from their last drop (M90 5BF) in traffic",
-   "at": "12:13",
-   "day": "2026-12-07"
-  },
-  "206413770": {
-   "time": "10:55",
-   "note": "On the way, 87 min from the depot in traffic",
-   "at": "09:26",
-   "day": "2026-12-07"
-  },
-  "206538216": {
-   "time": "12:55",
-   "note": "On the way, 92 min from their last drop (ST2 7AB) in traffic",
-   "at": "11:22",
-   "day": "2026-12-07"
-  }
- },
+ "live_fixed": {},
  "kept": {
-  "past_days": 25,
-  "done_rows": 1
+  "past_days": 26,
+  "done_rows": 0
  }
 }
