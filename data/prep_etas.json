@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-08T11:39:52+00:00",
+ "generated_at": "2026-12-08T11:44:04+00:00",
  "matched": 21,
  "other_day": 4,
  "kensite_hiab_jobs": 28,
@@ -3303,9 +3303,9 @@
     "postcode": "CH64 7TE",
     "type": "Off Hire",
     "contract": "0000031991",
-    "state": "live",
-    "time": "10:30",
-    "note": "On the way, 47 min from their last drop (M90 5BF) in traffic (set when it went live at 09:40)",
+    "state": "done",
+    "time": "11:43",
+    "note": "Completed in Big Change",
     "bigchange_ids": [
      205649105
     ],
