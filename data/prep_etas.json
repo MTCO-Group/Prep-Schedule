@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-09T00:00:12+00:00",
+ "generated_at": "2026-12-09T05:45:59+00:00",
  "matched": 20,
  "other_day": 3,
  "kensite_hiab_jobs": 25,
@@ -3350,9 +3350,9 @@
     "postcode": "",
     "type": "On Hire",
     "contract": "0000032305",
-    "state": "planned",
-    "time": "07:45",
-    "note": "From the AES planner (CR run 1), worked from the run start, job lengths and drive times",
+    "state": "live",
+    "time": "06:30",
+    "note": "On the way, 40 min from the depot in traffic",
     "bigchange_ids": [
      206221871,
      206221976,
@@ -3370,10 +3370,7 @@
      "PO on this contract",
      "same postcode",
      "same customer"
-    ],
-    "driver": "CR",
-    "run": 1,
-    "seq": 1
+    ]
    }
   ],
   "2026-12-10": [
@@ -4472,7 +4469,14 @@
    }
   ]
  },
- "live_fixed": {},
+ "live_fixed": {
+  "206221871": {
+   "time": "06:30",
+   "note": "On the way, 40 min from the depot in traffic",
+   "at": "05:46",
+   "day": "2026-12-09"
+  }
+ },
  "kept": {
   "past_days": 27,
   "done_rows": 0
