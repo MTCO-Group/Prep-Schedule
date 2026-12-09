@@ -21527,24 +21527,6 @@
     ],
     "2026-11-20": [
       {
-        "type": "Off Hire",
-        "customer": "HCC Construction Ltd",
-        "postcode": "SK1 1YA",
-        "contract_number": "0000030377",
-        "units": {
-          "10ft Store": 1
-        },
-        "haulage": "Internal Haulage",
-        "haulage_who": "",
-        "livery": "",
-        "livery_note": "",
-        "install_dismantle": false,
-        "notes": "Auto-added from MCS. Check details before prepping. | Site: St Marys Gate, Stockport, , SK1 1YA | Return date moved by MCS Auto from 02/10/2026 to 31/10/2026 on 20/10/2026 12:20 | Return date moved by MCS Auto from 31/10/2026 to 20/11/2026 on 02/11/2026 09:31",
-        "added_by": "MCS Auto",
-        "timestamp": "02/11/2026 09:31",
-        "date_moved_by": "MCS Auto"
-      },
-      {
         "type": "On Hire",
         "customer": "F Parkinson Ltd",
         "postcode": "",
@@ -24530,6 +24512,26 @@
             "Canteen": 1
           }
         },
+        "date_moved_by": "MCS Auto"
+      }
+    ],
+    "2026-12-30": [
+      {
+        "type": "Off Hire",
+        "customer": "HCC Construction Ltd",
+        "postcode": "SK1 1YA",
+        "contract_number": "0000030377",
+        "units": {
+          "10ft Store": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: St Marys Gate, Stockport, , SK1 1YA | Return date moved by MCS Auto from 02/10/2026 to 31/10/2026 on 20/10/2026 12:20 | Return date moved by MCS Auto from 31/10/2026 to 20/11/2026 on 02/11/2026 09:31 | Return date moved by MCS Auto from 20/11/2026 to 30/12/2026 on 09/12/2026 09:31",
+        "added_by": "MCS Auto",
+        "timestamp": "09/12/2026 09:31",
         "date_moved_by": "MCS Auto"
       }
     ]
