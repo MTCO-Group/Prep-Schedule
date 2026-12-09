@@ -1,5 +1,5 @@
 {
- "written_at": "2026-12-09T16:30:35Z",
+ "written_at": "2026-12-09T16:50:34Z",
  "source": "Prep Schedule MCS Discrepancy Check 4.9",
  "contracts": {
   "0000032241": {
@@ -799,7 +799,7 @@
    "delivered": []
   },
   "0000032305": {
-   "read_at": "2026-12-09T16:10:39Z",
+   "read_at": "2026-12-09T16:50:40Z",
    "lines": [
     {
      "type": "20ft Store",
@@ -858,16 +858,8 @@
    ]
   },
   "0000032317": {
-   "read_at": "2026-12-09T16:10:43Z",
-   "lines": [
-    {
-     "type": "10ft Store",
-     "config": "",
-     "fleet": "7285",
-     "qty": 1,
-     "delivery": "2026-12-09"
-    }
-   ],
+   "read_at": "2026-12-09T16:50:44Z",
+   "lines": [],
    "delivered": [
     {
      "type": "10ft Store",
@@ -1146,7 +1138,7 @@
    "delivered": []
   },
   "0000032304": {
-   "read_at": "2026-12-09T16:10:37Z",
+   "read_at": "2026-12-09T16:50:38Z",
    "lines": [
     {
      "type": "24ft AV",
@@ -1159,7 +1151,7 @@
    "delivered": []
   },
   "0000032302": {
-   "read_at": "2026-12-09T16:10:35Z",
+   "read_at": "2026-12-09T16:50:36Z",
    "lines": [
     {
      "type": "20ft AV",
@@ -1186,7 +1178,7 @@
    "delivered": []
   },
   "0000032303": {
-   "read_at": "2026-12-09T16:10:36Z",
+   "read_at": "2026-12-09T16:50:37Z",
    "lines": [
     {
      "type": "3+1",
@@ -1199,7 +1191,7 @@
    "delivered": []
   },
   "0000032309": {
-   "read_at": "2026-12-09T16:10:41Z",
+   "read_at": "2026-12-09T16:50:43Z",
    "lines": [
     {
      "type": "32ft AV",
