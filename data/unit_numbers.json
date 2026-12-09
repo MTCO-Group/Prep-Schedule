@@ -1,5 +1,5 @@
 {
- "written_at": "2026-12-08T15:40:24Z",
+ "written_at": "2026-12-09T09:31:07Z",
  "source": "Prep Schedule MCS Discrepancy Check 4.9",
  "contracts": {
   "0000032241": {
@@ -181,7 +181,7 @@
    ]
   },
   "0000032224": {
-   "read_at": "2026-12-08T09:30:38Z",
+   "read_at": "2026-12-09T09:31:09Z",
    "lines": [],
    "delivered": [
     {
@@ -214,7 +214,7 @@
    "delivered": []
   },
   "0000032237": {
-   "read_at": "2026-12-08T09:40:47Z",
+   "read_at": "2026-12-09T09:30:59Z",
    "lines": [],
    "delivered": [
     {
@@ -341,66 +341,6 @@
     }
    ]
   },
-  "0000032200": {
-   "read_at": "2026-12-08T09:40:17Z",
-   "lines": [],
-   "delivered": [
-    {
-     "type": "24ft AV",
-     "config": "Office",
-     "fleet": "8198",
-     "delivery": "2026-11-10"
-    },
-    {
-     "type": "24ft AV",
-     "config": "Office",
-     "fleet": "8201",
-     "delivery": "2026-11-10"
-    },
-    {
-     "type": "24ft AV",
-     "config": "Canteen",
-     "fleet": "8174",
-     "delivery": "2026-11-10"
-    },
-    {
-     "type": "20ft Store",
-     "config": "",
-     "fleet": "8067",
-     "delivery": "2026-11-10"
-    },
-    {
-     "type": "20ft Store",
-     "config": "",
-     "fleet": "8646",
-     "delivery": "2026-11-10"
-    },
-    {
-     "type": "20ft Store",
-     "config": "",
-     "fleet": "7701",
-     "delivery": "2026-11-10"
-    },
-    {
-     "type": "20ft Store",
-     "config": "",
-     "fleet": "7938",
-     "delivery": "2026-11-10"
-    },
-    {
-     "type": "20ft Store",
-     "config": "",
-     "fleet": "8648",
-     "delivery": "2026-11-10"
-    },
-    {
-     "type": "2+1",
-     "config": "",
-     "fleet": "8265",
-     "delivery": "2026-11-10"
-    }
-   ]
-  },
   "0000032228": {
    "read_at": "2026-12-08T09:40:34Z",
    "lines": [],
@@ -432,69 +372,43 @@
    ]
   },
   "0000032300": {
-   "read_at": "2026-12-07T16:41:10Z",
-   "lines": [
+   "read_at": "2026-12-09T09:31:13Z",
+   "lines": [],
+   "delivered": [
     {
      "type": "32ft AV",
      "config": "Canteen",
-     "fleet": null,
-     "qty": 2,
+     "fleet": "7956",
+     "delivery": "2026-12-07"
+    },
+    {
+     "type": "32ft AV",
+     "config": "Canteen",
+     "fleet": "8226",
      "delivery": "2026-12-07"
     },
     {
      "type": "32ft AV",
      "config": "Drying Room",
-     "fleet": null,
-     "qty": 2,
+     "fleet": "8396",
      "delivery": "2026-12-07"
     },
     {
      "type": "2+1",
      "config": "",
-     "fleet": null,
-     "qty": 2,
+     "fleet": "8118",
      "delivery": "2026-12-07"
     },
     {
-     "type": "Tank",
+     "type": "2+1",
      "config": "",
-     "fleet": null,
-     "qty": 2,
-     "delivery": "2026-12-07"
-    },
-    {
-     "type": "Steps",
-     "config": "",
-     "fleet": null,
-     "qty": 4,
-     "delivery": "2026-12-07"
-    },
-    {
-     "type": "IBC",
-     "config": "",
-     "fleet": null,
-     "qty": 4,
-     "delivery": "2026-12-07"
-    },
-    {
-     "type": "32ft AV",
-     "config": "Office",
-     "fleet": null,
-     "qty": 2,
-     "delivery": "2026-12-07"
-    },
-    {
-     "type": "10ft Store",
-     "config": "",
-     "fleet": null,
-     "qty": 2,
+     "fleet": "8269",
      "delivery": "2026-12-07"
     }
-   ],
-   "delivered": []
+   ]
   },
   "0000032308": {
-   "read_at": "2026-12-07T16:51:02Z",
+   "read_at": "2026-12-09T09:31:17Z",
    "lines": [],
    "delivered": [
     {
@@ -512,20 +426,19 @@
    ]
   },
   "0000032310": {
-   "read_at": "2026-12-07T16:51:06Z",
-   "lines": [
+   "read_at": "2026-12-09T09:31:19Z",
+   "lines": [],
+   "delivered": [
     {
      "type": "Mobile Welfare",
      "config": "",
-     "fleet": null,
-     "qty": 1,
+     "fleet": "8413",
      "delivery": "2026-12-07"
     }
-   ],
-   "delivered": []
+   ]
   },
   "0000032307": {
-   "read_at": "2026-12-07T16:41:12Z",
+   "read_at": "2026-12-09T09:31:15Z",
    "lines": [],
    "delivered": []
   },
@@ -540,7 +453,7 @@
    "delivered": []
   },
   "0000032280": {
-   "read_at": "2026-12-08T09:41:48Z",
+   "read_at": "2026-12-09T09:31:00Z",
    "lines": [],
    "delivered": [
     {
@@ -886,7 +799,7 @@
    "delivered": []
   },
   "0000032305": {
-   "read_at": "2026-12-08T15:20:18Z",
+   "read_at": "2026-12-09T09:30:34Z",
    "lines": [
     {
      "type": "20ft Store",
@@ -945,7 +858,7 @@
    ]
   },
   "0000032317": {
-   "read_at": "2026-12-08T15:30:24Z",
+   "read_at": "2026-12-09T09:30:35Z",
    "lines": [
     {
      "type": "10ft Store",
@@ -965,7 +878,7 @@
    ]
   },
   "0000032052": {
-   "read_at": "2026-12-08T15:40:18Z",
+   "read_at": "2026-12-09T09:30:29Z",
    "lines": [
     {
      "type": "32ft AV",
@@ -1034,7 +947,7 @@
    "delivered": []
   },
   "0000032094": {
-   "read_at": "2026-12-08T15:40:18Z",
+   "read_at": "2026-12-09T09:30:29Z",
    "lines": [
     {
      "type": "24ft AV",
@@ -1178,7 +1091,7 @@
    "delivered": []
   },
   "0000032281": {
-   "read_at": "2026-12-08T15:20:14Z",
+   "read_at": "2026-12-09T09:30:31Z",
    "lines": [
     {
      "type": "20ft Store",
@@ -1191,7 +1104,7 @@
    "delivered": []
   },
   "0000032075": {
-   "read_at": "2026-12-08T15:40:27Z",
+   "read_at": "2026-12-09T09:30:28Z",
    "lines": [
     {
      "type": "24ft AV",
@@ -1264,7 +1177,7 @@
    "delivered": []
   },
   "0000032257": {
-   "read_at": "2026-12-08T15:40:17Z",
+   "read_at": "2026-12-09T09:30:30Z",
    "lines": [
     {
      "type": "32ft AV",
@@ -1277,7 +1190,7 @@
    "delivered": []
   },
   "0000032304": {
-   "read_at": "2026-12-08T15:20:16Z",
+   "read_at": "2026-12-09T09:30:33Z",
    "lines": [
     {
      "type": "24ft AV",
@@ -1290,7 +1203,7 @@
    "delivered": []
   },
   "0000032302": {
-   "read_at": "2026-12-08T15:30:16Z",
+   "read_at": "2026-12-09T09:30:31Z",
    "lines": [
     {
      "type": "20ft AV",
@@ -1317,7 +1230,7 @@
    "delivered": []
   },
   "0000032303": {
-   "read_at": "2026-12-08T15:30:18Z",
+   "read_at": "2026-12-09T09:30:32Z",
    "lines": [
     {
      "type": "3+1",
@@ -1330,7 +1243,7 @@
    "delivered": []
   },
   "0000032309": {
-   "read_at": "2026-12-08T15:30:20Z",
+   "read_at": "2026-12-09T09:30:35Z",
    "lines": [
     {
      "type": "32ft AV",
