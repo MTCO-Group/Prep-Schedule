@@ -11442,28 +11442,6 @@
         }
       },
       {
-        "type": "Off Hire",
-        "customer": "Cooke Cabin Hire",
-        "postcode": "SK9 7AD",
-        "contract_number": "0000029806",
-        "units": {
-          "20ft AV": 1
-        },
-        "haulage": "Internal Haulage",
-        "haulage_who": "",
-        "livery": "",
-        "livery_note": "",
-        "install_dismantle": false,
-        "notes": "Auto-added from MCS. Check details before prepping. | Site: Millers Gate, Congleton Road, Alderley Edge, , SK9 7AD | Also on contract: 1x Event Toilet; 1x Event Toilet",
-        "added_by": "MCS Auto",
-        "timestamp": "30/07/2026 09:31",
-        "av_configs": {
-          "20ft AV": {
-            "Canteen": 1
-          }
-        }
-      },
-      {
         "type": "On Hire",
         "customer": "Wright Build Ltd",
         "postcode": "",
@@ -24095,6 +24073,29 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Site: Land Adj. 45 Tithebarn Street Poulton, Poulton, , FY6 7BY | Also on contract: 1x Event Toilet",
         "added_by": "MCS Auto",
         "timestamp": "09/12/2026 13:10"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "Cooke Cabin Hire",
+        "postcode": "SK9 7AD",
+        "contract_number": "0000029806",
+        "units": {
+          "20ft AV": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: Millers Gate, Congleton Road, Alderley Edge, , SK9 7AD | Also on contract: 1x Event Toilet; 1x Event Toilet | Return date moved by MCS Auto from 04/08/2026 to 17/12/2026 on 09/12/2026 14:20",
+        "added_by": "MCS Auto",
+        "timestamp": "09/12/2026 14:20",
+        "av_configs": {
+          "20ft AV": {
+            "Canteen": 1
+          }
+        },
+        "date_moved_by": "MCS Auto"
       }
     ],
     "2026-12-08": [
