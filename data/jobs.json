@@ -23617,6 +23617,28 @@
         "timestamp": "04/12/2026 15:20",
         "edited_by": "Peter",
         "edited_at": "07/12/2026 15:57"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "Leasium LTD",
+        "postcode": "PR6 8FJ",
+        "contract_number": "0000032288",
+        "units": {
+          "20ft AV": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: BOTANY HILL (A647) BUISNESS PARK, CHORLEY, , PR6 8FJ",
+        "added_by": "MCS Auto",
+        "timestamp": "09/12/2026 16:10",
+        "av_configs": {
+          "20ft AV": {
+            "Office": 1
+          }
+        }
       }
     ],
     "2026-12-16": [
