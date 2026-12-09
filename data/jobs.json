@@ -24275,22 +24275,27 @@
     ],
     "2026-12-22": [
       {
-        "type": "Off Hire",
         "customer": "Proservice Building Services",
         "postcode": "HD1 6LD",
         "contract_number": "0000031767",
+        "type": "Off Hire",
+        "site_move_type": "",
         "units": {
           "20ft Store": 1
         },
+        "av_configs": {},
+        "install_dismantle": false,
         "haulage": "Internal Haulage",
         "haulage_who": "",
-        "livery": "",
+        "livery": "Standard Livery",
         "livery_note": "",
-        "install_dismantle": false,
-        "notes": "Auto-added from MCS. Check details before prepping. | Site: HILLHOUSE SIDINGS, ALDER STREET, HUDDERSFIELD, , HD1 6LD | Return date moved by MCS Auto from 07/10/2026 to 22/12/2026 on 01/12/2026 09:31",
+        "notes": "THIS IS BEING COLLECTED IN THE NEW YEAR BY AES. DUE TO OFF HIRE DATE BEING 22ND FOR HSS ITS SHOWING ON HERE",
         "added_by": "MCS Auto",
         "timestamp": "01/12/2026 09:31",
-        "date_moved_by": "MCS Auto"
+        "notes_edited_by": "Peter",
+        "notes_edited_at": "09/12/2026 10:32",
+        "edited_by": "Peter",
+        "edited_at": "09/12/2026 10:32"
       }
     ],
     "2026-12-15": [
