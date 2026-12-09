@@ -1,10 +1,10 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-08T15:30:46+00:00",
- "matched": 24,
- "other_day": 4,
- "kensite_hiab_jobs": 29,
+ "generated_at": "2026-12-09T00:00:12+00:00",
+ "matched": 20,
+ "other_day": 3,
+ "kensite_hiab_jobs": 25,
  "jobs": {
   "2026-11-02": [
    {
@@ -4472,22 +4472,9 @@
    }
   ]
  },
- "live_fixed": {
-  "205649105": {
-   "time": "10:30",
-   "note": "On the way, 47 min from their last drop (M90 5BF) in traffic",
-   "at": "09:40",
-   "day": "2026-12-08"
-  },
-  "205716621": {
-   "time": "10:10",
-   "note": "On the way, 47 min from their last drop (M90 5BF) in traffic",
-   "at": "09:21",
-   "day": "2026-12-08"
-  }
- },
+ "live_fixed": {},
  "kept": {
-  "past_days": 26,
+  "past_days": 27,
   "done_rows": 0
  }
 }
