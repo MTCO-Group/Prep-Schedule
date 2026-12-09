@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-09T10:40:54+00:00",
+ "generated_at": "2026-12-09T12:40:35+00:00",
  "matched": 23,
  "other_day": 3,
  "kensite_hiab_jobs": 29,
@@ -3409,9 +3409,9 @@
     "postcode": "HAIGH WOODLAND PARK (FORMERLY HAIGH HALL & HAIGH COUNTRY PAR, SCHOOL LANE, WIGAN, GREATER",
     "type": "Off Hire",
     "contract": "0000031907",
-    "state": "",
-    "time": "",
-    "note": "In Big Change, not on a run on the AES planner yet",
+    "state": "planned",
+    "time": "07:00",
+    "note": "From the AES planner (SUB run 1), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      205647324
     ],
@@ -3420,7 +3420,10 @@
     "why": [
      "PO on the account",
      "same customer"
-    ]
+    ],
+    "driver": "SUB",
+    "run": 1,
+    "seq": 3
    },
    {
     "idx": 3,
