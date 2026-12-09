@@ -1,10 +1,10 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-09T10:34:41+00:00",
+ "generated_at": "2026-12-09T10:40:54+00:00",
  "matched": 23,
  "other_day": 3,
- "kensite_hiab_jobs": 28,
+ "kensite_hiab_jobs": 29,
  "jobs": {
   "2026-11-02": [
    {
@@ -4503,6 +4503,18 @@
     "po_status": "",
     "supplier_code": "",
     "note": "No PO for this job's haulage in MCS"
+   },
+   {
+    "idx": 4,
+    "customer": "Almond Civils Ltd",
+    "type": "Off Hire",
+    "postcode": "BB7 9HJ",
+    "contract": "0000032145",
+    "haulier": "AES",
+    "po": "01-003805",
+    "po_status": "Authorised",
+    "supplier_code": "AIN002",
+    "note": "PO 01-003805 with Ainscough Environmental Services, raised Wed 9 Dec, which is AES, so this is really Kensite haulage"
    }
   ],
   "2026-12-21": [
