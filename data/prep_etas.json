@@ -1,8 +1,8 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-09T14:54:26+00:00",
- "matched": 24,
+ "generated_at": "2026-12-09T14:56:34+00:00",
+ "matched": 25,
  "other_day": 3,
  "kensite_hiab_jobs": 31,
  "jobs": {
@@ -3880,6 +3880,25 @@
      "AES/67705"
     ],
     "bc_customer": "John wade Groundworkers  biffa waste",
+    "why": [
+     "same postcode",
+     "same customer"
+    ]
+   },
+   {
+    "idx": 5,
+    "customer": "Baxter Homes Ltd",
+    "postcode": "FY6 7BY",
+    "type": "Off Hire",
+    "contract": "0000032258",
+    "state": "",
+    "time": "",
+    "note": "In Big Change, not on a run on the AES planner yet",
+    "bigchange_ids": [
+     207053780
+    ],
+    "refs": [],
+    "bc_customer": "Baxter Homes Ltd",
     "why": [
      "same postcode",
      "same customer"
