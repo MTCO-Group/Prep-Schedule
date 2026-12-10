@@ -24587,6 +24587,23 @@
           }
         },
         "date_moved_by": "MCS Auto"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "Elite Access Solutions (EAS) Ltd",
+        "postcode": "WA14 5RZ",
+        "contract_number": "0000032109",
+        "units": {
+          "Mobile Welfare": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: Hanover Industrial Estate, Tudor Rd, Altrincham, , WA14 5RZ | Also on contract: 56x Initial Fuel Fill",
+        "added_by": "MCS Auto",
+        "timestamp": "10/12/2026 10:40"
       }
     ],
     "2027-01-29": [
