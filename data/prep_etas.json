@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-11T09:56:00+00:00",
+ "generated_at": "2026-12-11T09:58:04+00:00",
  "matched": 25,
  "other_day": 3,
  "kensite_hiab_jobs": 33,
@@ -3902,9 +3902,9 @@
     "postcode": "LS15 9AD",
     "type": "Off Hire",
     "contract": "0000032280",
-    "state": "",
-    "time": "",
-    "note": "In Big Change, not on a run on the AES planner yet",
+    "state": "planned",
+    "time": "08:40",
+    "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      207007615
     ],
@@ -3915,7 +3915,10 @@
     "why": [
      "same postcode",
      "same customer"
-    ]
+    ],
+    "driver": "RS",
+    "run": 1,
+    "seq": 3
    },
    {
     "idx": 5,
@@ -3923,9 +3926,9 @@
     "postcode": "FY6 7BY",
     "type": "Off Hire",
     "contract": "0000032258",
-    "state": "",
-    "time": "",
-    "note": "In Big Change, not on a run on the AES planner yet",
+    "state": "planned",
+    "time": "14:20",
+    "note": "From the AES planner (SUB run 1), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      207053780
     ],
@@ -3934,7 +3937,10 @@
     "why": [
      "same postcode",
      "same customer"
-    ]
+    ],
+    "driver": "SUB",
+    "run": 1,
+    "seq": 4
    },
    {
     "idx": 6,
@@ -3942,9 +3948,9 @@
     "postcode": "SK9 7AD",
     "type": "Off Hire",
     "contract": "0000029806",
-    "state": "",
-    "time": "",
-    "note": "In Big Change, not on a run on the AES planner yet",
+    "state": "planned",
+    "time": "11:10",
+    "note": "From the AES planner (SUB run 1), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      207053535
     ],
@@ -3953,7 +3959,10 @@
     "why": [
      "same postcode",
      "same customer"
-    ]
+    ],
+    "driver": "SUB",
+    "run": 1,
+    "seq": 3
    },
    {
     "idx": 9,
@@ -3962,8 +3971,8 @@
     "type": "Off Hire",
     "contract": "0000032313",
     "state": "planned",
-    "time": "08:30",
-    "note": "From the AES planner (AU run 1), worked from the run start, job lengths and drive times",
+    "time": "09:10",
+    "note": "From the AES planner (SUB run 1), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      207052891
     ],
@@ -3973,9 +3982,9 @@
      "same postcode",
      "same customer"
     ],
-    "driver": "AU",
+    "driver": "SUB",
     "run": 1,
-    "seq": 4
+    "seq": 2
    },
    {
     "idx": 10,
@@ -3983,9 +3992,9 @@
     "postcode": "M28 1BD",
     "type": "Off Hire",
     "contract": "0000032277",
-    "state": "",
-    "time": "",
-    "note": "In Big Change, not on a run on the AES planner yet",
+    "state": "planned",
+    "time": "11:25",
+    "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
     "taken_as_aes": true,
     "bigchange_ids": [
      207032377
@@ -3997,7 +4006,10 @@
     "why": [
      "same postcode",
      "same customer"
-    ]
+    ],
+    "driver": "RS",
+    "run": 1,
+    "seq": 4
    }
   ],
   "2026-12-18": [
