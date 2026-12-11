@@ -1,10 +1,10 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-11T13:20:15+00:00",
- "matched": 27,
- "other_day": 4,
- "kensite_hiab_jobs": 37,
+ "generated_at": "2026-12-11T15:12:40+00:00",
+ "matched": 28,
+ "other_day": 5,
+ "kensite_hiab_jobs": 38,
  "jobs": {
   "2026-11-02": [
    {
@@ -3479,6 +3479,29 @@
     "bc_customer": "Botany Bay Business Park",
     "why": [
      "same postcode"
+    ]
+   }
+  ],
+  "2026-12-11": [
+   {
+    "idx": 2,
+    "customer": "A Connolly Limited",
+    "postcode": "LS17 5LA",
+    "type": "Off Hire",
+    "contract": "0000032261",
+    "state": "otherday",
+    "time": "",
+    "note": "AES have this booked for Thu 10 Dec, not this day (matched on same customer)",
+    "day": "2026-12-10",
+    "bigchange_ids": [
+     206838338
+    ],
+    "refs": [
+     "AES/67631"
+    ],
+    "bc_customer": "A Connolly",
+    "why": [
+     "same customer"
     ]
    }
   ],
