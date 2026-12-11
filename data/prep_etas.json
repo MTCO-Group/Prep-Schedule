@@ -1,9 +1,9 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-11T11:43:23+00:00",
+ "generated_at": "2026-12-11T11:45:34+00:00",
  "matched": 26,
- "other_day": 3,
+ "other_day": 4,
  "kensite_hiab_jobs": 35,
  "jobs": {
   "2026-11-02": [
@@ -3903,7 +3903,7 @@
     "type": "Off Hire",
     "contract": "0000032280",
     "state": "planned",
-    "time": "08:40",
+    "time": "10:55",
     "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      207007615
@@ -3993,7 +3993,7 @@
     "type": "Off Hire",
     "contract": "0000032277",
     "state": "planned",
-    "time": "11:25",
+    "time": "13:40",
     "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
     "taken_as_aes": true,
     "bigchange_ids": [
@@ -4021,7 +4021,7 @@
     "contract": "0000031756",
     "state": "planned",
     "time": "07:30",
-    "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
+    "note": "From the AES planner (RB run 1), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      204900328,
      204900440,
@@ -4039,7 +4039,7 @@
      "PO on this contract",
      "same postcode"
     ],
-    "driver": "RS",
+    "driver": "RB",
     "run": 1,
     "seq": 1
    },
@@ -4049,9 +4049,10 @@
     "postcode": "WN1 2AA",
     "type": "Off Hire",
     "contract": "0000032002",
-    "state": "planned",
-    "time": "09:00",
-    "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
+    "state": "otherday",
+    "time": "",
+    "note": "AES have this booked for Thu 17 Dec, not this day (matched on PO on the account, same postcode, same customer)",
+    "day": "2026-12-17",
     "bigchange_ids": [
      206871728
     ],
@@ -4061,10 +4062,7 @@
      "PO on the account",
      "same postcode",
      "same customer"
-    ],
-    "driver": "RS",
-    "run": 1,
-    "seq": 2
+    ]
    },
    {
     "idx": 2,
@@ -4097,7 +4095,7 @@
     "type": "Off Hire",
     "contract": "0000030232",
     "state": "planned",
-    "time": "10:40",
+    "time": "09:00",
     "note": "From the AES planner (DF run 2), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      207067835
@@ -4145,7 +4143,7 @@
     "type": "Off Hire",
     "contract": "0000030016",
     "state": "planned",
-    "time": "11:00",
+    "time": "07:50",
     "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      207249214
