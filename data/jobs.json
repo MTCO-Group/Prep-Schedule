@@ -24444,6 +24444,21 @@
           }
         },
         "date_moved_by": "MCS Auto"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "Neo Property Solutions Ltd",
+        "postcode": "SK5 7RW",
+        "contract_number": "0000031854",
+        "units": {},
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: Pendlebury Towers, Rear Car park off Penny Lane, Lancashire, , SK5 7RW | Also on contract: 1x 22ft Solar Powered Welfare; 1x One Off Water Fill - unable to charge - went with no water",
+        "added_by": "MCS Auto",
+        "timestamp": "11/12/2026 13:11"
       }
     ],
     "2026-12-22": [
