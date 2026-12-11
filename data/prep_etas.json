@@ -1,8 +1,8 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-11T13:11:59+00:00",
- "matched": 26,
+ "generated_at": "2026-12-11T13:20:15+00:00",
+ "matched": 27,
  "other_day": 4,
  "kensite_hiab_jobs": 37,
  "jobs": {
@@ -4159,6 +4159,26 @@
     "driver": "RS",
     "run": 1,
     "seq": 3
+   },
+   {
+    "idx": 8,
+    "customer": "Elite Access Solutions (EAS) Ltd",
+    "postcode": "M32 0JT",
+    "type": "Off Hire",
+    "contract": "0000032279",
+    "state": "",
+    "time": "",
+    "note": "In Big Change, not on a run on the AES planner yet",
+    "bigchange_ids": [
+     207266898
+    ],
+    "refs": [
+     "AES/67900"
+    ],
+    "bc_customer": "unit g Longford trading estate",
+    "why": [
+     "same postcode"
+    ]
    }
   ]
  },
