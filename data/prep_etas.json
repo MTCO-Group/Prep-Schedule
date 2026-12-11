@@ -1,8 +1,8 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-11T11:22:39+00:00",
- "matched": 25,
+ "generated_at": "2026-12-11T11:24:45+00:00",
+ "matched": 26,
  "other_day": 3,
  "kensite_hiab_jobs": 35,
  "jobs": {
@@ -4130,6 +4130,27 @@
      "AES/67843"
     ],
     "bc_customer": "A Connolly",
+    "why": [
+     "same postcode",
+     "same customer"
+    ]
+   },
+   {
+    "idx": 7,
+    "customer": "Chandos Civil Engineering Ltd",
+    "postcode": "OL2 7EQ",
+    "type": "Off Hire",
+    "contract": "0000030016",
+    "state": "",
+    "time": "",
+    "note": "In Big Change, not on a run on the AES planner yet",
+    "bigchange_ids": [
+     207249214
+    ],
+    "refs": [
+     "AES/67895"
+    ],
+    "bc_customer": "Chandos Civil Engineering Limited",
     "why": [
      "same postcode",
      "same customer"
