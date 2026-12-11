@@ -24379,6 +24379,23 @@
         "added_by": "MCS Auto",
         "timestamp": "11/12/2026 11:21",
         "date_moved_by": "MCS Auto"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "Elite Access Solutions (EAS) Ltd",
+        "postcode": "M32 0JT",
+        "contract_number": "0000032279",
+        "units": {
+          "Mobile Welfare": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: LONGFORD TRADING ESTATE, STRETFORD, , M32 0JT | Also on contract: 56x Initial Fuel Fill; 1x Initial Water Fill",
+        "added_by": "MCS Auto",
+        "timestamp": "11/12/2026 12:11"
       }
     ],
     "2026-12-21": [
