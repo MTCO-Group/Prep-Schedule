@@ -1,10 +1,10 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-14T13:38:45+00:00",
- "matched": 29,
+ "generated_at": "2026-12-14T13:42:59+00:00",
+ "matched": 28,
  "other_day": 4,
- "kensite_hiab_jobs": 36,
+ "kensite_hiab_jobs": 35,
  "jobs": {
   "2026-11-02": [
    {
@@ -3934,32 +3934,6 @@
     "customer": "Manchester and Cheshire",
     "postcode": "SK12 1NW",
     "type": "Off Hire",
-    "contract": "0000031163",
-    "state": "planned",
-    "time": "06:00",
-    "note": "From the AES planner (PA run 1), worked from the run start, job lengths and drive times",
-    "bigchange_ids": [
-     203631511,
-     203631793
-    ],
-    "refs": [
-     "AES/64642",
-     "AES/64643"
-    ],
-    "bc_customer": "Manchester and Cheshire Construction",
-    "why": [
-     "same postcode",
-     "same customer"
-    ],
-    "driver": "PA",
-    "run": 1,
-    "seq": 1
-   },
-   {
-    "idx": 1,
-    "customer": "Manchester and Cheshire",
-    "postcode": "SK12 1NW",
-    "type": "Off Hire",
     "contract": "0000031271",
     "state": "planned",
     "time": "06:00",
@@ -3983,7 +3957,7 @@
     "seq": 1
    },
    {
-    "idx": 3,
+    "idx": 2,
     "customer": "John Wade Groundworkers Ltd",
     "postcode": "LS15 9AD",
     "type": "Off Hire",
@@ -4008,7 +3982,7 @@
     "seq": 3
    },
    {
-    "idx": 4,
+    "idx": 3,
     "customer": "Baxter Homes Ltd",
     "postcode": "FY6 7BY",
     "type": "Off Hire",
@@ -4031,7 +4005,7 @@
     "seq": 4
    },
    {
-    "idx": 5,
+    "idx": 4,
     "customer": "Cooke Cabin Hire",
     "postcode": "SK9 7AD",
     "type": "Off Hire",
@@ -4054,7 +4028,7 @@
     "seq": 3
    },
    {
-    "idx": 8,
+    "idx": 7,
     "customer": "Wright Build Ltd",
     "postcode": "SK17 8NZ",
     "type": "Off Hire",
@@ -4077,7 +4051,7 @@
     "seq": 2
    },
    {
-    "idx": 9,
+    "idx": 8,
     "customer": "Rowland Homes Ltd",
     "postcode": "M28 1BD",
     "type": "Off Hire",
@@ -4830,7 +4804,7 @@
   ],
   "2026-12-17": [
    {
-    "idx": 2,
+    "idx": 1,
     "customer": "Pinington Ltd",
     "type": "Off Hire",
     "postcode": "LA4 6AY",
@@ -4842,7 +4816,7 @@
     "note": "No PO for this job's haulage in MCS"
    },
    {
-    "idx": 9,
+    "idx": 8,
     "customer": "Rowland Homes Ltd",
     "type": "Off Hire",
     "postcode": "M28 1BD",
@@ -4854,7 +4828,7 @@
     "note": "PO 01-003808 with Ainscough Environmental Services, raised Thu 17 Dec, which is AES, so this is really Kensite haulage"
    },
    {
-    "idx": 10,
+    "idx": 9,
     "customer": "Stuart Energy Ltd",
     "type": "Off Hire",
     "postcode": "CA8 9AW",
