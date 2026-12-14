@@ -23883,32 +23883,6 @@
         "type": "Off Hire",
         "customer": "Manchester and Cheshire",
         "postcode": "SK12 1NW",
-        "contract_number": "0000031163",
-        "units": {
-          "24ft AV": 2,
-          "2+1": 1,
-          "Steps": 2,
-          "20ft Store": 1
-        },
-        "haulage": "Internal Haulage",
-        "haulage_who": "",
-        "livery": "",
-        "livery_note": "",
-        "install_dismantle": false,
-        "notes": "Auto-added from MCS. Check details before prepping. | Site: Vernon Primary School, -, , SK12 1NW | Also on contract: 1x NoticeBoard; 3x Meeting Room Table; 10x Cushion Chair - Black; 2x Filing Cabinet; 1x Staircase; 1x Double Stack/ Erect Staircase; 1x 1000G Eflluent Tank",
-        "added_by": "MCS Auto",
-        "timestamp": "26/11/2026 09:31",
-        "av_configs": {
-          "24ft AV": {
-            "Office": 1,
-            "Canteen": 1
-          }
-        }
-      },
-      {
-        "type": "Off Hire",
-        "customer": "Manchester and Cheshire",
-        "postcode": "SK12 1NW",
         "contract_number": "0000031271",
         "units": {
           "20ft Store": 1
