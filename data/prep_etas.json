@@ -1,10 +1,10 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-12T00:00:07+00:00",
- "matched": 27,
+ "generated_at": "2026-12-14T09:43:33+00:00",
+ "matched": 28,
  "other_day": 4,
- "kensite_hiab_jobs": 37,
+ "kensite_hiab_jobs": 38,
  "jobs": {
   "2026-11-02": [
    {
@@ -3512,9 +3512,9 @@
     "postcode": "",
     "type": "On Hire",
     "contract": "0000032281",
-    "state": "planned",
-    "time": "07:10",
-    "note": "From the AES planner (RB run 1), worked from the run start, job lengths and drive times",
+    "state": "live",
+    "time": "09:45",
+    "note": "On the way, 1 min from their last drop (BL5 2NW) in traffic",
     "bigchange_ids": [
      205714669,
      205714744,
@@ -3531,12 +3531,10 @@
     ],
     "bc_customer": "C0NNOLLY LTD",
     "why": [
+     "PO on the account",
      "same postcode",
      "customer alike"
-    ],
-    "driver": "RB",
-    "run": 1,
-    "seq": 1
+    ]
    },
    {
     "idx": 2,
@@ -3568,9 +3566,9 @@
     "postcode": "BL4 8AY",
     "type": "Off Hire",
     "contract": "0000031742",
-    "state": "planned",
-    "time": "08:05",
-    "note": "From the AES planner (PA run 1), worked from the run start, job lengths and drive times",
+    "state": "live",
+    "time": "10:00",
+    "note": "On the way, 15 min from their last drop (BL5 2NW) in traffic",
     "bigchange_ids": [
      206686850,
      206687031,
@@ -3590,10 +3588,7 @@
      "PO on this contract",
      "same district",
      "same customer"
-    ],
-    "driver": "PA",
-    "run": 1,
-    "seq": 2
+    ]
    },
    {
     "idx": 4,
@@ -3618,6 +3613,26 @@
     "driver": "RS",
     "run": 1,
     "seq": 2
+   },
+   {
+    "idx": 6,
+    "customer": "Total UK Rentals Ltd",
+    "postcode": "",
+    "type": "On Hire",
+    "contract": "0000032335",
+    "state": "live",
+    "time": "10:35",
+    "note": "On the way, 47 min from the depot in traffic",
+    "bigchange_ids": [
+     207280762
+    ],
+    "refs": [
+     "AES/67903"
+    ],
+    "bc_customer": "TOTAL UK",
+    "why": [
+     "same customer"
+    ]
    }
   ],
   "2026-12-15": [
@@ -3663,6 +3678,7 @@
     ],
     "bc_customer": "Bellway Homes",
     "why": [
+     "PO on this contract",
      "same postcode",
      "same customer"
     ],
@@ -3688,6 +3704,7 @@
     ],
     "bc_customer": "Essity UK",
     "why": [
+     "PO on this contract",
      "same postcode",
      "same customer"
     ],
@@ -3846,7 +3863,7 @@
     "contract": "0000030124",
     "state": "otherday",
     "time": "",
-    "note": "AES have this booked for Thu 17 Dec, not this day (matched on same postcode, same customer)",
+    "note": "AES have this booked for Thu 17 Dec, not this day (matched on PO on this contract, same postcode, same customer)",
     "day": "2026-12-17",
     "bigchange_ids": [
      206759332,
@@ -3860,6 +3877,7 @@
     ],
     "bc_customer": "P Casey & Co Ltd",
     "why": [
+     "PO on this contract",
      "same postcode",
      "same customer"
     ]
@@ -3936,6 +3954,7 @@
     ],
     "bc_customer": "John wade Groundworkers  biffa waste",
     "why": [
+     "PO on this contract",
      "same postcode",
      "same customer"
     ],
@@ -3958,6 +3977,7 @@
     "refs": [],
     "bc_customer": "Baxter Homes Ltd",
     "why": [
+     "PO on this contract",
      "same postcode",
      "same customer"
     ],
@@ -3980,6 +4000,7 @@
     "refs": [],
     "bc_customer": "Cooke Cabin Hire",
     "why": [
+     "PO on this contract",
      "same postcode",
      "same customer"
     ],
@@ -4002,6 +4023,7 @@
     "refs": [],
     "bc_customer": "Wright Build",
     "why": [
+     "PO on this contract",
      "same postcode",
      "same customer"
     ],
@@ -4104,6 +4126,7 @@
     ],
     "bc_customer": "H H Smith",
     "why": [
+     "PO on this contract",
      "same postcode",
      "same customer"
     ],
@@ -4128,6 +4151,7 @@
     ],
     "bc_customer": "DLP Service (Northern) Ltd",
     "why": [
+     "PO on this contract",
      "same postcode",
      "same customer"
     ],
@@ -4152,6 +4176,7 @@
     ],
     "bc_customer": "A Connolly",
     "why": [
+     "PO on this contract",
      "same postcode",
      "same customer"
     ],
@@ -4176,6 +4201,7 @@
     ],
     "bc_customer": "Chandos Civil Engineering Limited",
     "why": [
+     "PO on this contract",
      "same postcode",
      "same customer"
     ],
@@ -4200,6 +4226,7 @@
     ],
     "bc_customer": "unit g Longford trading estate",
     "why": [
+     "PO on this contract",
      "same postcode"
     ]
    }
@@ -4809,7 +4836,26 @@
    }
   ]
  },
- "live_fixed": {},
+ "live_fixed": {
+  "205714905": {
+   "time": "09:45",
+   "note": "On the way, 1 min from their last drop (BL5 2NW) in traffic",
+   "at": "09:44",
+   "day": "2026-12-14"
+  },
+  "206687208": {
+   "time": "10:00",
+   "note": "On the way, 15 min from their last drop (BL5 2NW) in traffic",
+   "at": "09:44",
+   "day": "2026-12-14"
+  },
+  "207280762": {
+   "time": "10:35",
+   "note": "On the way, 47 min from the depot in traffic",
+   "at": "09:44",
+   "day": "2026-12-14"
+  }
+ },
  "kept": {
   "past_days": 30,
   "done_rows": 0
