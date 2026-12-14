@@ -23907,6 +23907,21 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 56x Initial Fuel Fill; 1x Initial Water Fill",
         "added_by": "MCS Auto",
         "timestamp": "11/12/2026 09:31"
+      },
+      {
+        "type": "On Hire",
+        "customer": "Total UK Rentals Ltd",
+        "postcode": "",
+        "contract_number": "0000032335",
+        "units": {},
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 1x John for the Day",
+        "added_by": "MCS Auto",
+        "timestamp": "14/12/2026 09:41"
       }
     ],
     "2026-12-17": [
@@ -24788,6 +24803,25 @@
         "edited_at": "10/12/2026 08:29",
         "moved_by": "\u2014",
         "moved_from": "2026-12-30"
+      }
+    ],
+    "2027-01-04": [
+      {
+        "type": "On Hire",
+        "customer": "F Parkinson Ltd",
+        "postcode": "",
+        "contract_number": "0000032235",
+        "units": {
+          "20ft Store": 2
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping.",
+        "added_by": "MCS Auto",
+        "timestamp": "14/12/2026 09:41"
       }
     ]
   },
