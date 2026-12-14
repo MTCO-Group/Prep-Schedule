@@ -1,5 +1,5 @@
 {
- "written_at": "2026-12-14T16:40:19Z",
+ "written_at": "2026-12-14T17:00:22Z",
  "source": "Prep Schedule MCS Discrepancy Check 4.9",
  "contracts": {
   "0000032241": {
@@ -771,7 +771,7 @@
    ]
   },
   "0000032094": {
-   "read_at": "2026-12-14T16:20:23Z",
+   "read_at": "2026-12-14T17:00:25Z",
    "lines": [
     {
      "type": "24ft AV",
@@ -879,7 +879,7 @@
    "delivered": []
   },
   "0000032281": {
-   "read_at": "2026-12-14T16:20:28Z",
+   "read_at": "2026-12-14T17:00:30Z",
    "lines": [
     {
      "type": "20ft Store",
@@ -938,7 +938,7 @@
    ]
   },
   "0000032333": {
-   "read_at": "2026-12-14T16:20:38Z",
+   "read_at": "2026-12-14T17:00:41Z",
    "lines": [
     {
      "type": "Mobile Welfare",
@@ -971,29 +971,43 @@
    ]
   },
   "0000032335": {
-   "read_at": "2026-12-14T16:20:40Z",
+   "read_at": "2026-12-14T17:00:43Z",
    "lines": [],
    "delivered": []
   },
   "0000032329": {
-   "read_at": "2026-12-14T16:20:36Z",
+   "read_at": "2026-12-14T17:00:39Z",
    "lines": [
     {
      "type": "32ft AV",
      "config": "Office",
      "fleet": null,
-     "qty": 3,
+     "qty": 1,
      "delivery": "2026-12-17"
     },
     {
-     "type": "3+1",
-     "config": "",
+     "type": "32ft AV",
+     "config": "Office",
      "fleet": null,
      "qty": 1,
      "delivery": "2026-12-17"
     },
     {
-     "type": "Tank",
+     "type": "32ft AV",
+     "config": "Office",
+     "fleet": "8497",
+     "qty": 1,
+     "delivery": "2026-12-17"
+    },
+    {
+     "type": "3+1",
+     "config": "",
+     "fleet": "8574",
+     "qty": 1,
+     "delivery": "2026-12-17"
+    },
+    {
+     "type": "Steps",
      "config": "",
      "fleet": null,
      "qty": 1,
@@ -1003,18 +1017,24 @@
      "type": "Steps",
      "config": "",
      "fleet": null,
-     "qty": 2,
-     "delivery": "2026-12-17"
-    },
-    {
-     "type": "Stairs",
-     "config": "",
-     "fleet": null,
      "qty": 1,
      "delivery": "2026-12-17"
     }
    ],
-   "delivered": []
+   "delivered": [
+    {
+     "type": "32ft AV",
+     "config": "Office",
+     "fleet": "8497",
+     "delivery": "2026-12-17"
+    },
+    {
+     "type": "3+1",
+     "config": "",
+     "fleet": "8574",
+     "delivery": "2026-12-17"
+    }
+   ]
   },
   "0000032311": {
    "read_at": "2026-12-14T09:44:22Z",
@@ -1034,7 +1054,7 @@
    "delivered": []
   },
   "0000032257": {
-   "read_at": "2026-12-14T16:20:25Z",
+   "read_at": "2026-12-14T17:00:27Z",
    "lines": [
     {
      "type": "32ft AV",
@@ -1047,7 +1067,7 @@
    "delivered": []
   },
   "0000032304": {
-   "read_at": "2026-12-14T16:20:33Z",
+   "read_at": "2026-12-14T17:00:36Z",
    "lines": [
     {
      "type": "24ft AV",
@@ -1067,7 +1087,7 @@
    ]
   },
   "0000032302": {
-   "read_at": "2026-12-14T16:20:30Z",
+   "read_at": "2026-12-14T17:00:32Z",
    "lines": [
     {
      "type": "20ft AV",
@@ -1107,7 +1127,7 @@
    ]
   },
   "0000032303": {
-   "read_at": "2026-12-14T16:20:32Z",
+   "read_at": "2026-12-14T17:00:34Z",
    "lines": [
     {
      "type": "3+1",
@@ -1120,7 +1140,7 @@
    "delivered": []
   },
   "0000032336": {
-   "read_at": "2026-12-14T16:30:19Z",
+   "read_at": "2026-12-14T17:00:45Z",
    "lines": [
     {
      "type": "Static Welfare",
