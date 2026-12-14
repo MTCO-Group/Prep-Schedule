@@ -23037,23 +23037,6 @@
             "Office": 1
           }
         }
-      },
-      {
-        "type": "On Hire",
-        "customer": "A Connolly Limited",
-        "postcode": "",
-        "contract_number": "0000032291",
-        "units": {
-          "20ft Store": 1
-        },
-        "haulage": "Internal Haulage",
-        "haulage_who": "",
-        "livery": "",
-        "livery_note": "",
-        "install_dismantle": false,
-        "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 1x 24FT HYBRID TOWABLE BOSS UNIT; 56x Initial Fuel Fill; 1x Initial Water Fill; 1x One Off Fuel Delivery (Per Litre)",
-        "added_by": "MCS Auto",
-        "timestamp": "27/11/2026 15:10"
       }
     ],
     "2026-12-01": [
@@ -24822,6 +24805,24 @@
         "notes": "Auto-added from MCS. Check details before prepping.",
         "added_by": "MCS Auto",
         "timestamp": "14/12/2026 09:41"
+      },
+      {
+        "type": "On Hire",
+        "customer": "A Connolly Limited",
+        "postcode": "",
+        "contract_number": "0000032291",
+        "units": {
+          "20ft Store": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 1x 24FT HYBRID TOWABLE BOSS UNIT; 56x Initial Fuel Fill; 1x Initial Water Fill; 1x One Off Fuel Delivery (Per Litre) | Date moved by MCS Auto from 27/11/2026 to 04/01/2027 on 14/12/2026 09:41",
+        "added_by": "MCS Auto",
+        "timestamp": "14/12/2026 09:41",
+        "date_moved_by": "MCS Auto"
       }
     ]
   },
