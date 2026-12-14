@@ -23876,6 +23876,26 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 1x John for the Day",
         "added_by": "MCS Auto",
         "timestamp": "14/12/2026 09:41"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "A Connolly Limited",
+        "postcode": "BD19 3PX",
+        "contract_number": "0000032174",
+        "units": {
+          "Mobile Welfare": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: -, -, , BD19 3PX | Also on contract: 56x Initial Fuel Fill; 1x Initial Water Fill",
+        "added_by": "MCS Auto",
+        "timestamp": "08/12/2026 09:30",
+        "moved_by": "\u2014",
+        "moved_from": "2026-12-15",
+        "edited_at": "14/12/2026 14:32"
       }
     ],
     "2026-12-17": [
@@ -24494,23 +24514,6 @@
         "added_by": "MCS Auto",
         "timestamp": "07/12/2026 15:10",
         "date_moved_by": "MCS Auto"
-      },
-      {
-        "type": "Off Hire",
-        "customer": "A Connolly Limited",
-        "postcode": "BD19 3PX",
-        "contract_number": "0000032174",
-        "units": {
-          "Mobile Welfare": 1
-        },
-        "haulage": "Internal Haulage",
-        "haulage_who": "",
-        "livery": "",
-        "livery_note": "",
-        "install_dismantle": false,
-        "notes": "Auto-added from MCS. Check details before prepping. | Site: -, -, , BD19 3PX | Also on contract: 56x Initial Fuel Fill; 1x Initial Water Fill",
-        "added_by": "MCS Auto",
-        "timestamp": "08/12/2026 09:30"
       },
       {
         "type": "On Hire",
