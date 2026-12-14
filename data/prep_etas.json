@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-14T16:05:24+00:00",
+ "generated_at": "2026-12-14T16:38:11+00:00",
  "matched": 30,
  "other_day": 3,
  "kensite_hiab_jobs": 37,
@@ -3569,9 +3569,9 @@
     "postcode": "BL4 8AY",
     "type": "Off Hire",
     "contract": "0000031742",
-    "state": "live",
-    "time": "10:00",
-    "note": "On the way, 15 min from their last drop (BL5 2NW) in traffic (set when it went live at 09:44)",
+    "state": "done",
+    "time": "16:36",
+    "note": "Completed in Big Change",
     "bigchange_ids": [
      206686850,
      206687031,
