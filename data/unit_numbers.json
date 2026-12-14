@@ -1,5 +1,5 @@
 {
- "written_at": "2026-12-14T09:50:16Z",
+ "written_at": "2026-12-14T10:20:16Z",
  "source": "Prep Schedule MCS Discrepancy Check 4.9",
  "contracts": {
   "0000032241": {
@@ -677,7 +677,7 @@
    ]
   },
   "0000032052": {
-   "read_at": "2026-12-14T09:40:31Z",
+   "read_at": "2026-12-14T10:20:20Z",
    "lines": [
     {
      "type": "32ft AV",
@@ -746,7 +746,7 @@
    "delivered": []
   },
   "0000032094": {
-   "read_at": "2026-12-14T09:40:31Z",
+   "read_at": "2026-12-14T10:20:26Z",
    "lines": [
     {
      "type": "24ft AV",
@@ -854,7 +854,7 @@
    "delivered": []
   },
   "0000032281": {
-   "read_at": "2026-12-14T09:40:36Z",
+   "read_at": "2026-12-14T10:20:30Z",
    "lines": [
     {
      "type": "20ft Store",
@@ -867,55 +867,55 @@
    "delivered": []
   },
   "0000032075": {
-   "read_at": "2026-12-14T09:40:31Z",
+   "read_at": "2026-12-14T10:20:23Z",
    "lines": [
     {
      "type": "24ft AV",
      "config": "Office",
      "fleet": null,
      "qty": 1,
-     "delivery": "2026-12-14"
+     "delivery": "2027-01-15"
     },
     {
      "type": "24ft AV",
      "config": "Canteen",
      "fleet": null,
      "qty": 1,
-     "delivery": "2026-12-14"
+     "delivery": "2027-01-15"
     },
     {
      "type": "Stairs",
      "config": "",
      "fleet": null,
      "qty": 1,
-     "delivery": "2026-12-14"
+     "delivery": "2027-01-15"
     },
     {
      "type": "2+1",
      "config": "",
      "fleet": null,
      "qty": 1,
-     "delivery": "2026-12-14"
+     "delivery": "2027-01-15"
     },
     {
      "type": "Tank",
      "config": "",
      "fleet": null,
      "qty": 1,
-     "delivery": "2026-12-14"
+     "delivery": "2027-01-15"
     },
     {
      "type": "Steps",
      "config": "",
      "fleet": null,
      "qty": 2,
-     "delivery": "2026-12-14"
+     "delivery": "2027-01-15"
     }
    ],
    "delivered": []
   },
   "0000032333": {
-   "read_at": "2026-12-14T09:40:46Z",
+   "read_at": "2026-12-14T10:20:41Z",
    "lines": [
     {
      "type": "Mobile Welfare",
@@ -935,12 +935,12 @@
    "delivered": []
   },
   "0000032335": {
-   "read_at": "2026-12-14T09:40:46Z",
+   "read_at": "2026-12-14T10:20:43Z",
    "lines": [],
    "delivered": []
   },
   "0000032329": {
-   "read_at": "2026-12-14T09:40:46Z",
+   "read_at": "2026-12-14T10:20:39Z",
    "lines": [
     {
      "type": "32ft AV",
@@ -998,7 +998,7 @@
    "delivered": []
   },
   "0000032257": {
-   "read_at": "2026-12-14T09:40:35Z",
+   "read_at": "2026-12-14T10:20:28Z",
    "lines": [
     {
      "type": "32ft AV",
@@ -1011,7 +1011,7 @@
    "delivered": []
   },
   "0000032304": {
-   "read_at": "2026-12-14T09:40:41Z",
+   "read_at": "2026-12-14T10:20:36Z",
    "lines": [
     {
      "type": "24ft AV",
@@ -1024,7 +1024,7 @@
    "delivered": []
   },
   "0000032302": {
-   "read_at": "2026-12-14T09:40:39Z",
+   "read_at": "2026-12-14T10:20:33Z",
    "lines": [
     {
      "type": "20ft AV",
@@ -1051,7 +1051,7 @@
    "delivered": []
   },
   "0000032303": {
-   "read_at": "2026-12-14T09:40:39Z",
+   "read_at": "2026-12-14T10:20:34Z",
    "lines": [
     {
      "type": "3+1",
