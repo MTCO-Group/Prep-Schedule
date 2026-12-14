@@ -1,9 +1,9 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-14T14:14:05+00:00",
+ "generated_at": "2026-12-14T14:32:34+00:00",
  "matched": 29,
- "other_day": 4,
+ "other_day": 3,
  "kensite_hiab_jobs": 36,
  "jobs": {
   "2026-11-02": [
@@ -3635,6 +3635,27 @@
     ]
    },
    {
+    "idx": 6,
+    "customer": "A Connolly Limited",
+    "postcode": "BD19 3PX",
+    "type": "Off Hire",
+    "contract": "0000032174",
+    "state": "done",
+    "time": "11:35",
+    "note": "Completed in Big Change",
+    "bigchange_ids": [
+     206805278
+    ],
+    "refs": [
+     "AES/67618"
+    ],
+    "bc_customer": "A Connolly Ltd",
+    "why": [
+     "same postcode",
+     "same customer"
+    ]
+   },
+   {
     "idx": 4,
     "customer": "P E Jones Contractors ( Manchester)",
     "postcode": "BL2 1HQ",
@@ -3735,28 +3756,6 @@
    },
    {
     "idx": 3,
-    "customer": "A Connolly Limited",
-    "postcode": "BD19 3PX",
-    "type": "Off Hire",
-    "contract": "0000032174",
-    "state": "otherday",
-    "time": "",
-    "note": "AES have this booked for Mon 14 Dec, not this day (matched on same postcode, same customer)",
-    "day": "2026-12-14",
-    "bigchange_ids": [
-     206805278
-    ],
-    "refs": [
-     "AES/67618"
-    ],
-    "bc_customer": "A Connolly Ltd",
-    "why": [
-     "same postcode",
-     "same customer"
-    ]
-   },
-   {
-    "idx": 4,
     "customer": "F B Site Services Ltd",
     "postcode": "",
     "type": "On Hire",
@@ -3785,7 +3784,7 @@
     "seq": 1
    },
    {
-    "idx": 5,
+    "idx": 4,
     "customer": "F B Site Services Ltd",
     "postcode": "",
     "type": "On Hire",
@@ -3810,7 +3809,7 @@
     "seq": 1
    },
    {
-    "idx": 6,
+    "idx": 5,
     "customer": "PAS (NW) Ltd",
     "postcode": "WA1 1QL",
     "type": "Off Hire",
