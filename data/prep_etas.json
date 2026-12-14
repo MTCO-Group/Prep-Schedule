@@ -1,10 +1,10 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-14T13:42:59+00:00",
- "matched": 28,
+ "generated_at": "2026-12-14T13:51:17+00:00",
+ "matched": 29,
  "other_day": 4,
- "kensite_hiab_jobs": 35,
+ "kensite_hiab_jobs": 36,
  "jobs": {
   "2026-11-02": [
    {
@@ -4074,6 +4074,32 @@
     "driver": "RS",
     "run": 1,
     "seq": 4
+   },
+   {
+    "idx": 10,
+    "customer": "Manchester & Cheshire.",
+    "postcode": "SK12 1NW",
+    "type": "Off Hire",
+    "contract": "0000031163",
+    "state": "planned",
+    "time": "06:00",
+    "note": "From the AES planner (PA run 1), worked from the run start, job lengths and drive times",
+    "bigchange_ids": [
+     203631511,
+     203631793
+    ],
+    "refs": [
+     "AES/64642",
+     "AES/64643"
+    ],
+    "bc_customer": "Manchester and Cheshire Construction",
+    "why": [
+     "same postcode",
+     "same customer"
+    ],
+    "driver": "PA",
+    "run": 1,
+    "seq": 1
    }
   ],
   "2026-12-18": [
