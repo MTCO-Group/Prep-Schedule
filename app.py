@@ -2722,6 +2722,8 @@ def day_view_dialog(date_key):
                          f'{sm_icon} {job["site_move_type"]}</span>')
             if job.get("install_dismantle"):
                 tags += f' <span style="background:{K_GREEN};color:white;border-radius:4px;padding:2px 8px;font-size:11px;font-weight:700;">I/D</span>'
+            if job.get("part_collection"):
+                tags += ' <span style="background:#fff3e0;color:#8a4b00;border-radius:4px;padding:2px 8px;font-size:11px;font-weight:700;">Part Collection</span>'
             if haulage != "None":
                 haul_bg   = K_GREEN_PALE if haulage == "Internal Haulage" else "#fdecea"
                 haul_fg   = K_GREEN_DARK if haulage == "Internal Haulage" else "#7b1a1a"
@@ -3323,6 +3325,8 @@ def expand_chip_dialog(date_key, job_idx):
     tags = f'<span style="background:rgba(0,0,0,.08);border-radius:4px;padding:2px 8px;font-size:11px;font-weight:700;">{job["type"]}</span>'
     if job.get("install_dismantle"):
         tags += f' <span style="background:{K_GREEN};color:white;border-radius:4px;padding:2px 8px;font-size:11px;font-weight:700;">I/D</span>'
+    if job.get("part_collection"):
+        tags += ' <span style="background:#fff3e0;color:#8a4b00;border-radius:4px;padding:2px 8px;font-size:11px;font-weight:700;">Part Collection</span>'
     if haulage != "None":
         haul_bg = K_GREEN_PALE if haulage == "Internal Haulage" else "#fdecea"
         haul_fg = K_GREEN_DARK if haulage == "Internal Haulage" else "#7b1a1a"
@@ -3652,6 +3656,16 @@ def job_modal(date_key, edit_idx=None):
     install_dismantle = st.checkbox("Install / Dismantle", value=def_id,
                                     key=f"id_{_k}")
 
+    # Part collection, 14/12/2026: this Off Hire is some of the kit on the
+    # contract, the rest is collected on another day. The discrepancy check
+    # never pairs a ticked entry with MCS, never moves it and never flags it.
+    part_collection = False
+    if job_type == "Off Hire":
+        part_collection = st.checkbox(
+            "Part collection (the rest of this contract is collected on another day)",
+            value=bool(edit_job.get("part_collection", False)) if edit_job else False,
+            key=f"part_{_k}")
+
     haulage_opts = ["None", "Internal Haulage", "External Haulage"]
     def_haulage  = edit_job.get("haulage", "None") if edit_job else "None"
     if def_haulage not in haulage_opts:
@@ -3755,6 +3769,7 @@ def job_modal(date_key, edit_idx=None):
                     "units":             {u: v for u, v in unit_vals.items() if v > 0},
                     "av_configs":        av_configs,
                     "install_dismantle": install_dismantle,
+                    "part_collection":   bool(part_collection) if job_type == "Off Hire" else False,
                     "haulage":           haulage,
                     "haulage_who":       haulage_who.strip() if haulage == "External Haulage" else "",
                     "livery":            livery,
@@ -5053,6 +5068,8 @@ def _yb_job_html(dk, ji, job):
         tags += "<span class='yb-tag'>MCS</span>"
     if job.get("install_dismantle"):
         tags += "<span class='yb-tag'>I/D</span>"
+    if job.get("part_collection"):
+        tags += "<span class='yb-tag'>Part</span>"
     who = _checked_by(dk, ji)
     state = (f"<span class='yb-ok'>{_yb_svg(YB_TICK, '#0a6a30', 12, 3)}{e(who)}</span>"
              if who else "<span class='yb-not'>Not Checked</span>")
@@ -5325,6 +5342,8 @@ def _yb_panel_job():
              ("Notes", "<span class='p'>" + e(job.get("notes") or "None") + "</span>")]
     if job.get("install_dismantle"):
         items.append(("Install", "Install / Dismantle"))
+    if job.get("part_collection"):
+        items.append(("Collection", "Part collection: the rest of this contract goes on another day"))
     if src:
         items.append(("Source", e(src)))
     st.markdown("<dl class='yb-p-dl'>" + "".join(
