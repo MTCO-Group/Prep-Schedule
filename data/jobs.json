@@ -24104,6 +24104,21 @@
         "added_by": "MCS Auto",
         "timestamp": "11/12/2026 09:31",
         "date_moved_by": "MCS Auto"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "Stuart Energy Ltd",
+        "postcode": "CA8 9AW",
+        "contract_number": "0000031815",
+        "units": {},
+        "haulage": "External Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: UU Site/ Sapphire Utilities, Heads Nook WWTW, Brampton, , CA8 9AW | Also on contract: 1x 22ft Solar Powered Welfare",
+        "added_by": "MCS Auto",
+        "timestamp": "14/12/2026 12:40"
       }
     ],
     "2026-12-08": [
