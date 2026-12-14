@@ -24057,6 +24057,32 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Site: UU Site/ Sapphire Utilities, Heads Nook WWTW, Brampton, , CA8 9AW | Also on contract: 1x 22ft Solar Powered Welfare",
         "added_by": "MCS Auto",
         "timestamp": "14/12/2026 12:40"
+      },
+      {
+        "customer": "Manchester & Cheshire.",
+        "postcode": "SK12 1NW",
+        "contract_number": "0000031163",
+        "type": "Off Hire",
+        "site_move_type": "",
+        "units": {
+          "24ft AV": 1,
+          "20ft Store": 1,
+          "2+1": 1
+        },
+        "av_configs": {
+          "24ft AV": {
+            "Office": 1
+          }
+        },
+        "install_dismantle": false,
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "Standard Livery",
+        "livery_note": "",
+        "notes": "this job has been split over 2 collections | Return date moved by MCS Auto from 04/01/2027 to 17/12/2026 on 14/12/2026 13:50",
+        "added_by": "Peter",
+        "timestamp": "14/12/2026 13:50",
+        "date_moved_by": "MCS Auto"
       }
     ],
     "2026-12-08": [
@@ -24766,31 +24792,6 @@
         "added_by": "MCS Auto",
         "timestamp": "14/12/2026 09:41",
         "date_moved_by": "MCS Auto"
-      },
-      {
-        "customer": "Manchester & Cheshire.",
-        "postcode": "SK12 1NW",
-        "contract_number": "0000031163",
-        "type": "Off Hire",
-        "site_move_type": "",
-        "units": {
-          "24ft AV": 1,
-          "20ft Store": 1,
-          "2+1": 1
-        },
-        "av_configs": {
-          "24ft AV": {
-            "Office": 1
-          }
-        },
-        "install_dismantle": false,
-        "haulage": "Internal Haulage",
-        "haulage_who": "",
-        "livery": "Standard Livery",
-        "livery_note": "",
-        "notes": "this job has been split over 2 collections",
-        "added_by": "Peter",
-        "timestamp": "14/12/2026 13:41"
       }
     ],
     "2027-01-15": [
