@@ -1,8 +1,8 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-15T16:42:07+00:00",
- "matched": 26,
+ "generated_at": "2026-12-15T16:52:28+00:00",
+ "matched": 27,
  "other_day": 2,
  "kensite_hiab_jobs": 34,
  "jobs": {
@@ -4316,6 +4316,29 @@
      "AES/68009"
     ],
     "bc_customer": "MCI Developments Ltd",
+    "why": [
+     "same postcode",
+     "same customer"
+    ]
+   }
+  ],
+  "2026-12-21": [
+   {
+    "idx": 3,
+    "customer": "Peak Platforms Ltd",
+    "postcode": "CV23 9LP",
+    "type": "Off Hire",
+    "contract": "0000030871",
+    "state": "",
+    "time": "",
+    "note": "In Big Change, not on a run on the AES planner yet",
+    "bigchange_ids": [
+     207543137
+    ],
+    "refs": [
+     "AES/68010"
+    ],
+    "bc_customer": "PEAK PLATFORMS",
     "why": [
      "same postcode",
      "same customer"
