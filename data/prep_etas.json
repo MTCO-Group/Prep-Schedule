@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-15T09:30:29+00:00",
+ "generated_at": "2026-12-15T09:32:33+00:00",
  "matched": 24,
  "other_day": 2,
  "kensite_hiab_jobs": 31,
@@ -4845,6 +4845,20 @@
     "po_status": "Authorised",
     "supplier_code": "AIN002",
     "note": "PO 01-003789 with Ainscough Environmental Services, raised Mon 7 Dec, which is AES, so this is really Kensite haulage"
+   }
+  ],
+  "2026-12-16": [
+   {
+    "idx": 3,
+    "customer": "PAS (NW) Ltd",
+    "type": "Off Hire",
+    "postcode": "PR4 0RU",
+    "contract": "0000032314",
+    "haulier": "",
+    "po": "",
+    "po_status": "",
+    "supplier_code": "",
+    "note": "No PO for this job's haulage in MCS"
    }
   ],
   "2026-12-17": [
