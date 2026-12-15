@@ -1,5 +1,5 @@
 {
- "written_at": "2026-12-15T13:10:29Z",
+ "written_at": "2026-12-15T13:30:27Z",
  "source": "Prep Schedule MCS Discrepancy Check 4.9",
  "contracts": {
   "0000032241": {
@@ -467,7 +467,7 @@
    ]
   },
   "0000032274": {
-   "read_at": "2026-12-14T13:30:15Z",
+   "read_at": "2026-12-15T13:30:32Z",
    "lines": [],
    "delivered": [
     {
@@ -672,7 +672,7 @@
    ]
   },
   "0000032052": {
-   "read_at": "2026-12-15T12:40:30Z",
+   "read_at": "2026-12-15T13:20:32Z",
    "lines": [
     {
      "type": "32ft AV",
@@ -766,7 +766,7 @@
    ]
   },
   "0000032094": {
-   "read_at": "2026-12-15T12:40:33Z",
+   "read_at": "2026-12-15T13:20:36Z",
    "lines": [
     {
      "type": "24ft AV",
@@ -977,7 +977,7 @@
    "delivered": []
   },
   "0000032329": {
-   "read_at": "2026-12-15T12:50:36Z",
+   "read_at": "2026-12-15T13:30:41Z",
    "lines": [
     {
      "type": "32ft AV",
@@ -1055,7 +1055,7 @@
    "delivered": []
   },
   "0000032257": {
-   "read_at": "2026-12-15T12:40:35Z",
+   "read_at": "2026-12-15T13:20:38Z",
    "lines": [
     {
      "type": "32ft AV",
@@ -1068,7 +1068,7 @@
    "delivered": []
   },
   "0000032304": {
-   "read_at": "2026-12-15T12:50:33Z",
+   "read_at": "2026-12-15T13:30:37Z",
    "lines": [
     {
      "type": "24ft AV",
@@ -1088,7 +1088,7 @@
    ]
   },
   "0000032302": {
-   "read_at": "2026-12-15T12:50:30Z",
+   "read_at": "2026-12-15T13:30:34Z",
    "lines": [
     {
      "type": "20ft AV",
@@ -1106,8 +1106,8 @@
     },
     {
      "type": "24ft AV",
-     "config": "",
-     "fleet": null,
+     "config": "Office",
+     "fleet": "7592",
      "qty": 1,
      "delivery": "2026-12-15"
     }
@@ -1124,24 +1124,37 @@
      "config": "Office",
      "fleet": "8197",
      "delivery": "2026-12-15"
+    },
+    {
+     "type": "24ft AV",
+     "config": "Office",
+     "fleet": "7592",
+     "delivery": "2026-12-15"
     }
    ]
   },
   "0000032303": {
-   "read_at": "2026-12-15T12:50:31Z",
+   "read_at": "2026-12-15T13:30:36Z",
    "lines": [
     {
      "type": "3+1",
      "config": "",
-     "fleet": null,
+     "fleet": "8584",
      "qty": 1,
      "delivery": "2026-12-15"
     }
    ],
-   "delivered": []
+   "delivered": [
+    {
+     "type": "3+1",
+     "config": "",
+     "fleet": "8584",
+     "delivery": "2026-12-15"
+    }
+   ]
   },
   "0000032336": {
-   "read_at": "2026-12-15T12:50:38Z",
+   "read_at": "2026-12-15T13:30:43Z",
    "lines": [
     {
      "type": "Static Welfare",
