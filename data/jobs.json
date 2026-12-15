@@ -23615,6 +23615,21 @@
             "Canteen": 1
           }
         }
+      },
+      {
+        "type": "Off Hire",
+        "customer": "PAS (NW) Ltd",
+        "postcode": "PR4 0RU",
+        "contract_number": "0000032314",
+        "units": {},
+        "haulage": "External Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: Wain Homes, Gate 2, The Paddocks, Bartle Lane, Higher Bartle, PR4 0RU | Also on contract: 1x ReHire Chemi Loo",
+        "added_by": "MCS Auto",
+        "timestamp": "15/12/2026 09:31"
       }
     ],
     "2026-12-04": [
@@ -24873,6 +24888,92 @@
         "edited_at": "14/12/2026 10:41",
         "moved_by": "\u2014",
         "moved_from": "2026-12-14"
+      }
+    ],
+    "2027-01-05": [
+      {
+        "type": "On Hire",
+        "customer": "Aspire Construction Projects Ltd",
+        "postcode": "",
+        "contract_number": "0000032318",
+        "units": {
+          "20ft AV": 2,
+          "Stairs": 1,
+          "2+1": 1,
+          "Tank": 1,
+          "Steps": 2,
+          "IBC": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 1x Double Stack/ Erect Staircase; 1x Destack; 4x Single Twistlock; 1x Pump; 1x Initial Water Fill; 1x Weekly Water Fill; 1x Weekly Tank Empty; 1x Disposable Sanitary Bins. Pk10",
+        "added_by": "MCS Auto",
+        "timestamp": "15/12/2026 09:31",
+        "av_configs": {
+          "20ft AV": {
+            "Office": 1,
+            "Canteen": 1
+          }
+        }
+      },
+      {
+        "type": "Off Hire",
+        "customer": "Muir Group Housing Association",
+        "postcode": "FY3 7FA",
+        "contract_number": "0000031103",
+        "units": {
+          "20ft Store": 2
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: Grindleton Close, Blackpool,, , FY3 7FA | Also on contract: 2x Site move of 2x 20ft stores( 8163 and 8164 )  from Bedford R",
+        "added_by": "MCS Auto",
+        "timestamp": "15/12/2026 09:31"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "Muir Group Housing Association",
+        "postcode": "FY3 7JE",
+        "contract_number": "0000031269",
+        "units": {
+          "20ft Store": 1
+        },
+        "haulage": "None",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: Steeton Road, Blackpool, grass verge opposite Paythorne Close, , FY3 7JE | Also on contract: 1x Move to New Site",
+        "added_by": "MCS Auto",
+        "timestamp": "15/12/2026 09:31"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "Perfect Associates Ltd",
+        "postcode": "LA1 4RP",
+        "contract_number": "0000031019",
+        "units": {
+          "32ft AV": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: ROYAL LANCESTER HOSPITAL, ASHTON ROAD, LANCASTER, ENERGY.WIRES.FULLY, LA1 4RP | Also on contract: 2x Canteen Table; 12x Upholstered Chair; 2x Filing Cabinet",
+        "added_by": "MCS Auto",
+        "timestamp": "15/12/2026 09:31",
+        "av_configs": {
+          "32ft AV": {
+            "Canteen": 1
+          }
+        }
       }
     ]
   },
