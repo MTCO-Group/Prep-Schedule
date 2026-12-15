@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-15T10:53:07+00:00",
+ "generated_at": "2026-12-15T11:53:05+00:00",
  "matched": 24,
  "other_day": 2,
  "kensite_hiab_jobs": 32,
@@ -3731,9 +3731,9 @@
     "postcode": "CH6 5PU",
     "type": "Off Hire",
     "contract": "0000032275",
-    "state": "planned",
-    "time": "10:10",
-    "note": "From the AES planner (DF run 1), worked from the run start, job lengths and drive times",
+    "state": "live",
+    "time": "12:20",
+    "note": "On the way, 26 min from their last drop (CH65 1AJ) in traffic",
     "taken_as_aes": true,
     "bigchange_ids": [
      206758317
@@ -3746,10 +3746,7 @@
      "PO on this contract",
      "same postcode",
      "same customer"
-    ],
-    "driver": "DF",
-    "run": 1,
-    "seq": 3
+    ]
    },
    {
     "idx": 3,
@@ -4937,6 +4934,12 @@
    "time": "09:05",
    "note": "On the way, 112 min from the depot in traffic",
    "at": "07:13",
+   "day": "2026-12-15"
+  },
+  "206758317": {
+   "time": "12:20",
+   "note": "On the way, 26 min from their last drop (CH65 1AJ) in traffic",
+   "at": "11:53",
    "day": "2026-12-15"
   }
  },
