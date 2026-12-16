@@ -1,5 +1,5 @@
 {
- "written_at": "2026-12-16T15:00:48Z",
+ "written_at": "2026-12-16T15:30:44Z",
  "source": "Prep Schedule MCS Discrepancy Check 4.9",
  "contracts": {
   "0000032234": {
@@ -588,7 +588,7 @@
    ]
   },
   "0000032052": {
-   "read_at": "2026-12-16T14:40:47Z",
+   "read_at": "2026-12-16T15:20:47Z",
    "lines": [
     {
      "type": "32ft AV",
@@ -693,7 +693,7 @@
    ]
   },
   "0000032094": {
-   "read_at": "2026-12-16T14:50:52Z",
+   "read_at": "2026-12-16T15:30:47Z",
    "lines": [
     {
      "type": "24ft AV",
@@ -766,12 +766,12 @@
    ]
   },
   "0000032339": {
-   "read_at": "2026-12-16T14:50:44Z",
+   "read_at": "2026-12-16T15:30:55Z",
    "lines": [
     {
      "type": "Mobile Welfare",
      "config": "",
-     "fleet": "8407",
+     "fleet": "8403",
      "qty": 1,
      "delivery": "2026-12-16"
     }
@@ -780,7 +780,7 @@
     {
      "type": "Mobile Welfare",
      "config": "",
-     "fleet": "8407",
+     "fleet": "8403",
      "delivery": "2026-12-16"
     }
    ]
@@ -880,7 +880,7 @@
    "delivered": []
   },
   "0000032329": {
-   "read_at": "2026-12-16T14:50:58Z",
+   "read_at": "2026-12-16T15:30:53Z",
    "lines": [
     {
      "type": "32ft AV",
@@ -958,7 +958,7 @@
    "delivered": []
   },
   "0000032257": {
-   "read_at": "2026-12-16T14:50:55Z",
+   "read_at": "2026-12-16T15:30:50Z",
    "lines": [
     {
      "type": "32ft AV",
