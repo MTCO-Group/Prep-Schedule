@@ -1,5 +1,5 @@
 {
- "written_at": "2026-12-16T09:31:29Z",
+ "written_at": "2026-12-16T09:40:46Z",
  "source": "Prep Schedule MCS Discrepancy Check 4.9",
  "contracts": {
   "0000032234": {
@@ -1160,6 +1160,59 @@
     }
    ],
    "delivered": []
+  },
+  "0000032325": {
+   "read_at": "2026-12-16T09:31:00Z",
+   "lines": [
+    {
+     "type": "20ft Store",
+     "config": "",
+     "fleet": "8163",
+     "qty": 1,
+     "delivery": "2027-01-06"
+    }
+   ],
+   "delivered": [
+    {
+     "type": "20ft Store",
+     "config": "",
+     "fleet": "8163",
+     "delivery": "2027-01-06"
+    }
+   ]
+  },
+  "0000032327": {
+   "read_at": "2026-12-16T09:31:01Z",
+   "lines": [
+    {
+     "type": "20ft Store",
+     "config": "",
+     "fleet": null,
+     "qty": 1,
+     "delivery": "2027-01-06"
+    }
+   ],
+   "delivered": []
+  },
+  "0000032324": {
+   "read_at": "2026-12-16T09:30:59Z",
+   "lines": [
+    {
+     "type": "20ft Store",
+     "config": "",
+     "fleet": "7758",
+     "qty": 1,
+     "delivery": "2027-01-06"
+    }
+   ],
+   "delivered": [
+    {
+     "type": "20ft Store",
+     "config": "",
+     "fleet": "7758",
+     "delivery": "2027-01-06"
+    }
+   ]
   }
  }
 }
