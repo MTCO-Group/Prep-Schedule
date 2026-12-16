@@ -23592,28 +23592,6 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Site: Wain Homes, Gate 2, The Paddocks, Bartle Lane, Higher Bartle, PR4 0RU | Also on contract: 1x ReHire Chemi Loo",
         "added_by": "MCS Auto",
         "timestamp": "15/12/2026 09:31"
-      },
-      {
-        "type": "Off Hire",
-        "customer": "AIS Vanguard Ltd",
-        "postcode": "CH2 4LB",
-        "contract_number": "0000031650",
-        "units": {
-          "32ft AV": 2,
-          "Smoking Shelter": 1,
-          "3+1": 1,
-          "Steps": 2,
-          "IBC": 1
-        },
-        "haulage": "Internal Haulage",
-        "haulage_who": "",
-        "livery": "",
-        "livery_note": "",
-        "install_dismantle": false,
-        "notes": "Auto-added from MCS. Check details before prepping. | Site: GRINSOME ROAD, INCE, , CH2 4LB | Also on contract: 20x Locker; 1x 1000G Eflluent Tank; 1x Pump; 1x Initial Water Fill; 1x Weekly Water Fill; 1x Chargeable Weekly Tank Empty; 1x Disposable Sanitary Bins. Pk10 | Return date moved by MCS Auto from 27/10/2026 to 16/12/2026 on 16/12/2026 09:31",
-        "added_by": "MCS Auto",
-        "timestamp": "16/12/2026 09:31",
-        "date_moved_by": "MCS Auto"
       }
     ],
     "2026-12-04": [
