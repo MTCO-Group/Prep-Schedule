@@ -25030,6 +25030,82 @@
           }
         }
       }
+    ],
+    "2027-01-06": [
+      {
+        "type": "On Hire",
+        "customer": "Muir Group Housing Association",
+        "postcode": "",
+        "contract_number": "0000032325",
+        "units": {
+          "20ft Store": 1
+        },
+        "haulage": "None",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 1x Site move of 20ft store ( 8163)  from Grindleton Close",
+        "added_by": "MCS Auto",
+        "timestamp": "16/12/2026 09:31"
+      },
+      {
+        "type": "On Hire",
+        "customer": "Taylor Riding Construction",
+        "postcode": "",
+        "contract_number": "0000032327",
+        "units": {
+          "20ft Store": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping.",
+        "added_by": "MCS Auto",
+        "timestamp": "16/12/2026 09:31"
+      },
+      {
+        "type": "On Hire",
+        "customer": "Muir Group Housing Association",
+        "postcode": "",
+        "contract_number": "0000032324",
+        "units": {
+          "20ft Store": 1
+        },
+        "haulage": "None",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 1x SITE MOVE FROM contract 31269 of unit 7758 from FY3 7JE to W",
+        "added_by": "MCS Auto",
+        "timestamp": "16/12/2026 09:31"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "Perfect Associates Ltd",
+        "postcode": "HU3 2JZ",
+        "contract_number": "0000031031",
+        "units": {
+          "32ft AV": 2
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: Hull Royal Infirmary, anlaby, Hull, , HU3 2JZ | Also on contract: 1x Double Stack/ Erect Staircase; 1x Destack; 1x Staircase; 1x INSTANT WATER BOILER",
+        "added_by": "MCS Auto",
+        "timestamp": "16/12/2026 09:31",
+        "av_configs": {
+          "32ft AV": {
+            "Office": 1,
+            "Canteen": 1
+          }
+        }
+      }
     ]
   },
   "mcs": {
