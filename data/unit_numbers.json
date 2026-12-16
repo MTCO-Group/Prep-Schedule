@@ -1,91 +1,7 @@
 {
- "written_at": "2026-12-15T17:00:33Z",
+ "written_at": "2026-12-16T09:31:29Z",
  "source": "Prep Schedule MCS Discrepancy Check 4.9",
  "contracts": {
-  "0000032241": {
-   "read_at": "2026-12-15T09:50:46Z",
-   "lines": [],
-   "delivered": [
-    {
-     "type": "Chemiloo",
-     "config": "",
-     "fleet": "2735",
-     "delivery": "2026-11-17"
-    }
-   ]
-  },
-  "0000032251": {
-   "read_at": "2026-12-15T09:51:00Z",
-   "lines": [],
-   "delivered": [
-    {
-     "type": "Chemiloo",
-     "config": "",
-     "fleet": "1992",
-     "delivery": "2026-11-17"
-    },
-    {
-     "type": "Chemiloo",
-     "config": "",
-     "fleet": "1122",
-     "delivery": "2026-11-17"
-    }
-   ]
-  },
-  "0000032253": {
-   "read_at": "2026-12-15T09:51:02Z",
-   "lines": [],
-   "delivered": [
-    {
-     "type": "10ft Store",
-     "config": "",
-     "fleet": "7256",
-     "delivery": "2026-11-17"
-    }
-   ]
-  },
-  "0000032254": {
-   "read_at": "2026-12-15T09:51:05Z",
-   "lines": [],
-   "delivered": [
-    {
-     "type": "20ft AV",
-     "config": "",
-     "fleet": "8130",
-     "delivery": "2026-11-17"
-    },
-    {
-     "type": "20ft Store",
-     "config": "",
-     "fleet": "7684",
-     "delivery": "2026-11-17"
-    }
-   ]
-  },
-  "0000032246": {
-   "read_at": "2026-12-15T09:50:56Z",
-   "lines": [],
-   "delivered": [
-    {
-     "type": "Mobile Welfare",
-     "config": "",
-     "fleet": "8742",
-     "delivery": "2026-11-17"
-    }
-   ]
-  },
-  "0000032230": {
-   "read_at": "2026-12-15T09:50:38Z",
-   "lines": [],
-   "delivered": [
-    {
-     "type": "Mobile Welfare",
-     "config": "",
-     "fleet": "8738",
-     "delivery": "2026-11-17"
-    }
-   ]
-  },
   "0000032234": {
    "read_at": "2026-12-15T09:50:41Z",
    "lines": [],
@@ -672,7 +588,7 @@
    ]
   },
   "0000032052": {
-   "read_at": "2026-12-15T16:40:42Z",
+   "read_at": "2026-12-16T09:30:53Z",
    "lines": [
     {
      "type": "32ft AV",
@@ -712,29 +628,22 @@
     {
      "type": "20ft Store",
      "config": "",
-     "fleet": null,
+     "fleet": "7681",
      "qty": 1,
      "delivery": "2026-12-16"
     },
     {
      "type": "2+1",
      "config": "",
-     "fleet": null,
-     "qty": 2,
+     "fleet": "8334",
+     "qty": 1,
      "delivery": "2026-12-16"
     },
     {
-     "type": "Tank",
+     "type": "2+1",
      "config": "",
-     "fleet": null,
-     "qty": 2,
-     "delivery": "2026-12-16"
-    },
-    {
-     "type": "Steps",
-     "config": "",
-     "fleet": null,
-     "qty": 4,
+     "fleet": "8087",
+     "qty": 1,
      "delivery": "2026-12-16"
     }
    ],
@@ -762,11 +671,29 @@
      "config": "Office",
      "fleet": "8672",
      "delivery": "2026-12-16"
+    },
+    {
+     "type": "20ft Store",
+     "config": "",
+     "fleet": "7681",
+     "delivery": "2026-12-16"
+    },
+    {
+     "type": "2+1",
+     "config": "",
+     "fleet": "8334",
+     "delivery": "2026-12-16"
+    },
+    {
+     "type": "2+1",
+     "config": "",
+     "fleet": "8087",
+     "delivery": "2026-12-16"
     }
    ]
   },
   "0000032094": {
-   "read_at": "2026-12-15T16:40:45Z",
+   "read_at": "2026-12-16T09:30:52Z",
    "lines": [
     {
      "type": "24ft AV",
@@ -875,7 +802,7 @@
    ]
   },
   "0000032314": {
-   "read_at": "2026-12-15T09:31:11Z",
+   "read_at": "2026-12-16T09:31:31Z",
    "lines": [],
    "delivered": []
   },
@@ -910,23 +837,8 @@
    ]
   },
   "0000032333": {
-   "read_at": "2026-12-14T17:00:41Z",
-   "lines": [
-    {
-     "type": "Mobile Welfare",
-     "config": "",
-     "fleet": "8408",
-     "qty": 1,
-     "delivery": "2026-12-14"
-    },
-    {
-     "type": "10ft Store",
-     "config": "",
-     "fleet": "7670",
-     "qty": 1,
-     "delivery": "2026-12-14"
-    }
-   ],
+   "read_at": "2026-12-16T09:31:34Z",
+   "lines": [],
    "delivered": [
     {
      "type": "Mobile Welfare",
@@ -943,12 +855,12 @@
    ]
   },
   "0000032335": {
-   "read_at": "2026-12-14T17:00:43Z",
+   "read_at": "2026-12-16T09:31:36Z",
    "lines": [],
    "delivered": []
   },
   "0000032329": {
-   "read_at": "2026-12-15T16:40:56Z",
+   "read_at": "2026-12-16T09:31:04Z",
    "lines": [
     {
      "type": "32ft AV",
@@ -1026,7 +938,7 @@
    "delivered": []
   },
   "0000032257": {
-   "read_at": "2026-12-15T16:40:47Z",
+   "read_at": "2026-12-16T09:30:55Z",
    "lines": [
     {
      "type": "32ft AV",
@@ -1169,7 +1081,7 @@
    ]
   },
   "0000032235": {
-   "read_at": "2026-12-15T15:40:33Z",
+   "read_at": "2026-12-16T09:30:51Z",
    "lines": [
     {
      "type": "20ft Store",
@@ -1182,7 +1094,7 @@
    "delivered": []
   },
   "0000032291": {
-   "read_at": "2026-12-15T15:40:32Z",
+   "read_at": "2026-12-16T09:30:56Z",
    "lines": [
     {
      "type": "20ft Store",
@@ -1195,7 +1107,7 @@
    "delivered": []
   },
   "0000032318": {
-   "read_at": "2026-12-15T15:40:34Z",
+   "read_at": "2026-12-16T09:30:57Z",
    "lines": [
     {
      "type": "20ft AV",
