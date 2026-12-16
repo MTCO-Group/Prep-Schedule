@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-16T15:51:19+00:00",
+ "generated_at": "2026-12-16T16:43:02+00:00",
  "matched": 20,
  "other_day": 1,
  "kensite_hiab_jobs": 28,
@@ -3842,9 +3842,9 @@
     "postcode": "",
     "type": "On Hire",
     "contract": "0000032052",
-    "state": "live",
-    "time": "10:15",
-    "note": "On the way, 37 min from the depot in traffic (set when it went live at 09:37)",
+    "state": "planned",
+    "time": "07:25",
+    "note": "From the AES planner (PA run 1), worked from the run start, job lengths and drive times",
     "bigchange_ids": [
      206827347,
      206827427,
@@ -3866,7 +3866,10 @@
     "bc_customer": "Hss Hire Alder Root Golf Course",
     "why": [
      "same postcode"
-    ]
+    ],
+    "driver": "PA",
+    "run": 1,
+    "seq": 1
    },
    {
     "idx": 1,
