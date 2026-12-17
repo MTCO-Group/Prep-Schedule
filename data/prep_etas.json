@@ -1,10 +1,10 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-17T16:07:40+00:00",
- "matched": 16,
- "other_day": 1,
- "kensite_hiab_jobs": 24,
+ "generated_at": "2026-12-17T16:24:09+00:00",
+ "matched": 15,
+ "other_day": 0,
+ "kensite_hiab_jobs": 23,
  "jobs": {
   "2026-11-02": [
    {
@@ -4221,27 +4221,6 @@
    },
    {
     "idx": 1,
-    "customer": "A P Group (UK) Ltd",
-    "postcode": "WN1 2AA",
-    "type": "Off Hire",
-    "contract": "0000032002",
-    "state": "otherday",
-    "time": "",
-    "note": "AES have this booked for Thu 17 Dec, not this day (matched on PO on the account, same postcode, same customer)",
-    "day": "2026-12-17",
-    "bigchange_ids": [
-     206871728
-    ],
-    "refs": [],
-    "bc_customer": "A P Group",
-    "why": [
-     "PO on the account",
-     "same postcode",
-     "same customer"
-    ]
-   },
-   {
-    "idx": 2,
     "customer": "H H Smith & Sons  Co Ltd",
     "postcode": "M24 6XH",
     "type": "Off Hire",
@@ -4266,7 +4245,7 @@
     "seq": 3
    },
    {
-    "idx": 3,
+    "idx": 2,
     "customer": "DLP Services (Northern) Ltd",
     "postcode": "PR7 3PD",
     "type": "Off Hire",
@@ -4291,7 +4270,7 @@
     "seq": 1
    },
    {
-    "idx": 5,
+    "idx": 4,
     "customer": "A Connolly Limited",
     "postcode": "BB7 1DX",
     "type": "Off Hire",
@@ -4316,7 +4295,7 @@
     "seq": 1
    },
    {
-    "idx": 6,
+    "idx": 5,
     "customer": "Chandos Civil Engineering Ltd",
     "postcode": "OL2 7EQ",
     "type": "Off Hire",
@@ -4341,7 +4320,7 @@
     "seq": 1
    },
    {
-    "idx": 7,
+    "idx": 6,
     "customer": "Elite Access Solutions (EAS) Ltd",
     "postcode": "M32 0JT",
     "type": "Off Hire",
@@ -4365,7 +4344,7 @@
     "seq": 2
    },
    {
-    "idx": 8,
+    "idx": 7,
     "customer": "MCI Developments Ltd",
     "postcode": "M29 8ES",
     "type": "Off Hire",
