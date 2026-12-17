@@ -23984,24 +23984,6 @@
       },
       {
         "type": "Off Hire",
-        "customer": "Rowland Homes Ltd",
-        "postcode": "M28 1BD",
-        "contract_number": "0000032277",
-        "units": {
-          "Mobile Welfare": 1
-        },
-        "haulage": "External Haulage",
-        "haulage_who": "",
-        "livery": "",
-        "livery_note": "",
-        "install_dismantle": false,
-        "notes": "Auto-added from MCS. Check details before prepping. | Site: CITY ROAD, WORSLEY, MANCHESTER, , M28 1BD | Also on contract: 56x Initial Fuel Fill; 1x Initial Water Fill | Return date moved by MCS Auto from 10/12/2026 to 17/12/2026 on 11/12/2026 09:31",
-        "added_by": "MCS Auto",
-        "timestamp": "11/12/2026 09:31",
-        "date_moved_by": "MCS Auto"
-      },
-      {
-        "type": "Off Hire",
         "customer": "Stuart Energy Ltd",
         "postcode": "CA8 9AW",
         "contract_number": "0000031815",
