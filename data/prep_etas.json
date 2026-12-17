@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-17T06:42:25+00:00",
+ "generated_at": "2026-12-17T07:15:20+00:00",
  "matched": 18,
  "other_day": 1,
  "kensite_hiab_jobs": 26,
@@ -3906,9 +3906,9 @@
     "postcode": "SK12 1NW",
     "type": "Off Hire",
     "contract": "0000031271",
-    "state": "live",
-    "time": "06:15",
-    "note": "On the way, 43 min from the depot in traffic (set when it went live at 05:30)",
+    "state": "done",
+    "time": "07:14",
+    "note": "Completed in Big Change",
     "bigchange_ids": [
      203631511,
      203631793
@@ -4049,9 +4049,9 @@
     "postcode": "SK12 1NW",
     "type": "Off Hire",
     "contract": "0000031163",
-    "state": "live",
-    "time": "06:15",
-    "note": "On the way, 43 min from the depot in traffic (set when it went live at 05:30)",
+    "state": "done",
+    "time": "07:14",
+    "note": "Completed in Big Change",
     "bigchange_ids": [
      203631511,
      203631793
