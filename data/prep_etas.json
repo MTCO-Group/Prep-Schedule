@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-18T07:13:14+00:00",
+ "generated_at": "2026-12-18T08:00:04+00:00",
  "matched": 8,
  "other_day": 0,
  "kensite_hiab_jobs": 14,
@@ -4244,9 +4244,9 @@
     "postcode": "PR7 3PD",
     "type": "Off Hire",
     "contract": "0000030232",
-    "state": "planned",
-    "time": "09:00",
-    "note": "From the AES planner (DF run 2), worked from the run start, job lengths and drive times",
+    "state": "live",
+    "time": "08:30",
+    "note": "On the way, 28 min from their last drop (BL5 3QR) in traffic",
     "bigchange_ids": [
      207067835
     ],
@@ -4258,10 +4258,7 @@
      "PO on this contract",
      "same postcode",
      "same customer"
-    ],
-    "driver": "DF",
-    "run": 2,
-    "seq": 1
+    ]
    },
    {
     "idx": 4,
@@ -5031,6 +5028,12 @@
    "time": "07:10",
    "note": "On the way, 39 min from the depot in traffic",
    "at": "06:30",
+   "day": "2026-12-18"
+  },
+  "207067835": {
+   "time": "08:30",
+   "note": "On the way, 28 min from their last drop (BL5 3QR) in traffic",
+   "at": "08:00",
    "day": "2026-12-18"
   }
  },
