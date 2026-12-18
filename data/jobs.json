@@ -24370,29 +24370,6 @@
     ],
     "2026-12-22": [
       {
-        "customer": "Proservice Building Services",
-        "postcode": "HD1 6LD",
-        "contract_number": "0000031767",
-        "type": "Off Hire",
-        "site_move_type": "",
-        "units": {
-          "20ft Store": 1
-        },
-        "av_configs": {},
-        "install_dismantle": false,
-        "haulage": "Internal Haulage",
-        "haulage_who": "",
-        "livery": "Standard Livery",
-        "livery_note": "",
-        "notes": "THIS IS BEING COLLECTED IN THE NEW YEAR BY AES. DUE TO OFF HIRE DATE BEING 22ND FOR HSS ITS SHOWING ON HERE",
-        "added_by": "MCS Auto",
-        "timestamp": "01/12/2026 09:31",
-        "notes_edited_by": "Peter",
-        "notes_edited_at": "09/12/2026 10:32",
-        "edited_by": "Peter",
-        "edited_at": "09/12/2026 10:32"
-      },
-      {
         "type": "Off Hire",
         "customer": "Just Welfare",
         "postcode": "LS27 7FN",
@@ -24815,6 +24792,30 @@
         "notes": "Auto-added from MCS. Check details before prepping.",
         "added_by": "MCS Auto",
         "timestamp": "18/12/2026 10:30"
+      },
+      {
+        "customer": "Proservice Building Services",
+        "postcode": "HD1 6LD",
+        "contract_number": "0000031767",
+        "type": "Off Hire",
+        "site_move_type": "",
+        "units": {
+          "20ft Store": 1
+        },
+        "av_configs": {},
+        "install_dismantle": false,
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "Standard Livery",
+        "livery_note": "",
+        "notes": "THIS IS BEING COLLECTED IN THE NEW YEAR BY AES. DUE TO OFF HIRE DATE BEING 22ND FOR HSS ITS SHOWING ON HERE | Return date moved by MCS Auto from 22/12/2026 to 04/01/2027 on 18/12/2026 10:30",
+        "added_by": "MCS Auto",
+        "timestamp": "18/12/2026 10:30",
+        "notes_edited_by": "Peter",
+        "notes_edited_at": "09/12/2026 10:32",
+        "edited_by": "Peter",
+        "edited_at": "09/12/2026 10:32",
+        "date_moved_by": "MCS Auto"
       }
     ],
     "2027-01-15": [
