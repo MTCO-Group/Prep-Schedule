@@ -1,5 +1,5 @@
 {
- "written_at": "2026-12-18T13:40:29Z",
+ "written_at": "2026-12-18T14:40:36Z",
  "source": "Prep Schedule MCS Discrepancy Check 4.9",
  "contracts": {
   "0000031643": {
@@ -236,7 +236,7 @@
    ]
   },
   "0000032279": {
-   "read_at": "2026-12-18T13:40:24Z",
+   "read_at": "2026-12-18T14:40:31Z",
    "lines": [],
    "delivered": [
     {
@@ -792,7 +792,7 @@
    "delivered": []
   },
   "0000032257": {
-   "read_at": "2026-12-18T13:20:38Z",
+   "read_at": "2026-12-18T14:30:48Z",
    "lines": [
     {
      "type": "32ft AV",
@@ -1121,6 +1121,19 @@
     },
     {
      "type": "IBC",
+     "config": "",
+     "fleet": null,
+     "qty": 1,
+     "delivery": "2027-01-07"
+    }
+   ],
+   "delivered": []
+  },
+  "0000032351": {
+   "read_at": "2026-12-18T14:30:17Z",
+   "lines": [
+    {
+     "type": "Chemiloo",
      "config": "",
      "fleet": null,
      "qty": 1,
