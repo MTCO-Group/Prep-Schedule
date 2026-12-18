@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-18T09:34:47+00:00",
+ "generated_at": "2026-12-18T09:36:56+00:00",
  "matched": 8,
  "other_day": 0,
  "kensite_hiab_jobs": 15,
@@ -4197,7 +4197,7 @@
     "contract": "0000031756",
     "state": "live",
     "time": "09:35",
-    "note": "On the way, 1 min from their last drop (M23 0ND) in traffic",
+    "note": "On the way, 1 min from their last drop (M23 0ND) in traffic (set when it went live at 09:34)",
     "bigchange_ids": [
      204900328,
      204900440,
