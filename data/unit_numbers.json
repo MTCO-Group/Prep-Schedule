@@ -1,5 +1,5 @@
 {
- "written_at": "2026-12-18T09:31:23Z",
+ "written_at": "2026-12-18T09:40:14Z",
  "source": "Prep Schedule MCS Discrepancy Check 4.9",
  "contracts": {
   "0000031643": {
@@ -355,7 +355,7 @@
    ]
   },
   "0000032275": {
-   "read_at": "2026-12-17T09:31:37Z",
+   "read_at": "2026-12-18T09:40:18Z",
    "lines": [],
    "delivered": [
     {
@@ -656,7 +656,7 @@
    ]
   },
   "0000032314": {
-   "read_at": "2026-12-17T09:31:47Z",
+   "read_at": "2026-12-18T09:40:20Z",
    "lines": [],
    "delivered": []
   },
@@ -691,7 +691,7 @@
    ]
   },
   "0000032333": {
-   "read_at": "2026-12-17T09:31:50Z",
+   "read_at": "2026-12-18T09:40:23Z",
    "lines": [],
    "delivered": [
     {
@@ -709,7 +709,7 @@
    ]
   },
   "0000032335": {
-   "read_at": "2026-12-17T09:31:51Z",
+   "read_at": "2026-12-18T09:40:25Z",
    "lines": [],
    "delivered": []
   },
@@ -1057,6 +1057,67 @@
      "fleet": null,
      "qty": 4,
      "delivery": "2027-01-07"
+    }
+   ],
+   "delivered": []
+  },
+  "0000032328": {
+   "read_at": "2026-12-18T09:30:34Z",
+   "lines": [
+    {
+     "type": "20ft Store",
+     "config": "",
+     "fleet": null,
+     "qty": 2,
+     "delivery": "2027-01-08"
+    }
+   ],
+   "delivered": []
+  },
+  "0000032345": {
+   "read_at": "2026-12-18T09:30:40Z",
+   "lines": [
+    {
+     "type": "20ft AV",
+     "config": "Office",
+     "fleet": null,
+     "qty": 1,
+     "delivery": "2027-01-08"
+    },
+    {
+     "type": "20ft AV",
+     "config": "Canteen",
+     "fleet": null,
+     "qty": 1,
+     "delivery": "2027-01-08"
+    },
+    {
+     "type": "10ft Store",
+     "config": "",
+     "fleet": null,
+     "qty": 1,
+     "delivery": "2027-01-08"
+    },
+    {
+     "type": "2+1",
+     "config": "",
+     "fleet": null,
+     "qty": 1,
+     "delivery": "2027-01-08"
+    },
+    {
+     "type": "Tank",
+     "config": "",
+     "fleet": null,
+     "qty": 1,
+     "delivery": "2027-01-08"
+    },
+    {
+     "type": "Steps",
+     "config": "",
+     "fleet": null,
+     "qty": 2,
+     "delivery": "2027-01-08"
     }
    ],
    "delivered": []
