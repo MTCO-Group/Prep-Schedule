@@ -1,10 +1,10 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-18T10:42:57+00:00",
+ "generated_at": "2026-12-18T11:32:03+00:00",
  "matched": 8,
  "other_day": 0,
- "kensite_hiab_jobs": 14,
+ "kensite_hiab_jobs": 13,
  "jobs": {
   "2026-11-02": [
    {
@@ -4261,6 +4261,95 @@
     ]
    },
    {
+    "idx": 3,
+    "customer": "A Connolly Limited",
+    "postcode": "BB7 1DX",
+    "type": "Off Hire",
+    "contract": "0000031796",
+    "state": "done",
+    "time": "08:57",
+    "note": "Completed in Big Change",
+    "bigchange_ids": [
+     207134197
+    ],
+    "refs": [
+     "AES/67843"
+    ],
+    "bc_customer": "A Connolly",
+    "why": [
+     "PO on this contract",
+     "same postcode",
+     "same customer"
+    ]
+   },
+   {
+    "idx": 4,
+    "customer": "Chandos Civil Engineering Ltd",
+    "postcode": "OL2 7EQ",
+    "type": "Off Hire",
+    "contract": "0000030016",
+    "state": "done",
+    "time": "10:42",
+    "note": "Completed in Big Change",
+    "bigchange_ids": [
+     207249214
+    ],
+    "refs": [
+     "AES/67895"
+    ],
+    "bc_customer": "Chandos Civil Engineering Limited",
+    "why": [
+     "PO on this contract",
+     "same postcode",
+     "same customer"
+    ]
+   },
+   {
+    "idx": 5,
+    "customer": "Elite Access Solutions (EAS) Ltd",
+    "postcode": "M32 0JT",
+    "type": "Off Hire",
+    "contract": "0000032279",
+    "state": "done",
+    "time": "08:31",
+    "note": "Completed in Big Change",
+    "bigchange_ids": [
+     207266898
+    ],
+    "refs": [
+     "AES/67900"
+    ],
+    "bc_customer": "unit g Longford trading estate",
+    "why": [
+     "PO on this contract",
+     "same postcode"
+    ]
+   },
+   {
+    "idx": 6,
+    "customer": "MCI Developments Ltd",
+    "postcode": "M29 8ES",
+    "type": "Off Hire",
+    "contract": "0000032139",
+    "state": "planned",
+    "time": "11:05",
+    "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
+    "bigchange_ids": [
+     207541063
+    ],
+    "refs": [
+     "AES/68009"
+    ],
+    "bc_customer": "MCI Developments Ltd",
+    "why": [
+     "same postcode",
+     "same customer"
+    ],
+    "driver": "RS",
+    "run": 1,
+    "seq": 3
+   },
+   {
     "idx": 4,
     "customer": "A Connolly Limited",
     "postcode": "BB7 1DX",
@@ -4324,30 +4413,6 @@
      "PO on this contract",
      "same postcode"
     ]
-   },
-   {
-    "idx": 7,
-    "customer": "MCI Developments Ltd",
-    "postcode": "M29 8ES",
-    "type": "Off Hire",
-    "contract": "0000032139",
-    "state": "planned",
-    "time": "11:05",
-    "note": "From the AES planner (RS run 1), worked from the run start, job lengths and drive times",
-    "bigchange_ids": [
-     207541063
-    ],
-    "refs": [
-     "AES/68009"
-    ],
-    "bc_customer": "MCI Developments Ltd",
-    "why": [
-     "same postcode",
-     "same customer"
-    ],
-    "driver": "RS",
-    "run": 1,
-    "seq": 3
    }
   ],
   "2026-12-21": [
@@ -4981,7 +5046,7 @@
   ],
   "2026-12-18": [
    {
-    "idx": 8,
+    "idx": 7,
     "customer": "Greenmount Projects Ltd",
     "type": "Off Hire",
     "postcode": "WA2 0LN",
@@ -5062,6 +5127,6 @@
  },
  "kept": {
   "past_days": 34,
-  "done_rows": 0
+  "done_rows": 3
  }
 }
