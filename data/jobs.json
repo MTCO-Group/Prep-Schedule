@@ -24141,23 +24141,6 @@
       },
       {
         "type": "Off Hire",
-        "customer": "H H Smith & Sons  Co Ltd",
-        "postcode": "M24 6XH",
-        "contract_number": "0000030903",
-        "units": {
-          "10ft Store": 1
-        },
-        "haulage": "Internal Haulage",
-        "haulage_who": "",
-        "livery": "",
-        "livery_note": "",
-        "install_dismantle": false,
-        "notes": "Auto-added from MCS. Check details before prepping. | Site: Hopwood Hall College, Milnrow Chapel Building, Middleton, , M24 6XH",
-        "added_by": "MCS Auto",
-        "timestamp": "09/12/2026 09:31"
-      },
-      {
-        "type": "Off Hire",
         "customer": "DLP Services (Northern) Ltd",
         "postcode": "PR7 3PD",
         "contract_number": "0000030232",
@@ -25351,6 +25334,24 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Site: Gondal Cout, -, , BD5 9JW | Also on contract: 1x 24' Eco Welfare Mobile; 70x Initial Fuel Fill; 1x Initial Water Fill | Return date moved by MCS Auto from 10/12/2026 to 08/01/2027 on 18/12/2026 09:31",
         "added_by": "MCS Auto",
         "timestamp": "18/12/2026 09:31",
+        "date_moved_by": "MCS Auto"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "H H Smith & Sons  Co Ltd",
+        "postcode": "M24 6XH",
+        "contract_number": "0000030903",
+        "units": {
+          "10ft Store": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: Hopwood Hall College, Milnrow Chapel Building, Middleton, , M24 6XH | Return date moved by MCS Auto from 18/12/2026 to 08/01/2027 on 18/12/2026 14:10",
+        "added_by": "MCS Auto",
+        "timestamp": "18/12/2026 14:10",
         "date_moved_by": "MCS Auto"
       }
     ]
