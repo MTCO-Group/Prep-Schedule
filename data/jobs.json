@@ -24897,28 +24897,6 @@
         "timestamp": "15/12/2026 09:31"
       },
       {
-        "type": "Off Hire",
-        "customer": "Perfect Associates Ltd",
-        "postcode": "LA1 4RP",
-        "contract_number": "0000031019",
-        "units": {
-          "32ft AV": 1
-        },
-        "haulage": "Internal Haulage",
-        "haulage_who": "",
-        "livery": "",
-        "livery_note": "",
-        "install_dismantle": false,
-        "notes": "Auto-added from MCS. Check details before prepping. | Site: ROYAL LANCESTER HOSPITAL, ASHTON ROAD, LANCASTER, ENERGY.WIRES.FULLY, LA1 4RP | Also on contract: 2x Canteen Table; 12x Upholstered Chair; 2x Filing Cabinet",
-        "added_by": "MCS Auto",
-        "timestamp": "15/12/2026 09:31",
-        "av_configs": {
-          "32ft AV": {
-            "Canteen": 1
-          }
-        }
-      },
-      {
         "type": "On Hire",
         "customer": "A Connolly Limited",
         "postcode": "",
