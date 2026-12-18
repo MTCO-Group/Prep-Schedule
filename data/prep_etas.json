@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-18T10:32:22+00:00",
+ "generated_at": "2026-12-18T10:42:57+00:00",
  "matched": 8,
  "other_day": 0,
  "kensite_hiab_jobs": 14,
@@ -4288,9 +4288,9 @@
     "postcode": "OL2 7EQ",
     "type": "Off Hire",
     "contract": "0000030016",
-    "state": "live",
-    "time": "11:20",
-    "note": "On the way, 49 min from their last drop (M32 0JT) in traffic (set when it went live at 10:30)",
+    "state": "done",
+    "time": "10:42",
+    "note": "Completed in Big Change",
     "bigchange_ids": [
      207249214
     ],
