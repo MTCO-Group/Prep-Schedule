@@ -25207,6 +25207,23 @@
             "Canteen": 1
           }
         }
+      },
+      {
+        "type": "On Hire",
+        "customer": "A P Group (UK) Ltd",
+        "postcode": "",
+        "contract_number": "0000032351",
+        "units": {
+          "Chemiloo": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Also on contract: 1x Inclusive Weekly Service",
+        "added_by": "MCS Auto",
+        "timestamp": "18/12/2026 14:30"
       }
     ],
     "2027-01-08": [
