@@ -1,5 +1,5 @@
 {
- "written_at": "2026-12-18T14:40:36Z",
+ "written_at": "2026-12-18T14:50:49Z",
  "source": "Prep Schedule MCS Discrepancy Check 4.9",
  "contracts": {
   "0000031643": {
@@ -236,7 +236,7 @@
    ]
   },
   "0000032279": {
-   "read_at": "2026-12-18T14:40:31Z",
+   "read_at": "2026-12-18T14:50:40Z",
    "lines": [],
    "delivered": [
     {
@@ -990,19 +990,6 @@
      "config": "",
      "fleet": null,
      "qty": 1,
-     "delivery": "2027-01-05"
-    }
-   ],
-   "delivered": []
-  },
-  "0000032348": {
-   "read_at": "2026-12-18T09:30:42Z",
-   "lines": [
-    {
-     "type": "20ft Store",
-     "config": "",
-     "fleet": null,
-     "qty": 2,
      "delivery": "2027-01-05"
     }
    ],
