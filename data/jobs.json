@@ -25002,6 +25002,23 @@
         "added_by": "MCS Auto",
         "timestamp": "18/12/2026 11:30",
         "date_moved_by": "MCS Auto"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "A Connolly Limited",
+        "postcode": "PR2 3XR",
+        "contract_number": "0000030608",
+        "units": {
+          "20ft Store": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: Community Gateway grassed area, on the left Cromer Place, Ingol, Preston, , PR2 3XR",
+        "added_by": "MCS Auto",
+        "timestamp": "18/12/2026 15:00"
       }
     ],
     "2027-01-07": [
