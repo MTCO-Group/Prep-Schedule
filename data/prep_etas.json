@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "Ken, from Big Change, the AES planner and MCS",
- "generated_at": "2026-12-18T08:32:56+00:00",
+ "generated_at": "2026-12-18T08:43:06+00:00",
  "matched": 8,
  "other_day": 0,
  "kensite_hiab_jobs": 14,
@@ -4247,9 +4247,9 @@
     "postcode": "PR7 3PD",
     "type": "Off Hire",
     "contract": "0000030232",
-    "state": "live",
-    "time": "08:30",
-    "note": "On the way, 28 min from their last drop (BL5 3QR) in traffic (set when it went live at 08:00)",
+    "state": "done",
+    "time": "08:41",
+    "note": "Completed in Big Change",
     "bigchange_ids": [
      207067835
     ],
