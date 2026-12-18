@@ -24002,21 +24002,6 @@
       },
       {
         "type": "Off Hire",
-        "customer": "Wright Build Ltd",
-        "postcode": "SK5 6HS",
-        "contract_number": "0000031299",
-        "units": {},
-        "haulage": "Internal Haulage",
-        "haulage_who": "",
-        "livery": "",
-        "livery_note": "",
-        "install_dismantle": false,
-        "notes": "Auto-added from MCS. Check details before prepping. | Site: 90 Longford Rd, Stockport, , SK5 6HS | Also on contract: 1x Event Toilet",
-        "added_by": "MCS Auto",
-        "timestamp": "15/12/2026 16:40"
-      },
-      {
-        "type": "Off Hire",
         "customer": "P Casey & Co Ltd",
         "postcode": "M3 7FR",
         "contract_number": "0000030124",
@@ -24613,23 +24598,6 @@
       },
       {
         "type": "Off Hire",
-        "customer": "A Connolly Limited",
-        "postcode": "BD5 9JW",
-        "contract_number": "0000032237",
-        "units": {
-          "20ft Store": 2
-        },
-        "haulage": "Internal Haulage",
-        "haulage_who": "",
-        "livery": "",
-        "livery_note": "",
-        "install_dismantle": false,
-        "notes": "Auto-added from MCS. Check details before prepping. | Site: Gondal Cout, -, , BD5 9JW | Also on contract: 1x 24' Eco Welfare Mobile; 70x Initial Fuel Fill; 1x Initial Water Fill",
-        "added_by": "MCS Auto",
-        "timestamp": "09/12/2026 09:31"
-      },
-      {
-        "type": "Off Hire",
         "customer": "Leasium LTD",
         "postcode": "PR6 8FJ",
         "contract_number": "0000032288",
@@ -25037,21 +25005,6 @@
         "added_by": "MCS Auto",
         "timestamp": "16/12/2026 09:31",
         "date_moved_by": "MCS Auto"
-      },
-      {
-        "type": "Off Hire",
-        "customer": "Richard O'Brien Joinery & Building Ltd",
-        "postcode": "CH60 1UB",
-        "contract_number": "0000031957",
-        "units": {},
-        "haulage": "Internal Haulage",
-        "haulage_who": "",
-        "livery": "",
-        "livery_note": "",
-        "install_dismantle": false,
-        "notes": "Auto-added from MCS. Check details before prepping. | Site: 86 Barnston Road, Heswal, Wirral, CH60 1UB | Also on contract: 1x Event Toilet; 1x Relocation of chemi loo from 55 Rhodesway Wirral CH60 2UA to",
-        "added_by": "MCS Auto",
-        "timestamp": "17/12/2026 16:31"
       }
     ],
     "2027-01-07": [
@@ -25197,6 +25150,38 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Site: 106 Newton Road, Lowton, , WA3 1DG | Also on contract: 1x Event Toilet",
         "added_by": "MCS Auto",
         "timestamp": "18/12/2026 09:31"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "Richard O'Brien Joinery & Building Ltd",
+        "postcode": "CH60 1UB",
+        "contract_number": "0000031957",
+        "units": {},
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: 86 Barnston Road, Heswal, Wirral, CH60 1UB | Also on contract: 1x Event Toilet; 1x Relocation of chemi loo from 55 Rhodesway Wirral CH60 2UA to | Return date moved by MCS Auto from 06/01/2027 to 07/01/2027 on 18/12/2026 09:31",
+        "added_by": "MCS Auto",
+        "timestamp": "18/12/2026 09:31",
+        "date_moved_by": "MCS Auto"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "Wright Build Ltd",
+        "postcode": "SK5 6HS",
+        "contract_number": "0000031299",
+        "units": {},
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: 90 Longford Rd, Stockport, , SK5 6HS | Also on contract: 1x Event Toilet | Return date moved by MCS Auto from 17/12/2026 to 07/01/2027 on 18/12/2026 09:31",
+        "added_by": "MCS Auto",
+        "timestamp": "18/12/2026 09:31",
+        "date_moved_by": "MCS Auto"
       }
     ],
     "2027-01-08": [
@@ -25307,6 +25292,24 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Site: 14 MIDLAND CLOSE, LEIGH, , WN7 5BW | Also on contract: 1x Event Toilet",
         "added_by": "MCS Auto",
         "timestamp": "18/12/2026 09:31"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "A Connolly Limited",
+        "postcode": "BD5 9JW",
+        "contract_number": "0000032237",
+        "units": {
+          "20ft Store": 2
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: Gondal Cout, -, , BD5 9JW | Also on contract: 1x 24' Eco Welfare Mobile; 70x Initial Fuel Fill; 1x Initial Water Fill | Return date moved by MCS Auto from 10/12/2026 to 08/01/2027 on 18/12/2026 09:31",
+        "added_by": "MCS Auto",
+        "timestamp": "18/12/2026 09:31",
+        "date_moved_by": "MCS Auto"
       }
     ]
   },
