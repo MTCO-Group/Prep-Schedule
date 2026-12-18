@@ -24277,6 +24277,23 @@
         "notes": "Auto-added from MCS. Check details before prepping. | Site: Shakerley Road, Tyldesley, , M29 8ES | Also on contract: 56x Initial Fuel Fill; 1x Initial Water Fill; 1x One Off Fuel Delivery (Per Litre)",
         "added_by": "MCS Auto",
         "timestamp": "15/12/2026 16:20"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "Greenmount Projects Ltd",
+        "postcode": "WA2 0LN",
+        "contract_number": "0000032182",
+        "units": {
+          "10ft Store": 1
+        },
+        "haulage": "External Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: -, -, , wa2 0ln",
+        "added_by": "MCS Auto",
+        "timestamp": "18/12/2026 09:31"
       }
     ],
     "2026-12-21": [
@@ -25165,6 +25182,131 @@
         "added_by": "MCS Auto",
         "timestamp": "17/12/2026 09:31",
         "date_moved_by": "MCS Auto"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "PAS (NW) Ltd",
+        "postcode": "WA3 1DG",
+        "contract_number": "0000029982",
+        "units": {},
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: 106 Newton Road, Lowton, , WA3 1DG | Also on contract: 1x Event Toilet",
+        "added_by": "MCS Auto",
+        "timestamp": "18/12/2026 09:31"
+      }
+    ],
+    "2027-01-08": [
+      {
+        "type": "On Hire",
+        "customer": "Wright Build Ltd",
+        "postcode": "",
+        "contract_number": "0000032328",
+        "units": {
+          "20ft Store": 2
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping.",
+        "added_by": "MCS Auto",
+        "timestamp": "18/12/2026 09:31"
+      },
+      {
+        "type": "On Hire",
+        "customer": "Think Hire",
+        "postcode": "",
+        "contract_number": "0000032345",
+        "units": {
+          "20ft AV": 2,
+          "10ft Store": 1,
+          "2+1": 1,
+          "Tank": 1,
+          "Steps": 2
+        },
+        "haulage": "None",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping.",
+        "added_by": "MCS Auto",
+        "timestamp": "18/12/2026 09:31",
+        "av_configs": {
+          "20ft AV": {
+            "Office": 1,
+            "Canteen": 1
+          }
+        }
+      },
+      {
+        "type": "Off Hire",
+        "customer": "A Connolly Limited",
+        "postcode": "OL3 5EF",
+        "contract_number": "0000031841#2",
+        "units": {},
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Split delivery #2 - later drop on this contract | Site: Land at Station Approach, Bailey Mill Site, Oldham, , OL3 5EF | Also on contract: 1x 22ft Solar powered Welfare",
+        "added_by": "MCS Auto",
+        "timestamp": "18/12/2026 09:31"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "A Connolly Limited",
+        "postcode": "BD5 9JW",
+        "contract_number": "0000032236",
+        "units": {
+          "Mobile Welfare": 1
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: Gondal Cout, -, , BD5 9JW | Also on contract: 56x Initial Fuel Fill; 1x Initial Water Fill",
+        "added_by": "MCS Auto",
+        "timestamp": "18/12/2026 09:31"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "Axis CLC Solutions Limited",
+        "postcode": "ST16 3BW",
+        "contract_number": "0000032063",
+        "units": {
+          "20ft Store": 2
+        },
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: George Hill Court, Fancy Walk, Stafford, , ST16 3BW",
+        "added_by": "MCS Auto",
+        "timestamp": "18/12/2026 09:31"
+      },
+      {
+        "type": "Off Hire",
+        "customer": "Hughes Brothers Joinery Ltd",
+        "postcode": "WN7 5BW",
+        "contract_number": "0000031898",
+        "units": {},
+        "haulage": "Internal Haulage",
+        "haulage_who": "",
+        "livery": "",
+        "livery_note": "",
+        "install_dismantle": false,
+        "notes": "Auto-added from MCS. Check details before prepping. | Site: 14 MIDLAND CLOSE, LEIGH, , WN7 5BW | Also on contract: 1x Event Toilet",
+        "added_by": "MCS Auto",
+        "timestamp": "18/12/2026 09:31"
       }
     ]
   },
